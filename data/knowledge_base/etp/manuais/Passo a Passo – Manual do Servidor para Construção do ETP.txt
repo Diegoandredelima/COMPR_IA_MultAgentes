@@ -1,0 +1,113 @@
+ 1. Início do Documento
+Título: “Estudo Técnico Preliminar – [objeto da contratação]”
+
+Responsável Técnico: nome, matrícula, setor
+
+Data: data de elaboração
+
+✅ 2. Descrição da Necessidade da Contratação
+O que deve conter:
+
+Situação atual do órgão/setor.
+
+Qual é o problema?
+
+Quais os impactos se nada for feito?
+
+Perspectiva de atendimento ao interesse público.
+
+Exemplo:
+
+O sistema de climatização está inoperante, afetando o funcionamento de salas técnicas e gerando reclamações dos servidores e usuários.
+
+✅ 3. Alinhamento com o Planejamento Anual
+Indicar o item correspondente no Plano Anual de Contratações (PAC).
+
+Caso não esteja previsto, justificar a inclusão por necessidade superveniente.
+
+✅ 4. Requisitos da Contratação
+Liste:
+
+Especificações mínimas do serviço/bem.
+
+Necessidade de suporte técnico?
+
+Prazos e periodicidade.
+
+Exemplo:
+
+Serviço técnico especializado com fornecimento de mão de obra, peças e emissão de relatórios mensais de manutenção.
+
+✅ 5. Estimativas das Quantidades
+Levantamento quantitativo estimado (com base em histórico ou levantamentos prévios).
+
+Memória de cálculo simplificada.
+
+Exemplo:
+
+30 equipamentos para manutenção preventiva e corretiva mensal por 12 meses.
+
+✅ 6. Levantamento de Mercado
+Citações de fornecedores locais ou nacionais.
+
+Tabela com alternativas de solução (comprar, alugar, terceirizar, manutenção interna).
+
+Justificativa da escolha técnica e econômica da melhor solução.
+
+✅ 7. Estimativa de Valor
+Utilizar sistemas como:
+
+Painel de Preços (ME)
+
+PNCP
+
+Orçamentos informais (mínimo 3 cotações)
+
+Contratos similares do próprio órgão
+
+Incluir memória de cálculo e documentos de suporte.
+
+✅ 8. Descrição da Solução como um Todo
+O que será contratado?
+
+Qual o resultado esperado?
+
+Exigirá fases? (ex: diagnóstico, execução, entrega)
+
+✅ 9. Justificativa para Parcelamento ou Não
+Haverá divisão por lotes?
+
+A entrega será em etapas?
+
+✅ 10. Resultados Esperados
+Economia de recursos.
+
+Melhoria na prestação do serviço.
+
+Redução de tempo ou aumento de eficiência.
+
+✅ 11. Providências Prévias Necessárias
+Treinamento de servidores que irão fiscalizar?
+
+Liberação de espaço físico?
+
+Autorização legal?
+
+✅ 12. Contratações Correlatas
+Existe alguma contratação associada?
+
+Há riscos de duplicidade ou sobreposição?
+
+✅ 13. Impactos Ambientais e Medidas Mitigadoras
+Há geração de resíduos?
+
+É necessária logística reversa?
+
+Descreva o plano ambiental, se aplicável.
+
+✅ 14. Posicionamento Conclusivo
+A solução atende à demanda?
+
+Existe viabilidade técnica, econômica e ambiental?
+
+Recomenda-se a continuidade do processo?

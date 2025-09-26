@@ -1,0 +1,24 @@
+1. Quantidade de documentos para treinamento inicial:
+
+	1.1 - Mínimo recomendado: 10-15 exemplos de cada tipo de documento (DFD, TR, 	ETP, Pesquisa de Preço e Mapa de risco)
+
+	1.2 - Ideal para início: 20-30 exemplos de cada tipo
+
+	1.3 - Cenário ótimo: 50+ exemplos de cada tipo para um sistema robusto
+
+2. Qualidade vs. Quantidade:
+
+É preferível ter 15 documentos de alta qualidade do que 50 de baixa qualidade
+Priorize documentos que foram bem avaliados ou que seguem rigorosamente as diretrizes da Lei 14.133/2021
+
+Inclua exemplos que cubram diferentes tipos de contratação (serviços, produtos, obras)
+
+3. Diversidade de conteúdo:
+Inclua documentos de diferentes setores/departamentos
+Varie a complexidade (contratações simples e complexas)
+Inclua exemplos de boas justificativas, especificações técnicas detalhadas, etc.
+
+4. Documentação complementar:
+Além dos exemplos, inclua 3-5 manuais/guias para cada tipo de documento
+Inclua trechos relevantes da Lei 14.133/2021 específicos para cada tipo de documento
+Considere incluir decisões de tribunais de contas ou pareceres jurídicos relevantes (3-5 por tipo)

@@ -1,0 +1,294 @@
+# Guia Explicativo: Elaboração de Termos de Referência (TR)
+
+## 1. Introdução
+
+Este guia tem como objetivo auxiliar os servidores da Secretaria de Administração na elaboração de Termos de Referência (TR) de alta qualidade, em conformidade com a Lei nº 14.133/2021 (Nova Lei de Licitações e Contratos Administrativos) e o Decreto Estadual nº 32.449/2023.
+
+O Termo de Referência é um documento fundamental no processo de contratação pública, pois estabelece as bases para a aquisição de bens ou contratação de serviços, definindo o objeto, justificativa, especificações técnicas, obrigações das partes, entre outros elementos essenciais.
+
+## 2. Fundamento Legal
+
+A elaboração do Termo de Referência está prevista no art. 6º, inciso XXIII, da Lei nº 14.133/2021, que o define como o "documento necessário para a contratação de bens e serviços, que deve conter elementos capazes de propiciar a avaliação do custo pela Administração, a definição dos métodos, a estratégia de suprimento, o cronograma, com a data e o local de entrega, e os procedimentos de fiscalização e gerenciamento do contrato".
+
+## 3. Estrutura Básica do Termo de Referência
+
+### 3.1. Objeto
+Descrição clara, precisa e suficiente do que se pretende contratar. Deve responder às perguntas: O quê? Quanto? Onde? Quando? Como?
+
+**Exemplo:**
+"Aquisição de 50 (cinquenta) notebooks com processador Intel Core i7 ou superior, 16GB de memória RAM, SSD de 512GB, tela de 15,6 polegadas, para atender às necessidades da Secretaria de Administração, conforme condições, quantidades e exigências estabelecidas neste instrumento."
+
+**Dicas:**
+- Evite termos genéricos ou imprecisos
+- Não inclua marcas, salvo quando tecnicamente justificável
+- Seja específico quanto às quantidades e características essenciais
+
+### 3.2. Justificativa
+Explicação da necessidade da contratação, demonstrando a relação entre a demanda e a quantidade a ser contratada, bem como os benefícios diretos e indiretos que resultarão da contratação.
+
+**Exemplo:**
+"A aquisição dos notebooks se justifica pela necessidade de substituição dos equipamentos atualmente utilizados pelos servidores da Coordenadoria de Planejamento, que se encontram obsoletos e com desempenho insatisfatório, comprometendo a produtividade e eficiência dos trabalhos. Os novos equipamentos permitirão melhor desempenho nas atividades que exigem processamento de dados complexos, como análises estatísticas e elaboração de relatórios gerenciais."
+
+**Dicas:**
+- Relacione a contratação aos objetivos estratégicos da instituição
+- Apresente dados que comprovem a necessidade (estudos, relatórios, histórico)
+- Explique por que a solução escolhida é a mais adequada
+
+### 3.3. Especificações Técnicas
+Descrição detalhada do objeto, com todas as características técnicas necessárias para sua correta identificação e execução.
+
+**Exemplo:**
+"Notebook com as seguintes especificações mínimas:
+- Processador: Intel Core i7 de 11ª geração ou superior, ou AMD Ryzen 7 série 5000 ou superior
+- Memória RAM: 16GB DDR4 (expansível até 32GB)
+- Armazenamento: SSD 512GB NVMe
+- Tela: 15,6" Full HD (1920x1080) antirreflexo
+- Sistema Operacional: Windows 11 Pro 64 bits
+- Conectividade: Wi-Fi 6, Bluetooth 5.1, 2x USB 3.2, 1x USB-C com DisplayPort, HDMI
+- Bateria: Mínimo de 8 horas de autonomia
+- Garantia: 36 meses on-site"
+
+**Dicas:**
+- Utilize especificações objetivas e mensuráveis
+- Defina padrões mínimos de qualidade
+- Evite especificações excessivas que possam restringir a competição
+- Consulte especialistas da área quando necessário
+
+### 3.4. Prazo e Condições de Entrega/Execução
+Definição dos prazos e condições para entrega dos bens ou execução dos serviços, incluindo local, horário, forma de recebimento e critérios de aceitação.
+
+**Exemplo:**
+"O prazo de entrega dos equipamentos é de 30 (trinta) dias corridos, contados da data de recebimento da Nota de Empenho pela Contratada. Os equipamentos deverão ser entregues no Almoxarifado Central da Secretaria de Administração, localizado na [ENDEREÇO COMPLETO], em dias úteis, no horário das 8h às 16h.
+
+Os equipamentos serão recebidos:
+a) Provisoriamente, no ato da entrega, para efeito de posterior verificação da conformidade com as especificações;
+b) Definitivamente, no prazo de 10 (dez) dias úteis após o recebimento provisório, após verificação da qualidade, quantidade e consequente aceitação."
+
+**Dicas:**
+- Estabeleça prazos realistas e factíveis
+- Defina claramente os critérios de aceitação
+- Especifique os procedimentos para recebimento provisório e definitivo
+- Indique os responsáveis pelo recebimento e aceitação
+
+### 3.5. Critérios de Medição e Pagamento
+Definição de como será medido o serviço ou fornecimento e como será realizado o pagamento.
+
+**Exemplo:**
+"O pagamento será efetuado em até 30 (trinta) dias após o recebimento definitivo dos equipamentos, mediante apresentação da Nota Fiscal/Fatura devidamente atestada pelo fiscal do contrato.
+
+A Nota Fiscal/Fatura deverá ser emitida pela própria Contratada, obrigatoriamente com o número de inscrição no CNPJ apresentado nos documentos de habilitação e da proposta.
+
+Havendo erro na Nota Fiscal/Fatura ou circunstância que impeça a liquidação da despesa, o documento será devolvido à Contratada e o pagamento ficará pendente até que sejam providenciadas as medidas saneadoras."
+
+**Dicas:**
+- Defina claramente os documentos necessários para pagamento
+- Estabeleça prazos para pagamento em conformidade com a legislação
+- Para serviços continuados, considere a utilização de Instrumento de Medição de Resultado (IMR)
+- Preveja procedimentos para glosas e retenções, quando aplicáveis
+
+### 3.6. Obrigações da Contratante e da Contratada
+Definição clara das responsabilidades e obrigações de cada parte envolvida no contrato.
+
+**Exemplo de Obrigações da Contratante:**
+"São obrigações da Contratante:
+a) Receber o objeto no prazo e condições estabelecidas neste Termo de Referência;
+b) Verificar minuciosamente a conformidade dos bens recebidos com as especificações constantes deste Termo de Referência;
+c) Comunicar à Contratada, por escrito, sobre imperfeições, falhas ou irregularidades verificadas no objeto fornecido;
+d) Acompanhar e fiscalizar o cumprimento das obrigações da Contratada;
+e) Efetuar o pagamento à Contratada no valor correspondente ao fornecimento do objeto, no prazo e forma estabelecidos neste Termo de Referência."
+
+**Exemplo de Obrigações da Contratada:**
+"São obrigações da Contratada:
+a) Entregar os equipamentos em perfeitas condições, conforme especificações, prazo e local constantes neste Termo de Referência;
+b) Responsabilizar-se pelos vícios e danos decorrentes do objeto;
+c) Substituir, reparar ou corrigir, às suas expensas, no prazo fixado neste Termo de Referência, o objeto com avarias ou defeitos;
+d) Comunicar à Contratante, no prazo máximo de 24 (vinte e quatro) horas que antecede a data da entrega, os motivos que impossibilitem o cumprimento do prazo previsto;
+e) Manter, durante toda a execução do contrato, em compatibilidade com as obrigações assumidas, todas as condições de habilitação e qualificação exigidas na licitação."
+
+**Dicas:**
+- Seja específico quanto às responsabilidades de cada parte
+- Inclua obrigações relacionadas à legislação trabalhista, previdenciária e ambiental, quando aplicável
+- Defina claramente as responsabilidades relacionadas à garantia e assistência técnica
+- Estabeleça procedimentos para comunicação entre as partes
+
+### 3.7. Gestão e Fiscalização do Contrato
+Definição de como será realizada a gestão e fiscalização do contrato, incluindo os responsáveis e suas atribuições.
+
+**Exemplo:**
+"A gestão e fiscalização do contrato serão exercidas por representante da Administração, designado como gestor e fiscal do contrato, ao qual competirá dirimir as dúvidas que surgirem no curso da execução do contrato, e de tudo dará ciência à Administração, conforme art. 117 da Lei nº 14.133/2021.
+
+A fiscalização de que trata este item não exclui nem reduz a responsabilidade da Contratada, inclusive perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios, e, na ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e prepostos, de conformidade com o art. 120 da Lei nº 14.133/2021."
+
+**Dicas:**
+- Defina claramente as atribuições do gestor e do fiscal do contrato
+- Estabeleça procedimentos para registro de ocorrências
+- Preveja mecanismos de controle e avaliação da execução do contrato
+- Para contratos complexos, considere a designação de fiscais técnico, administrativo e setorial
+
+### 3.8. Sanções Administrativas
+Definição das penalidades aplicáveis em caso de descumprimento das obrigações contratuais.
+
+**Exemplo:**
+"Comete infração administrativa nos termos do art. 155 da Lei nº 14.133/2021, a Contratada que:
+a) Inexecutar total ou parcialmente qualquer das obrigações assumidas em decorrência da contratação;
+b) Ensejar o retardamento da execução do objeto;
+c) Fraudar na execução do contrato;
+d) Comportar-se de modo inidôneo;
+e) Cometer fraude fiscal.
+
+Pela inexecução total ou parcial do objeto deste contrato, a Administração pode aplicar à Contratada as seguintes sanções:
+a) Advertência, por faltas leves, assim entendidas aquelas que não acarretem prejuízos significativos para a Contratante;
+b) Multa moratória de 0,5% (meio por cento) por dia de atraso injustificado sobre o valor da parcela inadimplida, até o limite de 30 (trinta) dias;
+c) Multa compensatória de 10% (dez por cento) sobre o valor total do contrato, no caso de inexecução total do objeto;
+d) Suspensão de licitar e impedimento de contratar com o órgão, entidade ou unidade administrativa pela qual a Administração Pública opera e atua concretamente, pelo prazo de até dois anos;
+e) Impedimento de licitar e contratar com a Administração Pública pelo prazo de até cinco anos;
+f) Declaração de inidoneidade para licitar ou contratar com a Administração Pública, enquanto perdurarem os motivos determinantes da punição ou até que seja promovida a reabilitação perante a própria autoridade que aplicou a penalidade."
+
+**Dicas:**
+- Estabeleça sanções proporcionais à gravidade das infrações
+- Defina claramente os procedimentos para aplicação das sanções
+- Observe os limites e procedimentos previstos na Lei nº 14.133/2021
+- Preveja a possibilidade de defesa prévia e recurso
+
+### 3.9. Estimativa de Preços e Preços Referenciais
+Apresentação da estimativa de preços ou preços referenciais, com a indicação da metodologia utilizada para a pesquisa de preços.
+
+**Exemplo:**
+"O custo estimado da contratação é de R$ X.XXX.XXX,XX (valor por extenso), conforme pesquisa de preços realizada nos termos da Instrução Normativa SEGES/ME nº 65, de 7 de julho de 2021.
+
+A pesquisa de preços foi realizada mediante a utilização dos seguintes parâmetros:
+a) Painel de Preços, disponível no endereço eletrônico gov.br/paineldeprecos;
+b) Contratações similares de outros entes públicos, em execução ou concluídos nos 180 (cento e oitenta) dias anteriores à data da pesquisa de preços;
+c) Pesquisa direta com fornecedores, mediante solicitação formal de cotação."
+
+**Dicas:**
+- Utilize fontes diversificadas para a pesquisa de preços
+- Documente detalhadamente a metodologia utilizada
+- Apresente memória de cálculo para a estimativa de preços
+- Considere a variação de preços no mercado e possíveis sazonalidades
+
+### 3.10. Adequação Orçamentária
+Indicação da disponibilidade orçamentária para a contratação.
+
+**Exemplo:**
+"As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados no Orçamento Geral do Estado deste exercício, na dotação abaixo discriminada:
+- Unidade Gestora: XXXX
+- Fonte: XXX
+- Programa de Trabalho: XX.XXX.XXXX.XXXX.XXXX
+- Elemento de Despesa: X.X.XX.XX
+- Plano Interno: XXXXXXXXX"
+
+**Dicas:**
+- Verifique a disponibilidade orçamentária antes de iniciar o processo de contratação
+- Indique a fonte de recursos e a classificação orçamentária completa
+- Para contratações plurianuais, preveja a dotação para os exercícios subsequentes
+- Consulte o setor financeiro/orçamentário para obter as informações corretas
+
+## 4. Considerações Específicas por Tipo de Contratação
+
+### 4.1. Aquisição de Bens
+- Especifique detalhadamente as características técnicas dos bens
+- Defina os critérios de aceitação e recebimento
+- Estabeleça as condições de garantia e assistência técnica
+- Preveja a necessidade de treinamento para utilização dos bens, quando aplicável
+
+### 4.2. Contratação de Serviços Continuados com Dedicação Exclusiva de Mão de Obra
+- Defina os postos de trabalho e as qualificações necessárias
+- Estabeleça a produtividade de referência
+- Preveja a necessidade de materiais, equipamentos e uniformes
+- Inclua disposições sobre a transição contratual
+- Estabeleça mecanismos de controle de frequência e qualidade dos serviços
+
+### 4.3. Contratação de Serviços Continuados sem Dedicação Exclusiva de Mão de Obra
+- Defina claramente os resultados esperados
+- Estabeleça níveis mínimos de serviço
+- Preveja mecanismos de avaliação da qualidade
+- Defina a forma de medição e pagamento
+
+### 4.4. Contratação de Serviços Não Continuados
+- Defina claramente o escopo dos serviços
+- Estabeleça o cronograma de execução
+- Defina os produtos ou resultados esperados
+- Estabeleça os critérios de aceitação
+
+### 4.5. Contratação de Tecnologia da Informação e Comunicação
+- Observe as disposições específicas da legislação para contratações de TIC
+- Defina requisitos de segurança da informação
+- Estabeleça níveis de serviço e mecanismos de avaliação
+- Preveja a transferência de conhecimento e transição contratual
+
+## 5. Erros Comuns a Evitar
+
+### 5.1. Descrição Genérica do Objeto
+**Problema:** Descrição imprecisa ou genérica do objeto, que não permite a correta compreensão do que se pretende contratar.
+**Solução:** Descrever o objeto de forma clara, precisa e suficiente, especificando todas as características essenciais.
+
+### 5.2. Especificações Excessivas ou Restritivas
+**Problema:** Especificações técnicas excessivamente detalhadas ou restritivas, que podem limitar a competição.
+**Solução:** Estabelecer especificações técnicas que garantam a qualidade necessária, sem direcionar para marcas ou modelos específicos, salvo quando tecnicamente justificável.
+
+### 5.3. Ausência de Justificativa Adequada
+**Problema:** Justificativa insuficiente ou genérica, que não demonstra a real necessidade da contratação.
+**Solução:** Elaborar justificativa detalhada, demonstrando a relação entre a demanda e a quantidade a ser contratada, bem como os benefícios esperados.
+
+### 5.4. Estimativa de Preços Inadequada
+**Problema:** Pesquisa de preços insuficiente ou metodologia inadequada, resultando em estimativa de preços distorcida.
+**Solução:** Realizar pesquisa de preços abrangente, utilizando fontes diversificadas e metodologia adequada, conforme a legislação vigente.
+
+### 5.5. Obrigações Genéricas ou Insuficientes
+**Problema:** Definição genérica ou insuficiente das obrigações das partes, que pode gerar dúvidas durante a execução do contrato.
+**Solução:** Definir de forma clara e detalhada as obrigações da contratante e da contratada, considerando as especificidades do objeto.
+
+### 5.6. Sanções Desproporcionais
+**Problema:** Sanções desproporcionais à gravidade das infrações ou insuficientes para coibir o descumprimento das obrigações.
+**Solução:** Estabelecer sanções proporcionais à gravidade das infrações, observando os limites e procedimentos previstos na legislação.
+
+### 5.7. Ausência de Critérios de Aceitação
+**Problema:** Ausência de critérios objetivos para aceitação do objeto, dificultando a fiscalização e o recebimento.
+**Solução:** Definir critérios objetivos e mensuráveis para aceitação do objeto, considerando as especificidades da contratação.
+
+## 6. Dicas para Elaboração de um TR Eficiente
+
+### 6.1. Planejamento Adequado
+- Realize um planejamento detalhado antes de iniciar a elaboração do TR
+- Identifique claramente a necessidade a ser atendida
+- Realize estudos técnicos preliminares para embasar as decisões
+- Consulte as áreas técnicas e especialistas quando necessário
+
+### 6.2. Clareza e Objetividade
+- Utilize linguagem clara, objetiva e precisa
+- Evite termos ambíguos ou imprecisos
+- Organize o documento de forma lógica e coerente
+- Utilize tabelas, gráficos e anexos quando necessário para facilitar a compreensão
+
+### 6.3. Conformidade Legal
+- Observe as disposições da Lei nº 14.133/2021 e do Decreto Estadual nº 32.449/2023
+- Consulte a jurisprudência dos órgãos de controle
+- Verifique a existência de normas técnicas aplicáveis ao objeto
+- Observe as disposições específicas para cada tipo de contratação
+
+### 6.4. Revisão e Validação
+- Revise cuidadosamente o documento antes de finalizá-lo
+- Solicite a revisão por outras pessoas envolvidas no processo
+- Valide as informações técnicas com especialistas
+- Verifique a coerência entre as diferentes seções do documento
+
+## 7. Modelos e Exemplos
+
+Para facilitar a elaboração do Termo de Referência, recomenda-se consultar os modelos e exemplos disponíveis na base de conhecimento da Secretaria de Administração, que contemplam diferentes tipos de contratação e objetos.
+
+## 8. Legislação Aplicável
+
+- Lei nº 14.133, de 1º de abril de 2021 (Nova Lei de Licitações e Contratos Administrativos)
+- Decreto Estadual nº 32.449, de 25 de janeiro de 2023
+- Instrução Normativa SEGES/ME nº 65, de 7 de julho de 2021 (Pesquisa de Preços)
+- Instrução Normativa SEGES/ME nº 5, de 26 de maio de 2017 (Contratação de Serviços)
+- Normas técnicas específicas aplicáveis ao objeto
+
+## 9. Conclusão
+
+A elaboração de um Termo de Referência de qualidade é fundamental para o sucesso da contratação pública. Um TR bem elaborado proporciona maior segurança jurídica, eficiência na contratação e economia de recursos públicos.
+
+Este guia apresenta diretrizes gerais para a elaboração do TR, mas é importante considerar as especificidades de cada contratação e consultar a legislação e normas técnicas aplicáveis.
+
+Em caso de dúvidas ou necessidade de orientações específicas, consulte a equipe de licitações da Secretaria de Administração ou a assessoria jurídica do órgão.

@@ -1,0 +1,51 @@
+etp:
+  titulo: "Estudo Técnico Preliminar – Manutenção de Climatizadores"
+  responsavel: "João da Silva – Coordenação de Logística"
+  data: "2025-05-23"
+
+  necessidade:
+    problema: "Equipamentos parados comprometem salas técnicas"
+    impacto: "Interrupção de serviços e insatisfação interna"
+
+  planejamento:
+    previsto_pac: true
+    item_pac: "4.2 – Infraestrutura Administrativa"
+
+  requisitos:
+    - "Mão de obra técnica especializada"
+    - "Fornecimento de peças"
+    - "Relatórios mensais"
+  
+  quantitativos:
+    equipamentos: 30
+    periodo: "12 meses"
+    frequencia: "mensal"
+
+  mercado:
+    alternativas:
+      - "Terceirização"
+      - "Aquisição de novos equipamentos"
+    justificativa: "Manutenção apresenta melhor custo-benefício"
+
+  estimativa_valor:
+    valor: "R$ 45.000,00"
+    metodo: "Cotações e PNCP"
+
+  solucao:
+    descricao: "Manutenção corretiva e preventiva de climatizadores"
+    fases: ["Diagnóstico", "Execução", "Relatório"]
+
+  parcelamento: "Não recomendado"
+
+  resultados:
+    - "Redução de interrupções de serviço"
+    - "Melhoria da climatização e ambiente de trabalho"
+
+  providencias_previas:
+    - "Treinamento do fiscal"
+    - "Cadastro da demanda no PAC"
+
+  correlatas: "Nenhuma"
+  impacto_ambiental: "Descarte adequado de peças defeituosas"
+
+  conclusao: "A contratação é viável e atende aos princípios da economicidade e eficiência"

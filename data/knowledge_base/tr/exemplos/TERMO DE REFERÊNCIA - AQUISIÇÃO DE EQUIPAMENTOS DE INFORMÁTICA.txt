@@ -1,0 +1,143 @@
+TERMO DE REFERÊNCIA - AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA
+
+## 1. OBJETO
+
+Constitui objeto deste Termo de Referência a aquisição de equipamentos de informática (notebooks, desktops, monitores e periféricos) para atender às necessidades da Secretaria de Administração do Estado, conforme condições, quantidades e exigências estabelecidas neste instrumento.
+
+## 2. JUSTIFICATIVA
+
+A aquisição dos equipamentos de informática é necessária para substituir os equipamentos obsoletos atualmente em uso, que apresentam frequentes falhas e baixo desempenho, comprometendo a produtividade dos servidores. Os novos equipamentos permitirão maior eficiência nos trabalhos desenvolvidos, redução do tempo de resposta em sistemas críticos e melhor aproveitamento das ferramentas digitais disponíveis.
+
+A escolha das especificações técnicas baseou-se em estudo realizado pela equipe de TI, que identificou os requisitos mínimos necessários para o bom funcionamento dos sistemas utilizados pela Secretaria pelos próximos 5 anos, considerando a evolução tecnológica e as demandas crescentes de processamento.
+
+## 3. ESPECIFICAÇÕES TÉCNICAS
+
+### 3.1. Notebook Tipo I (40 unidades)
+- Processador: Intel Core i7 de 11ª geração ou superior, ou AMD Ryzen 7 série 5000 ou superior
+- Memória RAM: 16GB DDR4 (expansível até 32GB)
+- Armazenamento: SSD 512GB NVMe
+- Tela: 15,6" Full HD (1920x1080) antirreflexo
+- Sistema Operacional: Windows 11 Pro 64 bits
+- Conectividade: Wi-Fi 6, Bluetooth 5.1, 2x USB 3.2, 1x USB-C com DisplayPort, HDMI
+- Bateria: Mínimo de 8 horas de autonomia
+- Garantia: 36 meses on-site
+
+### 3.2. Desktop Tipo I (60 unidades)
+- Processador: Intel Core i5 de 11ª geração ou superior, ou AMD Ryzen 5 série 5000 ou superior
+- Memória RAM: 8GB DDR4 (expansível até 32GB)
+- Armazenamento: SSD 256GB NVMe
+- Sistema Operacional: Windows 11 Pro 64 bits
+- Conectividade: Ethernet Gigabit, 4x USB 3.2, 2x USB 2.0, HDMI, DisplayPort
+- Garantia: 36 meses on-site
+
+### 3.3. Monitor Tipo I (100 unidades)
+- Tamanho: 23,8" ou superior
+- Resolução: Full HD (1920x1080)
+- Tipo de Painel: IPS
+- Tempo de resposta: máximo de 5ms
+- Conectividade: HDMI, DisplayPort
+- Ajustes: Altura, inclinação e rotação
+- Garantia: 36 meses on-site
+
+## 4. PRAZO E CONDIÇÕES DE ENTREGA
+
+4.1. O prazo de entrega dos equipamentos é de 30 (trinta) dias corridos, contados da data de recebimento da Nota de Empenho pela Contratada.
+
+4.2. Os equipamentos deverão ser entregues no Almoxarifado Central da Secretaria de Administração, localizado na [ENDEREÇO COMPLETO], em dias úteis, no horário das 8h às 16h.
+
+4.3. Os equipamentos serão recebidos:
+a) Provisoriamente, no ato da entrega, para efeito de posterior verificação da conformidade com as especificações;
+b) Definitivamente, no prazo de 10 (dez) dias úteis após o recebimento provisório, após verificação da qualidade, quantidade e consequente aceitação.
+
+4.4. A Contratada deverá apresentar a documentação técnica completa dos equipamentos, incluindo manuais, certificados de garantia e comprovação de atendimento às especificações técnicas.
+
+## 5. CRITÉRIOS DE MEDIÇÃO E PAGAMENTO
+
+5.1. O pagamento será efetuado em até 30 (trinta) dias após o recebimento definitivo dos equipamentos, mediante apresentação da Nota Fiscal/Fatura devidamente atestada pelo fiscal do contrato.
+
+5.2. A Nota Fiscal/Fatura deverá ser emitida pela própria Contratada, obrigatoriamente com o número de inscrição no CNPJ apresentado nos documentos de habilitação e da proposta.
+
+5.3. Havendo erro na Nota Fiscal/Fatura ou circunstância que impeça a liquidação da despesa, o documento será devolvido à Contratada e o pagamento ficará pendente até que sejam providenciadas as medidas saneadoras. Nesta hipótese, o prazo para pagamento iniciar-se-á após a regularização da situação, não acarretando qualquer ônus para a Contratante.
+
+## 6. OBRIGAÇÕES DA CONTRATANTE
+
+6.1. Receber o objeto no prazo e condições estabelecidas neste Termo de Referência.
+
+6.2. Verificar minuciosamente, no prazo fixado, a conformidade dos bens recebidos provisoriamente com as especificações constantes deste Termo de Referência e da proposta, para fins de aceitação e recebimento definitivo.
+
+6.3. Comunicar à Contratada, por escrito, sobre imperfeições, falhas ou irregularidades verificadas no objeto fornecido, para que seja substituído, reparado ou corrigido.
+
+6.4. Acompanhar e fiscalizar o cumprimento das obrigações da Contratada, através de comissão/servidor especialmente designado.
+
+6.5. Efetuar o pagamento à Contratada no valor correspondente ao fornecimento do objeto, no prazo e forma estabelecidos neste Termo de Referência.
+
+## 7. OBRIGAÇÕES DA CONTRATADA
+
+7.1. Entregar os equipamentos em perfeitas condições, conforme especificações, prazo e local constantes neste Termo de Referência, acompanhados da respectiva nota fiscal, na qual constarão as indicações referentes a: marca, fabricante, modelo, procedência e prazo de garantia.
+
+7.2. Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com os artigos 12, 13 e 17 a 27, do Código de Defesa do Consumidor (Lei nº 8.078, de 1990).
+
+7.3. Substituir, reparar ou corrigir, às suas expensas, no prazo fixado neste Termo de Referência, o objeto com avarias ou defeitos.
+
+7.4. Comunicar à Contratante, no prazo máximo de 24 (vinte e quatro) horas que antecede a data da entrega, os motivos que impossibilitem o cumprimento do prazo previsto, com a devida comprovação.
+
+7.5. Manter, durante toda a execução do contrato, em compatibilidade com as obrigações assumidas, todas as condições de habilitação e qualificação exigidas na licitação.
+
+7.6. Prestar assistência técnica on-site durante o período de garantia, com atendimento em até 2 (dois) dias úteis após a abertura do chamado.
+
+## 8. GESTÃO E FISCALIZAÇÃO DO CONTRATO
+
+8.1. A gestão e fiscalização do contrato serão exercidas por representante da Administração, designado como gestor e fiscal do contrato, ao qual competirá dirimir as dúvidas que surgirem no curso da execução do contrato, e de tudo dará ciência à Administração, conforme art. 117 da Lei nº 14.133/2021.
+
+8.2. A fiscalização de que trata este item não exclui nem reduz a responsabilidade da Contratada, inclusive perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios, e, na ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e prepostos, de conformidade com o art. 120 da Lei nº 14.133/2021.
+
+## 9. SANÇÕES ADMINISTRATIVAS
+
+9.1. Comete infração administrativa nos termos do art. 155 da Lei nº 14.133/2021, a Contratada que:
+a) Inexecutar total ou parcialmente qualquer das obrigações assumidas em decorrência da contratação;
+b) Ensejar o retardamento da execução do objeto;
+c) Fraudar na execução do contrato;
+d) Comportar-se de modo inidôneo;
+e) Cometer fraude fiscal;
+f) Não mantiver a proposta.
+
+9.2. Pela inexecução total ou parcial do objeto deste contrato, a Administração pode aplicar à Contratada as seguintes sanções:
+a) Advertência, por faltas leves, assim entendidas aquelas que não acarretem prejuízos significativos para a Contratante;
+b) Multa moratória de 0,5% (meio por cento) por dia de atraso injustificado sobre o valor da parcela inadimplida, até o limite de 30 (trinta) dias;
+c) Multa compensatória de 10% (dez por cento) sobre o valor total do contrato, no caso de inexecução total do objeto;
+d) Suspensão de licitar e impedimento de contratar com o órgão, entidade ou unidade administrativa pela qual a Administração Pública opera e atua concretamente, pelo prazo de até dois anos;
+e) Impedimento de licitar e contratar com a Administração Pública pelo prazo de até cinco anos;
+f) Declaração de inidoneidade para licitar ou contratar com a Administração Pública, enquanto perdurarem os motivos determinantes da punição ou até que seja promovida a reabilitação perante a própria autoridade que aplicou a penalidade.
+
+## 10. ESTIMATIVA DE PREÇOS E PREÇOS REFERENCIAIS
+
+10.1. O custo estimado da contratação é de R$ X.XXX.XXX,XX (valor por extenso), conforme pesquisa de preços realizada nos termos da Instrução Normativa SEGES/ME nº 65, de 7 de julho de 2021.
+
+10.2. A pesquisa de preços foi realizada mediante a utilização dos seguintes parâmetros:
+a) Painel de Preços, disponível no endereço eletrônico gov.br/paineldeprecos;
+b) Contratações similares de outros entes públicos, em execução ou concluídos nos 180 (cento e oitenta) dias anteriores à data da pesquisa de preços;
+c) Pesquisa direta com fornecedores, mediante solicitação formal de cotação.
+
+## 11. ADEQUAÇÃO ORÇAMENTÁRIA
+
+11.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados no Orçamento Geral do Estado deste exercício, na dotação abaixo discriminada:
+- Unidade Gestora: XXXX
+- Fonte: XXX
+- Programa de Trabalho: XX.XXX.XXXX.XXXX.XXXX
+- Elemento de Despesa: X.X.XX.XX
+- Plano Interno: XXXXXXXXX
+
+[Local e data]
+
+[Nome do responsável]
+[Cargo]
+[Matrícula]
+
+APROVAÇÃO DO TERMO DE REFERÊNCIA
+( ) Aprovado ( ) Não Aprovado
+
+[Local e data]
+
+[Nome da autoridade competente]
+[Cargo]
+[Matrícula]

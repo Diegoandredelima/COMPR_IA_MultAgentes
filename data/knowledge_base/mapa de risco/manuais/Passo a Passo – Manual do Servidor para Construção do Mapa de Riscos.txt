@@ -1,0 +1,64 @@
+✅ 1. Identificação do Documento
+Título: Mapa de Riscos – [objeto da contratação]
+
+Elaborador: Nome, cargo, setor
+
+Data
+
+Referência ao TR e ETP correspondentes
+
+✅ 2. Objetivo do Mapa de Riscos
+Garantir a alocação eficiente de responsabilidades;
+
+Proteger o interesse público e assegurar o equilíbrio do contrato;
+
+Definir critérios para revisão contratual, caso necessário.
+
+✅ 3. Metodologia de Avaliação
+Indicar a abordagem usada:
+
+Matriz de Probabilidade x Impacto (P x I)
+
+Escalas de risco (baixo, médio, alto)
+
+Métodos qualitativos, quantitativos ou híbridos
+
+✅ 4. Identificação dos Riscos
+Liste os riscos classificados por tipo:
+
+Técnicos: falha técnica, obsolescência, erros de projeto;
+
+Operacionais: atraso na entrega, paralisações;
+
+Legais: mudanças normativas, decisões judiciais;
+
+Financeiros: variação cambial, inadimplemento;
+
+Ambientais: alagamentos, necessidade de licenças;
+
+Sociais: protestos, acesso bloqueado.
+
+✅ 5. Avaliação dos Riscos
+Para cada risco identificado:
+
+Probabilidade: alta, média, baixa
+
+Impacto: alto, médio, baixo
+
+Nível de risco: combinação dos dois anteriores
+
+Parte responsável: contratante, contratado, compartilhado
+
+✅ 6. Estratégias de Mitigação
+O que pode ser feito para evitar ou reduzir o risco?
+
+Existem medidas prévias, cláusulas contratuais, planos de contingência?
+
+✅ 7. Registro Contratual
+Indicar se o risco será contemplado como:
+
+Cláusula contratual específica;
+
+Critério de reequilíbrio econômico-financeiro;
+
+Justificativa para exigência de seguro ou garantias.

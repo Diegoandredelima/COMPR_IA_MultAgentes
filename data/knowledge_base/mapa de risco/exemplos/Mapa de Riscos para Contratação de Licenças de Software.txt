@@ -1,0 +1,130 @@
+Mapa de Riscos para Contratação de Licenças de Software
+
+SECRETARIA DE ESTADO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO
+COORDENADORIA DE TECNOLOGIA DA INFORMAÇÃO
+
+MAPA DE RISCOS
+
+Processo nº: 00310056.006789/2024-65
+Objeto: Contratação de licenças para uso do ChatGPT e Microsoft Power BI PRO
+Data: 15/06/2024
+Fase da Contratação: Planejamento (ETP)
+
+1. INTRODUÇÃO
+
+Este documento apresenta a análise dos riscos que podem comprometer o sucesso da contratação de licenças para uso do ChatGPT e Microsoft Power BI PRO, desde a fase de planejamento até a execução contratual, conforme exigido pela Lei nº 14.133/2021 e pelo Decreto Estadual nº 32.449/2023.
+
+2. METODOLOGIA
+
+A análise de riscos permite a identificação, avaliação e gerenciamento dos riscos relacionados à contratação. Foram identificados os riscos para as seguintes etapas do processo:
+
+- Fase de Planejamento
+- Fase de Seleção do Fornecedor
+- Fase da Execução Contratual
+
+A Análise de Riscos consiste em obter o Nível de Risco em relação a eventos através de duas dimensões: probabilidade x impacto.
+
+2.1. Escala de Probabilidade
+
+| Nível | Probabilidade | Descrição |
+|-------|---------------|-----------|
+| 1 | Muito baixa | IMPROVÁVEL - O evento pode ocorrer em situações excepcionais. |
+| 2 | Baixa | RARA - O evento tem baixa frequência de ocorrência no prazo associado ao objetivo. |
+| 3 | Média | POSSÍVEL - O evento repete-se com frequência razoável no prazo associado ao objetivo. |
+| 4 | Alta | PROVÁVEL - O evento repete-se com elevada frequência no prazo associado ao objetivo. |
+| 5 | Muito alta | PRATICAMENTE CERTA - O evento tem ocorrência quase garantida no prazo associado ao objetivo. |
+
+2.2. Escala de Impacto
+
+| Nível | Impacto | Descrição |
+|-------|---------|-----------|
+| 1 | Muito baixo | MÍNIMO - Compromete minimamente o atingimento do objetivo. |
+| 2 | Baixo | PEQUENO - Compromete em alguma medida o alcance do objetivo. |
+| 3 | Médio | MODERADO - Compromete o atingimento de parte significativa do objetivo. |
+| 4 | Alto | SIGNIFICATIVO - Compromete o atingimento da maior parte do objetivo. |
+| 5 | Muito alto | CATASTRÓFICO - Compromete totalmente ou quase totalmente o atingimento do objetivo. |
+
+2.3. Matriz de Risco (Probabilidade x Impacto)
+
+| Probabilidade | Impacto Muito Baixo (1) | Impacto Baixo (2) | Impacto Médio (3) | Impacto Alto (4) | Impacto Muito Alto (5) |
+|---------------|-------------------------|-------------------|-------------------|-----------------|------------------------|
+| Muito Alta (5) | Médio (5) | Alto (10) | Alto (15) | Extremo (20) | Extremo (25) |
+| Alta (4) | Baixo (4) | Médio (8) | Alto (12) | Alto (16) | Extremo (20) |
+| Média (3) | Baixo (3) | Médio (6) | Médio (9) | Alto (12) | Alto (15) |
+| Baixa (2) | Muito Baixo (2) | Baixo (4) | Médio (6) | Médio (8) | Alto (10) |
+| Muito Baixa (1) | Muito Baixo (1) | Muito Baixo (2) | Baixo (3) | Baixo (4) | Médio (5) |
+
+3. IDENTIFICAÇÃO E ANÁLISE DOS RISCOS
+
+3.1. Fase de Planejamento
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Estratégia | Medidas de Controle/Mitigação | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|------------|-------------------------------|------------|
+| 1 | Dimensionamento inadequado do número de licenças | Falta de levantamento adequado das necessidades; Ausência de critérios objetivos | Subutilização ou insuficiência de licenças; Desperdício de recursos | 3 | 4 | 12 (Alto) | Mitigar | Levantamento detalhado das necessidades; Definição de critérios objetivos para alocação; Consulta às áreas usuárias | Equipe de Planejamento |
+| 2 | Especificação inadequada dos tipos de licenças | Desconhecimento das funcionalidades necessárias; Falta de alinhamento com as necessidades | Contratação de licenças inadequadas; Funcionalidades insuficientes | 3 | 4 | 12 (Alto) | Mitigar | Análise detalhada das funcionalidades; Consulta a especialistas; Testes com versões de avaliação | Equipe de Planejamento |
+| 3 | Estimativa incorreta de preços | Variação cambial; Mudanças nas políticas de preços dos fabricantes | Orçamento insuficiente; Licitação deserta | 4 | 3 | 12 (Alto) | Mitigar | Pesquisa de preços atualizada; Consideração da variação cambial; Consulta a revendedores oficiais | Equipe de Planejamento |
+| 4 | Definição inadequada dos requisitos de segurança e privacidade | Desconhecimento das políticas de segurança; Falta de análise de riscos | Vazamento de dados; Não conformidade com LGPD | 3 | 5 | 15 (Alto) | Mitigar | Análise de conformidade com LGPD; Consulta à área de segurança da informação; Definição de requisitos de segurança | Equipe de Planejamento |
+
+3.2. Fase de Seleção do Fornecedor
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Estratégia | Medidas de Controle/Mitigação | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|------------|-------------------------------|------------|
+| 5 | Número limitado de fornecedores | Exclusividade de distribuição; Restrições de mercado | Redução da competitividade; Preços elevados | 4 | 3 | 12 (Alto) | Aceitar/Mitigar | Pesquisa ampla de mercado; Justificativa adequada para contratação direta, se for o caso | Setor de Licitações |
+| 6 | Fornecedor sem credenciamento oficial | Falta de verificação adequada; Documentação fraudulenta | Licenças irregulares; Problemas de suporte | 2 | 5 | 10 (Alto) | Mitigar | Verificação do credenciamento junto ao fabricante; Exigência de documentação comprobatória | Setor de Licitações |
+| 7 | Variação cambial durante o processo licitatório | Instabilidade econômica; Demora no processo | Preços desatualizados; Licitação fracassada | 4 | 3 | 12 (Alto) | Mitigar | Celeridade no processo; Previsão de mecanismos de atualização de preços | Setor de Licitações |
+| 8 | Impugnações ao edital | Especificações restritivas; Falhas na elaboração | Atraso na contratação; Necessidade de correções | 3 | 3 | 9 (Médio) | Mitigar | Revisão criteriosa do edital; Justificativa técnica das especificações; Consulta prévia ao mercado | Setor de Licitações |
+
+3.3. Fase de Execução Contratual
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Estratégia | Medidas de Controle/Mitigação | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|------------|-------------------------------|------------|
+| 9 | Atraso na disponibilização das licenças | Problemas administrativos do fornecedor; Falhas na comunicação | Atraso no início do uso; Prejuízo às atividades | 3 | 4 | 12 (Alto) | Transferir/Mitigar | Cláusulas de penalidade; Cronograma detalhado; Comunicação eficiente | Gestor/Fiscal do Contrato |
+| 10 | Indisponibilidade dos serviços | Problemas técnicos dos fabricantes; Falhas de conectividade | Interrupção do uso; Prejuízo às atividades | 3 | 4 | 12 (Alto) | Transferir/Mitigar | Acordo de Nível de Serviço (SLA); Plano de contingência; Suporte técnico adequado | Fiscal do Contrato |
+| 11 | Alterações nas políticas de uso ou funcionalidades | Decisões unilaterais dos fabricantes; Evolução tecnológica | Impacto nas atividades; Necessidade de adaptação | 3 | 3 | 9 (Médio) | Aceitar/Mitigar | Monitoramento das políticas; Cláusulas contratuais de proteção; Plano de adaptação | Fiscal do Contrato |
+| 12 | Vazamento de dados sensíveis | Vulnerabilidades de segurança; Uso inadequado | Danos à imagem; Sanções legais (LGPD) | 2 | 5 | 10 (Alto) | Mitigar | Configurações adequadas de segurança; Treinamento dos usuários; Monitoramento de uso | Fiscal do Contrato |
+| 13 | Aumento significativo de preços na renovação | Mudanças nas políticas comerciais; Variação cambial | Orçamento insuficiente; Descontinuidade do uso | 4 | 4 | 16 (Alto) | Mitigar | Previsão orçamentária adequada; Cláusulas de limitação de reajuste; Análise de alternativas | Gestor do Contrato |
+
+4. ALOCAÇÃO DE RISCOS
+
+A alocação de riscos entre contratante e contratado considerou a natureza do risco, o beneficiário das prestações a que se vincula e a capacidade de cada parte para melhor gerenciá-lo.
+
+4.1. Riscos alocados ao Contratado
+
+- Atraso na disponibilização das licenças
+- Problemas no suporte técnico
+- Fornecimento de licenças irregulares ou não oficiais
+- Indisponibilidade dos serviços por problemas do fornecedor
+
+4.2. Riscos alocados à Administração
+
+- Dimensionamento inadequado do número de licenças
+- Especificação inadequada dos tipos de licenças
+- Uso inadequado das ferramentas pelos servidores
+- Alterações nas políticas de uso ou funcionalidades pelos fabricantes
+
+4.3. Riscos compartilhados
+
+- Variação cambial
+- Mudanças nas políticas comerciais dos fabricantes
+- Questões de segurança e privacidade de dados
+
+5. MONITORAMENTO E REVISÃO
+
+O Mapa de Riscos será monitorado e revisado periodicamente durante a execução do contrato, com as seguintes ações:
+
+- Verificação mensal da efetividade das medidas de controle
+- Reavaliação dos riscos a cada 3 meses
+- Atualização do Mapa de Riscos quando surgirem novos riscos
+- Registro das ocorrências e das ações tomadas
+
+6. APROVAÇÃO
+
+Natal, 15 de junho de 2024.
+
+___________________________________________
+Paulo Roberto Santos
+Analista de TI
+
+___________________________________________
+Carla Mendes
+Coordenadora de Tecnologia da Informação

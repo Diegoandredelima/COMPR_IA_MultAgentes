@@ -1,0 +1,52 @@
+termo_referencia:
+  titulo: "Termo de Referência – Manutenção de Climatizadores"
+  elaborado_por: "João da Silva – Coordenação de Logística"
+  data: "2025-05-23"
+
+  objeto:
+    descricao: "Contratação de empresa especializada para manutenção preventiva e corretiva de 30 climatizadores."
+    local_execucao: "Prédios da Secretaria X"
+    prazo: "12 meses"
+    prorrogação: "Permitida até o limite legal"
+
+  fundamentacao:
+    etp_ref: "ETP-2025-001"
+    justificativa: "Garantia do funcionamento contínuo de climatização em áreas técnicas e administrativas."
+
+  solucao:
+    abrangencia: "Serviços técnicos com peças, visitas mensais e plantão emergencial"
+    ciclo_vida: "Inclui manutenção, substituição de componentes e suporte técnico"
+
+  requisitos:
+    tecnicos:
+      - "Peças originais"
+      - "Relatório técnico mensal"
+      - "Atestados de capacidade"
+    administrativos:
+      - "Prazo de atendimento de 48h"
+      - "Equipe identificada"
+  
+  execucao:
+    tipo: "Execução sob demanda com visitas mensais fixas"
+    equipe: "Técnicos com certificação"
+
+  gestao:
+    fiscal: "Lucas Ferreira"
+    acompanhamento: "Relatório e checklists mensais"
+
+  medicao_pagamento:
+    medicao: "Checklist assinado e relatório técnico aprovado"
+    pagamento: "Mensal, após aceite do fiscal"
+
+  selecao:
+    modalidade: "Pregão eletrônico"
+    criterio: "Menor preço global"
+    habilitacao: "Certidão técnica + experiência mínima de 12 meses"
+
+  valor_estimado:
+    total: "R$ 45.000,00"
+    base: "PNCP + 3 cotações"
+    planilha: "Anexo I"
+
+  orcamento:
+    dotacao: "UG 004 – Despesa 339039 – Fonte 100"

@@ -1,0 +1,170 @@
+# Perguntas Frequentes sobre Termos de Referência (TR)
+
+## 1. Aspectos Gerais
+
+### 1.1. O que é um Termo de Referência (TR)?
+O Termo de Referência é um documento que contém os elementos necessários e suficientes para caracterizar o objeto da licitação, com nível de precisão adequado para sua perfeita identificação. É o documento que estabelece a conexão entre a contratação e o planejamento existente, expondo o alinhamento da contratação à estratégia do órgão. Está previsto no art. 6º, inciso XXIII, da Lei nº 14.133/2021.
+
+### 1.2. Qual a diferença entre Termo de Referência e Projeto Básico?
+Na Lei nº 14.133/2021, o Termo de Referência é utilizado para aquisição de bens e contratação de serviços, enquanto o Projeto Básico é utilizado para obras e serviços de engenharia. Ambos têm a função de definir o objeto da contratação, mas com especificidades próprias de cada tipo de objeto.
+
+### 1.3. Quem deve elaborar o Termo de Referência?
+O Termo de Referência deve ser elaborado pelo setor requisitante, com apoio técnico de outros setores quando necessário. É importante que seja elaborado por quem conhece tecnicamente o objeto a ser contratado e a necessidade a ser atendida.
+
+### 1.4. O Termo de Referência pode ser alterado após a publicação do edital?
+Em regra, não. Alterações substanciais no Termo de Referência após a publicação do edital podem caracterizar modificação do objeto, exigindo a republicação do edital e a reabertura do prazo para apresentação de propostas. Pequenos ajustes que não afetem a formulação das propostas podem ser realizados por meio de esclarecimentos ou retificações.
+
+### 1.5. É possível utilizar modelos padronizados de Termo de Referência?
+Sim, é possível e recomendável utilizar modelos padronizados, desde que adaptados às especificidades de cada contratação. A padronização contribui para a eficiência e segurança jurídica do processo de contratação.
+
+## 2. Conteúdo do Termo de Referência
+
+### 2.1. Quais elementos são obrigatórios em um Termo de Referência?
+Conforme o art. 6º, inciso XXIII, da Lei nº 14.133/2021, o Termo de Referência deve conter elementos capazes de propiciar a avaliação do custo pela Administração, a definição dos métodos, a estratégia de suprimento, o cronograma, com a data e o local de entrega, e os procedimentos de fiscalização e gerenciamento do contrato.
+
+### 2.2. Como descrever adequadamente o objeto no Termo de Referência?
+O objeto deve ser descrito de forma clara, precisa e suficiente, evitando especificações excessivas, irrelevantes ou desnecessárias que limitem a competição. Deve responder às perguntas: O quê? Quanto? Onde? Quando? Como?
+
+### 2.3. Como elaborar a justificativa da contratação?
+A justificativa deve demonstrar a necessidade da contratação, a relação entre a demanda e a quantidade a ser contratada, e os benefícios diretos e indiretos que resultarão da contratação. Deve ser fundamentada em dados objetivos e, quando possível, relacionada aos objetivos estratégicos da instituição.
+
+### 2.4. Como definir as especificações técnicas do objeto?
+As especificações técnicas devem ser objetivas e precisas, definindo as características essenciais do objeto para atender à necessidade da Administração. Devem ser evitadas especificações que direcionem para marcas ou modelos específicos, salvo quando tecnicamente justificável.
+
+### 2.5. Como estabelecer os critérios de aceitação do objeto?
+Os critérios de aceitação devem ser objetivos e mensuráveis, permitindo verificar se o objeto entregue atende às especificações estabelecidas. Devem ser definidos os procedimentos para recebimento provisório e definitivo, bem como os responsáveis por cada etapa.
+
+### 2.6. Como definir as obrigações da contratante e da contratada?
+As obrigações devem ser definidas de forma clara e detalhada, considerando as especificidades do objeto e as responsabilidades de cada parte. Devem ser incluídas todas as obrigações necessárias para a correta execução do contrato, incluindo aspectos relacionados à legislação trabalhista, previdenciária e ambiental, quando aplicável.
+
+### 2.7. Como estabelecer as sanções administrativas?
+As sanções devem ser proporcionais à gravidade das infrações, observando os limites e procedimentos previstos na Lei nº 14.133/2021. Devem ser definidas as condutas consideradas infrações e as respectivas penalidades, bem como os procedimentos para aplicação das sanções.
+
+### 2.8. Como realizar a estimativa de preços?
+A estimativa de preços deve ser realizada com base em pesquisa de preços, utilizando fontes diversificadas, conforme metodologia estabelecida na legislação vigente. Deve ser apresentada a memória de cálculo e a metodologia utilizada para a estimativa.
+
+## 3. Tipos Específicos de Contratação
+
+### 3.1. Quais as particularidades de um TR para aquisição de bens?
+Para aquisição de bens, o TR deve focar nas especificações técnicas detalhadas, critérios de aceitação, condições de garantia e assistência técnica, e procedimentos de entrega e recebimento.
+
+### 3.2. Quais as particularidades de um TR para contratação de serviços continuados com dedicação exclusiva de mão de obra?
+Para serviços continuados com dedicação exclusiva de mão de obra, o TR deve definir os postos de trabalho, qualificações necessárias, produtividade de referência, materiais e equipamentos a serem fornecidos, mecanismos de controle de frequência e qualidade, e disposições sobre transição contratual.
+
+### 3.3. Quais as particularidades de um TR para contratação de serviços continuados sem dedicação exclusiva de mão de obra?
+Para serviços continuados sem dedicação exclusiva de mão de obra, o TR deve focar nos resultados esperados, níveis mínimos de serviço, mecanismos de avaliação da qualidade, e forma de medição e pagamento.
+
+### 3.4. Quais as particularidades de um TR para contratação de serviços não continuados?
+Para serviços não continuados, o TR deve definir claramente o escopo dos serviços, cronograma de execução, produtos ou resultados esperados, e critérios de aceitação.
+
+### 3.5. Quais as particularidades de um TR para contratação de tecnologia da informação e comunicação?
+Para contratações de TIC, o TR deve observar as disposições específicas da legislação, definir requisitos de segurança da informação, estabelecer níveis de serviço e mecanismos de avaliação, e prever a transferência de conhecimento e transição contratual.
+
+## 4. Instrumento de Medição de Resultado (IMR)
+
+### 4.1. O que é o Instrumento de Medição de Resultado (IMR)?
+O IMR é um mecanismo que define, em bases compreensíveis, tangíveis, objetivamente observáveis e comprováveis, os níveis esperados de qualidade da prestação do serviço e respectivas adequações de pagamento. É utilizado para aferição da qualidade da prestação dos serviços.
+
+### 4.2. Quando devo utilizar o IMR?
+O IMR deve ser utilizado preferencialmente para a contratação de serviços, especialmente os continuados, como forma de garantir a qualidade da prestação e vincular o pagamento aos resultados efetivamente alcançados.
+
+### 4.3. Como elaborar um IMR eficiente?
+Um IMR eficiente deve conter indicadores objetivos e mensuráveis, com metas e faixas de ajuste no pagamento claramente definidas. Deve ser equilibrado, considerando aspectos relevantes da prestação do serviço, e viável de ser aplicado na prática.
+
+### 4.4. Quais os principais indicadores que podem ser utilizados em um IMR?
+Os indicadores variam conforme o tipo de serviço, mas geralmente incluem aspectos como: cumprimento de prazos, qualidade técnica, disponibilidade, satisfação do usuário, conformidade com normas e procedimentos, entre outros.
+
+### 4.5. Como aplicar as glosas com base no IMR?
+As glosas devem ser aplicadas de forma proporcional ao descumprimento dos indicadores, conforme faixas de ajuste previamente definidas no IMR. É importante que o procedimento para aplicação das glosas esteja claramente definido no TR e no contrato.
+
+## 5. Aspectos Práticos e Procedimentais
+
+### 5.1. Como iniciar a elaboração de um TR?
+Inicie com um planejamento adequado, identificando claramente a necessidade a ser atendida e realizando estudos técnicos preliminares. Consulte modelos e exemplos disponíveis, adaptando-os às especificidades da contratação.
+
+### 5.2. Quais documentos devem ser consultados para elaborar um TR?
+Devem ser consultados a legislação aplicável, normas técnicas, estudos técnicos preliminares, planos institucionais, contratos anteriores similares, e orientações dos órgãos de controle.
+
+### 5.3. Como garantir que o TR não restrinja a competição?
+Evite especificações excessivas, irrelevantes ou desnecessárias, bem como direcionamento para marcas ou modelos específicos sem justificativa técnica. Utilize especificações que garantam a qualidade necessária, mas que permitam a participação do maior número possível de fornecedores.
+
+### 5.4. Como lidar com a necessidade de marca específica?
+A indicação de marca específica só é permitida em casos excepcionais, quando tecnicamente justificável, como para fins de padronização, compatibilidade com equipamentos existentes, ou quando comprovadamente não houver alternativa no mercado. Nestes casos, a justificativa técnica deve ser robusta e documentada.
+
+### 5.5. Como definir os prazos de entrega ou execução?
+Os prazos devem ser realistas e factíveis, considerando a complexidade do objeto, as condições de mercado, e as necessidades da Administração. Devem ser evitados prazos excessivamente curtos, que possam restringir a competição, ou excessivamente longos, que possam comprometer o atendimento da necessidade.
+
+### 5.6. Como definir as condições de pagamento?
+As condições de pagamento devem observar os prazos previstos na legislação e considerar o fluxo de caixa da Administração. Para serviços continuados, é recomendável estabelecer pagamentos mensais, vinculados à efetiva prestação dos serviços e, quando aplicável, aos resultados alcançados.
+
+### 5.7. Como tratar a subcontratação no TR?
+O TR deve definir claramente se a subcontratação é permitida e, em caso positivo, em quais condições e limites. A subcontratação deve ser tratada como exceção, não como regra, e deve ser limitada a partes específicas do objeto, quando justificável tecnicamente.
+
+### 5.8. Como definir a vigência do contrato?
+A vigência do contrato deve ser estabelecida considerando o tempo necessário para a execução do objeto e as disposições da Lei nº 14.133/2021. Para serviços continuados, pode ser estabelecida vigência inicial de até 5 anos, com possibilidade de prorrogação em casos específicos.
+
+### 5.9. Como tratar a garantia contratual no TR?
+O TR deve definir se será exigida garantia contratual e, em caso positivo, em qual modalidade e percentual, observando os limites previstos na Lei nº 14.133/2021. A exigência de garantia deve ser justificada considerando a complexidade do objeto e os riscos envolvidos.
+
+### 5.10. Como o TR se relaciona com o edital de licitação?
+O TR é parte integrante do edital de licitação, fornecendo os elementos técnicos necessários para a definição do objeto e das condições de contratação. O edital complementa o TR com os aspectos jurídicos e procedimentais da licitação.
+
+## 6. Erros Comuns e Como Evitá-los
+
+### 6.1. Quais os erros mais comuns na elaboração de um TR?
+Os erros mais comuns incluem: descrição genérica do objeto, especificações excessivas ou restritivas, ausência de justificativa adequada, estimativa de preços inadequada, obrigações genéricas ou insuficientes, sanções desproporcionais, e ausência de critérios de aceitação.
+
+### 6.2. Como evitar a descrição genérica do objeto?
+Descreva o objeto de forma clara, precisa e suficiente, especificando todas as características essenciais. Utilize linguagem técnica apropriada e evite termos ambíguos ou imprecisos.
+
+### 6.3. Como evitar especificações excessivas ou restritivas?
+Estabeleça especificações técnicas que garantam a qualidade necessária, sem direcionar para marcas ou modelos específicos, salvo quando tecnicamente justificável. Foque nas características essenciais para atender à necessidade da Administração.
+
+### 6.4. Como evitar a ausência de justificativa adequada?
+Elabore justificativa detalhada, demonstrando a relação entre a demanda e a quantidade a ser contratada, bem como os benefícios esperados. Utilize dados objetivos e, quando possível, relacione a contratação aos objetivos estratégicos da instituição.
+
+### 6.5. Como evitar estimativa de preços inadequada?
+Realize pesquisa de preços abrangente, utilizando fontes diversificadas e metodologia adequada, conforme a legislação vigente. Documente detalhadamente a metodologia utilizada e apresente memória de cálculo para a estimativa.
+
+### 6.6. Como evitar obrigações genéricas ou insuficientes?
+Defina de forma clara e detalhada as obrigações da contratante e da contratada, considerando as especificidades do objeto. Inclua todas as obrigações necessárias para a correta execução do contrato.
+
+### 6.7. Como evitar sanções desproporcionais?
+Estabeleça sanções proporcionais à gravidade das infrações, observando os limites e procedimentos previstos na legislação. Defina claramente as condutas consideradas infrações e as respectivas penalidades.
+
+### 6.8. Como evitar a ausência de critérios de aceitação?
+Defina critérios objetivos e mensuráveis para aceitação do objeto, considerando as especificidades da contratação. Estabeleça os procedimentos para recebimento provisório e definitivo, bem como os responsáveis por cada etapa.
+
+## 7. Legislação e Normas
+
+### 7.1. Quais as principais disposições da Lei nº 14.133/2021 sobre o TR?
+A Lei nº 14.133/2021 define o TR no art. 6º, inciso XXIII, e estabelece sua obrigatoriedade para a aquisição de bens e contratação de serviços. A lei também estabelece diversos requisitos para a contratação pública que devem ser observados na elaboração do TR.
+
+### 7.2. Quais as principais disposições do Decreto Estadual nº 32.449/2023 sobre o TR?
+O Decreto Estadual nº 32.449/2023 regulamenta a aplicação da Lei nº 14.133/2021 no âmbito do Estado, estabelecendo procedimentos específicos para a elaboração e aprovação do TR, bem como para a condução do processo de contratação.
+
+### 7.3. Existem normas técnicas que devem ser observadas na elaboração do TR?
+Sim, dependendo do objeto da contratação, podem existir normas técnicas específicas que devem ser observadas na elaboração do TR. É importante consultar as normas técnicas aplicáveis ao objeto, como as normas ABNT, ISO, entre outras.
+
+### 7.4. Como tratar as disposições sobre sustentabilidade no TR?
+O TR deve incluir, quando aplicável, critérios e práticas de sustentabilidade, conforme previsto na legislação. Estes critérios devem ser objetivos e relacionados ao objeto da contratação, podendo abranger aspectos ambientais, sociais e econômicos.
+
+### 7.5. Como tratar as disposições sobre acessibilidade no TR?
+O TR deve incluir, quando aplicável, requisitos de acessibilidade, conforme previsto na legislação. Estes requisitos devem garantir o acesso de pessoas com deficiência ou mobilidade reduzida aos bens e serviços contratados.
+
+## 8. Recursos e Suporte
+
+### 8.1. Onde encontrar modelos e exemplos de TR?
+Modelos e exemplos de TR podem ser encontrados na base de conhecimento da Secretaria de Administração, em sites de órgãos públicos, e em publicações especializadas em contratações públicas.
+
+### 8.2. Quem pode auxiliar na elaboração do TR?
+A elaboração do TR pode contar com o auxílio da equipe de licitações, da assessoria jurídica, e de especialistas técnicos no objeto da contratação. É importante buscar apoio quando necessário, especialmente para contratações complexas.
+
+### 8.3. Existem cursos ou treinamentos sobre elaboração de TR?
+Sim, existem diversos cursos e treinamentos sobre elaboração de TR, oferecidos por instituições públicas e privadas. A capacitação contínua é fundamental para a melhoria da qualidade dos TRs e, consequentemente, das contratações públicas.
+
+### 8.4. Como obter orientações específicas sobre casos complexos?
+Para casos complexos, é recomendável consultar a assessoria jurídica do órgão, bem como precedentes dos órgãos de controle e da jurisprudência. Também é possível realizar consultas formais aos órgãos de controle em casos de dúvidas específicas.
+
+### 8.5. Quais ferramentas podem auxiliar na elaboração do TR?
+Existem diversas ferramentas que podem auxiliar na elaboração do TR, como editores de texto com modelos predefinidos, sistemas de gestão de contratações, bases de conhecimento, e ferramentas de pesquisa de preços. A utilização destas ferramentas pode contribuir para a eficiência e qualidade do processo de elaboração do TR.

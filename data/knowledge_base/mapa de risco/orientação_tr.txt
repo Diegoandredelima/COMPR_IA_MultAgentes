@@ -1,0 +1,5 @@
+# Documentos específicos para o agente MAPA DE RISCO
+	/minutas_modelos     # Modelos de MAPA DE RISCO
+	/exemplos            # Exemplos de MAPA DE RISCO bem-sucedidos
+	/manuais             # Manuais e guias sobre MAPA DE RISCO
+	/lei_trechos         # Trechos da Lei 14.133 específicos para MAPA DE RISCO

@@ -1,0 +1,37 @@
+DFD: Guia Rápido de Preenchimento (Passo a Passo)
+Este guia rápido apresenta os passos essenciais para a elaboração do Documento de Formalização de Demanda (DFD), conforme a Lei nº 14.133/2021 e o Decreto Estadual nº 32.449/2023.
+
+Passo 1: Identificação da Demanda
+
+O quê? Qual o tipo de contratação (bens, serviços, obras)?
+Nome? Descreva sucintamente o objeto (Ex: Aquisição de Computadores, Contratação de Serviços de Limpeza, Construção de Galpão).
+Natureza? É uma demanda nova, prorrogação, alteração?
+Passo 2: Justificativa da Necessidade (O Coração do DFD!)
+
+Problema/Necessidade: Explique por que a contratação é necessária. Qual problema será resolvido ou qual lacuna será preenchida?
+Ex: "Equipamentos atuais obsoletos geram baixa produtividade."
+Objetivos: O que se espera alcançar com esta contratação?
+Ex: "Aumentar a eficiência operacional e garantir a segurança dos dados."
+Alinhamento: Se possível, conecte a demanda com planos estratégicos ou o Plano de Contratações Anual (PCA).
+Passo 3: Requisitos Essenciais
+
+Quantidade: Quantos itens, horas, metros quadrados? Seja específico.
+Ex: "20 notebooks", "1.500 horas/mês", "250 m² de pavimentação".
+Especificações Mínimas: O que é indispensável para o bem ou serviço funcionar? (Cor, tamanho, funcionalidades, certificações, atividades a serem executadas, etc.).
+ATENÇÃO: Evite indicar marcas, foque nas características.
+Local: Onde o bem será entregue ou o serviço/obra será executado?
+Prazo: Há alguma data limite para a entrega/execução? Se sim, justifique.
+Sustentabilidade: Há requisitos ambientais ou sociais a serem considerados?
+Passo 4: Responsáveis pela Demanda
+
+Identifique-se: Nome completo, matrícula, cargo, setor e contato (telefone/e-mail) do servidor que está formalizando a demanda.
+Passo 5: Revisão Final e Encaminhamento
+
+Confira: O DFD está claro, objetivo e completo? Todas as informações são precisas?
+Assine: Assine o documento.
+Encaminhe: Envie o DFD para a área responsável pelas contratações/licitações da sua instituição.
+Lembre-se:
+
+Clareza é chave: Facilite a compreensão para quem vai analisar sua demanda.
+Justifique bem: Um bom DFD evita dúvidas e agiliza o processo.
+Este é o ponto de partida: A precisão do DFD impacta todas as fases da contratação!

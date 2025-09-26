@@ -1,0 +1,190 @@
+Manual de Orientação para a Construção do Termo de Referência (TR) / Projeto Básico (PB)
+1. Introdução
+O Termo de Referência (TR) ou Projeto Básico (PB) é um documento crucial na fase de planejamento da contratação pública, conforme exigido pela Lei nº 14.133, de 1º de abril de 2021 (Nova Lei de Licitações e Contratos Administrativos), e regulamentado, no âmbito do Estado do Rio Grande do Norte, pelo Decreto Estadual nº 32.449, de 07 de março de 2023.
+
+Ele sucede o Estudo Técnico Preliminar (ETP) e a Pesquisa de Preços, transformando as necessidades e soluções identificadas em requisitos e especificações detalhadas do objeto a ser contratado. O TR/PB serve como base para a elaboração do edital de licitação, para a análise das propostas dos licitantes e para a gestão e fiscalização do contrato.
+
+Este manual visa orientar os servidores e as equipes responsáveis pela elaboração do TR/PB, garantindo que todas as informações essenciais sejam claras, objetivas e em conformidade com a legislação, contribuindo para a segurança jurídica e o sucesso da contratação.
+
+2. O que é o TR/PB e sua importância?
+O Termo de Referência (para bens e serviços em geral) e o Projeto Básico (para obras e serviços de engenharia) são os documentos que definem de forma precisa e completa o objeto da contratação. Eles contêm os elementos necessários e suficientes, com nível de precisão adequado, para caracterizar o bem ou serviço, permitindo a estimativa de custo e a definição dos métodos e prazos de execução.
+
+Sua importância é central para:
+
+Clareza do Objeto: Descrever de forma inequívoca o que a Administração deseja contratar, evitando dúvidas e interpretações diversas.
+Competitividade: Permitir que todos os potenciais licitantes compreendam a demanda e apresentem propostas compatíveis e competitivas.
+Base para o Edital: Fornecer os subsídios para a elaboração das cláusulas do edital de licitação, como especificações, requisitos de habilitação, critérios de julgamento e condições de execução.
+Controle e Fiscalização: Servir como parâmetro para o acompanhamento e a fiscalização da execução contratual, garantindo que o contratado entregue o que foi acordado.
+Alinhamento Legal: Assegurar que a contratação esteja em conformidade com os princípios e exigências da Nova Lei de Licitações.
+Redução de Riscos: Minimizar riscos de conflitos, aditivos desnecessários e falhas na execução do contrato, ao detalhar as expectativas da Administração.
+3. Responsabilidade pela elaboração do TR/PB
+A elaboração do TR/PB é uma responsabilidade primordial da unidade requisitante, ou da equipe técnica multidisciplinar que detém o conhecimento técnico sobre o objeto da contratação. Essa equipe deve ter participado das etapas anteriores (DFD, ETP) e possuir expertise para detalhar as especificações e condições necessárias. A área de contratações/licitações e a assessoria jurídica devem apoiar na revisão e adequação às normas licitatórias e contratuais.
+
+4. Conteúdo Mínimo do TR/PB (Conforme Art. 6º, XXIII e XXV, e Art. 25 da Lei nº 14.133/2021 e Art. 28 do Decreto Estadual nº 32.449/2023)
+O Termo de Referência ou Projeto Básico deve conter, no mínimo, os seguintes elementos:
+
+1. Definição do Objeto:
+* Descrição do Objeto: Descrição concisa e clara do bem, serviço ou obra.
+* Natureza: Identificar se é aquisição de bens, prestação de serviços, execução de obras, etc.
+* Justificativa da Contratação: Retomar e aprofundar a necessidade e os benefícios esperados, conforme ETP.
+
+2. Fundamentação da Contratação:
+* Do DFD e ETP: Indicar os números dos documentos que antecederam o TR/PB.
+* Vinculação com o Planejamento: Se alinhado ao PCA, Plano Estratégico, etc.
+
+3. Requisitos da Contratação:
+* Especificações Técnicas: Detalhamento das características do bem (modelo, cor, dimensões, materiais, normas técnicas aplicáveis), do serviço (atividades, metodologia, qualificação da equipe, prazos, resultados esperados) ou da obra (memoriais descritivos, projetos, especificações de materiais e execução).
+* Qualidade e Desempenho: Requisitos de qualidade, nível de desempenho, certificações, normas técnicas (ABNT, ISO), garantias.
+* Sustentabilidade: Critérios e práticas de sustentabilidade ambiental, social e de governança que deverão ser exigidos (uso de materiais recicláveis, eficiência energética, acessibilidade, responsabilidade social).
+* Segurança: Requisitos de segurança para o objeto e para a execução (ex: normas de saúde e segurança do trabalho).
+* Infraestrutura/Suporte: Requisitos de infraestrutura necessária, compatibilidade tecnológica, suporte técnico, treinamento.
+
+4. Modelo de Execução do Objeto:
+* Descrever como o contrato será executado, a metodologia, os prazos de entrega/execução, as etapas, os locais.
+* Para serviços contínuos, definir regime de execução (por escopo, por unidade de medida, por resultado, etc.).
+
+5. Modelo de Gestão e Fiscalização do Contrato:
+* Detalhar como a Administração realizará o acompanhamento e a fiscalização da execução.
+* Prever os mecanismos de avaliação da qualidade, os indicadores de desempenho, as metas e os instrumentos de medição.
+* Indicar quem será o gestor e o fiscal do contrato (se já for possível).
+
+6. Critérios de Medição e Pagamento:
+* Definir como o objeto será medido para fins de pagamento (por etapa, por entrega, por produtividade, por resultado).
+* Prever as condições de pagamento e os prazos.
+
+7. Critérios de Seleção do Fornecedor/Licitante:
+* Critérios de Habilitação: Requisitos jurídicos, fiscais, técnicos e econômico-financeiros para que o licitante possa participar (capacidade técnica, atestados, balanços, etc.).
+* Critérios de Julgamento da Proposta: Qual o critério que será utilizado para escolher a proposta mais vantajosa (menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico, maior desconto sobre tabela, ou melhor preço de combinação de itens).
+
+8. Estimativa do Valor da Contratação:
+* Apresentar o valor estimado da contratação, obtido na Pesquisa de Preços, com a devida indicação da metodologia.
+* Anexar o Relatório de Pesquisa de Preços.
+
+9. Adequação Orçamentária:
+* Informar a existência de recursos orçamentários para a despesa.
+
+10. Matriz de Riscos (quando for o caso):
+* Apresentar a matriz de riscos identificados no ETP, com a alocação de responsabilidades entre a Administração e o futuro contratado.
+* Detalhar quais riscos são assumidos pela Administração e quais serão transferidos ao contratado, com as respectivas medidas de mitigação/contingência.
+
+11. Sanções Administrativas:
+* Citar as sanções aplicáveis em caso de descumprimento contratual, conforme a Lei nº 14.133/2021.
+
+12. Prazo de Execução do Contrato:
+* Definir o prazo de vigência e/ou de execução do contrato.
+
+
+5. Estrutura Sugerida para o Termo de Referência (TR)
+[NOME DA INSTITUIÇÃO/ÓRGÃO PÚBLICO]
+[NOME DA UNIDADE REQUISITANTE/ELABORADORA]
+
+TERMO DE REFERÊNCIA (TR) / PROJETO BÁSICO (PB)
+
+Processo Administrativo nº: [Número do processo administrativo]
+DFD nº: [Número do Documento de Formalização de Demanda]
+ETP nº: [Número do Estudo Técnico Preliminar]
+Data: [DD/MM/AAAA]
+
+1. INTRODUÇÃO E OBJETO
+
+1.1. Objeto da Contratação:
+    [Descrição concisa e clara do bem/serviço/obra a ser contratado.]
+1.2. Justificativa da Contratação (Problema/Necessidade):
+    [Retomar a necessidade/problema e os benefícios esperados, conforme ETP.]
+1.3. Alinhamento com o Planejamento Institucional:
+    [Indicar se a demanda está alinhada ao PCA, Plano Estratégico, etc.]
+
+2. REQUISITOS DA CONTRATAÇÃO
+
+2.1. Especificações Técnicas e Funcionais:
+    [Detalhar o objeto: características, desempenho, funcionalidades, modelos, materiais, etc. Anexar projetos, memoriais, plantas, se for o caso.]
+2.2. Requisitos de Qualidade e Desempenho:
+    [Normas técnicas (ABNT, ISO), certificações, garantia, níveis de serviço esperados.]
+2.3. Requisitos de Sustentabilidade:
+    [Critérios ambientais, sociais e de governança a serem exigidos.]
+2.4. Requisitos de Segurança:
+    [Normas de segurança aplicáveis ao objeto ou à execução.]
+2.5. Outros Requisitos Específicos:
+    [Compatibilidade, integração, treinamento, suporte técnico, etc.]
+
+3. QUANTITATIVOS E LOCAL DE EXECUÇÃO/ENTREGA
+
+3.1. Quantitativos:
+    [Especificar a quantidade total e as unidades de medida.]
+3.2. Local de Execução/Entrega:
+    [Endereço(s) completo(s) onde o bem será entregue ou o serviço/obra será executado.]
+3.3. Prazo de Execução/Entrega:
+    [Definir o prazo esperado para a execução do serviço, entrega do bem ou conclusão da obra. (Ex: em X dias após assinatura do contrato, ou em etapas, etc.).]
+
+4. MODELO DE EXECUÇÃO DO OBJETO
+
+[Descrever a forma como o bem/serviço/obra será entregue ou executado. Ex: para serviços, se será contínuo ou não, por escopo, por unidade de medida, por resultado, com ou sem dedicação exclusiva de mão de obra. Detalhar etapas, fases, fluxos, etc.]
+
+5. MODELO DE GESTÃO E FISCALIZAÇÃO DO CONTRATO
+
+[Detalhar como a Administração irá acompanhar a execução contratual: reuniões periódicas, relatórios, indicadores de desempenho, sanções, etc. Indicar se haverá gestor e fiscal.]
+
+6. CRITÉRIOS DE MEDIÇÃO E PAGAMENTO
+
+[Definir como as medições de execução/entrega serão realizadas e as condições e prazos para o pagamento. Ex: pagamento mensal, após ateste da nota fiscal, mediante apresentação de relatórios de desempenho, por etapas da obra, etc.]
+
+7. CRITÉRIOS DE SELEÇÃO DO FORNECEDOR/LICITANTE
+
+7.1. Critérios de Habilitação:
+    [Listar os documentos e requisitos mínimos para habilitação jurídica, fiscal, social, trabalhista, econômico-financeira e técnico-profissional.]
+7.2. Critério de Julgamento da Proposta:
+    [Indicar o critério de julgamento da licitação, conforme Art. 33 da Lei nº 14.133/2021. Ex: Menor Preço, Melhor Técnica e Preço, etc. Justificar a escolha do critério se não for o de menor preço.]
+
+8. VALOR ESTIMADO DA CONTRATAÇÃO E ADEQUAÇÃO ORÇAMENTÁRIA
+
+8.1. Valor Estimado:
+    [Apresentar o valor total estimado para a contratação, em número e por extenso, conforme Relatório de Pesquisa de Preços.]
+    * Valor Total Estimado: R$ [Valor numérico] ([Valor por extenso])
+8.2. Anexo: Relatório de Pesquisa de Preços (Seção [Número da Seção no processo]).
+8.3. Adequação Orçamentária:
+    [Declaração de que a despesa possui previsão orçamentária. Indicar dotação orçamentária se possível.]
+
+9. MATRIZ DE RISCOS DA CONTRATAÇÃO (se aplicável)
+[Inserir a Matriz de Riscos, ou fazer referência ao documento anexo. Deve detalhar os riscos identificados, sua probabilidade, impacto, e a alocação de responsabilidades (Administração ou Contratado), com as respectivas medidas de tratamento.]
+* ( ) Vide Anexo A - Matriz de Riscos.
+
+10. SANÇÕES ADMINISTRATIVAS
+[Referenciar as sanções administrativas aplicáveis, conforme Art. 156 e seguintes da Lei nº 14.133/2021.]
+
+11. DEMAIS DISPOSIÇÕES
+[Cláusulas adicionais relevantes para a contratação que não se encaixem nos itens anteriores.]
+
+12. CONCLUSÃO E ENCAMINHAMENTO
+
+O presente Termo de Referência (ou Projeto Básico) foi elaborado para subsidiar o processo de licitação de [Objeto da Contratação], visando a obtenção da solução mais vantajosa para a Administração.
+
+Encaminha-se o presente documento para a área de licitações para as providências de elaboração do edital.
+
+
+[Local – Cidade/RN], [Dia] de [Mês] de [Ano].
+
+ELABORADORES:
+
+[NOME COMPLETO DO ELABORADOR 1]
+[Cargo/Função]
+[Matrícula]
+
+[NOME COMPLETO DO ELABORADOR 2 (se houver)]
+[Cargo/Função]
+[Matrícula]
+
+(Adicionar mais linhas conforme a quantidade de elaboradores da equipe)
+
+APROVAÇÃO DA UNIDADE REQUISITANTE:
+
+[NOME COMPLETO DO RESPONSÁVEL PELA UNIDADE REQUISITANTE (APROVADOR)]
+[Cargo/Função]
+[Unidade]
+
+Observações Importantes:
+
+Este modelo é genérico e deve ser adaptado rigorosamente à complexidade e especificidade de cada contratação.
+Para obras e serviços de engenharia, o Projeto Básico exige um nível de detalhe técnico muito maior, incluindo projetos, plantas, memoriais descritivos, orçamento detalhado, cronograma físico-financeiro, etc.
+A elaboração do TR/PB exige conhecimento técnico aprofundado do objeto.
+Sempre consulte a assessoria jurídica para revisão do TR/PB antes da sua aprovação final, especialmente quanto aos critérios de habilitação, julgamento e alocação de riscos.
+

@@ -1,0 +1,138 @@
+[NOME COMPLETO DA INSTITUICAO/ORGAO PUBLICO]
+[NOME DA UNIDADE RESPONSAVEL PELA GESTAO DE RISCOS]
+
+---
+
+MAPA DE RISCOS DA CONTRATACAO DE [OBJETO DA CONTRATACAO]
+
+Processo Administrativo no: [Numero do processo que contem a contratacao]
+Referencia (DFD no): [Numero do Documento de Formalizacao de Demanda]
+Referencia (ETP no): [Numero do Estudo Tecnico Preliminar (se aplicavel)]
+Data da Elaboracao/Ultima Revisao: XX de XXXXX de 202X
+Fase da Contratacao a que se refere o Mapa:
+- ( ) Planejamento (Pre-Edital)
+- ( ) Selecao do Fornecedor (Fase Externa da Licitacao)
+- ( ) Execucao Contratual
+- ( ) Outra (especificar): _________________________________________________
+
+---
+
+1. INTRODUCAO
+
+Este documento apresenta o Mapa de Riscos da contratacao de [Repetir o Objeto da Contratacao], em conformidade com as diretrizes da Lei no 14.133, de 1o de abril de 2021 (Nova Lei de Licitacoes e Contratos Administrativos), e do Decreto Estadual no 32.449, de 07 de marco de 2023. O objetivo e identificar, analisar, avaliar e propor medidas de tratamento para os riscos que possam comprometer o sucesso da licitacao e a boa execucao contratual, buscando assegurar o atingimento dos objetivos da contratacao publica.
+
+---
+
+2. METODOLOGIA DE ANALISE DE RISCOS
+
+[Descrever brevemente a metodologia utilizada para a analise de riscos. Ex: "Os riscos foram identificados por meio de brainstorming com a equipe multidisciplinar e analise de documentos. A probabilidade e o impacto foram avaliados qualitativamente em niveis Baixo, Medio e Alto, conforme a matriz abaixo."]
+
+2.1. Niveis de Probabilidade:
+- Baixa (B): A chance de ocorrencia do evento e improvavel ou rara (ex: <20%).
+- Media (M): A chance de ocorrencia do evento e possivel ou ocasional (ex: 20% a 60%).
+- Alta (A): A chance de ocorrencia do evento e provavel ou frequente (ex: >60%).
+
+2.2. Niveis de Impacto:
+- Baixo (B): O impacto na contratacao ou na execucao do contrato e pequeno, sem grandes prejuizos ou atrasos significativos.
+- Medio (M): O impacto gera prejuizos ou atrasos moderados, mas gerenciáveis.
+- Alto (A): O impacto gera prejuizos ou atrasos significativos, comprometendo seriamente os objetivos da contratacao.
+
+2.3. Matriz de Nivel de Risco (Probabilidade x Impacto):
+[Esta matriz define o "Nivel de Risco" (ou Grau de Risco) com base na combinacao de Probabilidade e Impacto. Pode ser adaptada a realidade da instituicao. Em TXT, a formatacao da tabela e simplificada.]
+
+    PROBABILIDADE | IMPACTO: BAIXO | IMPACTO: MEDIO | IMPACTO: ALTO
+    ----------------------------------------------------------------
+    ALTA          | MEDIO          | ALTO           | ALTO
+    MEDIA         | BAIXO          | MEDIO          | ALTO
+    BAIXA         | BAIXO          | BAIXO          | MEDIO
+
+---
+
+3. MAPA DE RISCOS DETALHADO
+
+[Preencher os itens abaixo para cada risco identificado. Copie e cole este bloco de itens para cada novo risco.]
+
+RISCO NO. [NUMERO DO RISCO]
+- Evento de Risco: [O que pode dar errado? Ex: Atraso na entrega dos bens/servicos/obras]
+- Causa Potencial: [Por que pode dar errado? Ex: Problemas de producao do contratado, logistica, greve]
+- Consequencia/Impacto: [O que acontece se der errado? Ex: Interrupcao das atividades da unidade, prejuizo a continuidade do servico publico, multas contratuais]
+- Probabilidade (B/M/A):
+- Impacto (B/M/A):
+- Nivel de Risco (B/M/A):
+- Estrategia de Tratamento (Mitigar/Aceitar/Transferir/Evitar):
+- Medidas de Controle/Mitigacao Propostas: [Ex: Clausulas de penalidade por atraso, exigencia de cronograma detalhado, fiscalizacao rigorosa, seguro-garantia de execucao, clausulas de forca maior, contratacao de suporte de backup]
+- Responsavel pelo Monitoramento: [Ex: Gestor/Fiscal do Contrato]
+
+RISCO NO. [NUMERO DO RISCO]
+- Evento de Risco: [Ex: Qualidade inferior dos bens/servicos/obras]
+- Causa Potencial: [Ex: Falta de qualificacao tecnica da equipe do contratado, materiais de baixa qualidade, fiscalizacao deficiente]
+- Consequencia/Impacto: [Ex: Desperdicio de recursos publicos, insatisfacao dos usuarios, necessidade de retrabalho ou nova contratacao]
+- Probabilidade (B/M/A):
+- Impacto (B/M/A):
+- Nivel de Risco (B/M/A):
+- Estrategia de Tratamento (Mitigar/Aceitar/Transferir/Evitar):
+- Medidas de Controle/Mitigacao Propostas: [Ex: Exigencia de comprovacao de qualificacao tecnica no edital, amostras, testes de qualidade, medicao de desempenho, treinamento e capacitacao do fiscal]
+- Responsavel pelo Monitoramento: [Ex: Gestor/Fiscal do Contrato, Equipe Tecnica]
+
+RISCO NO. [NUMERO DO RISCO]
+- Evento de Risco: [Ex: Preco da proposta superior ao de mercado]
+- Causa Potencial: [Ex: Pesquisa de precos inicial inadequada, concorrencia limitada, conluio]
+- Consequencia/Impacto: [Ex: Dano ao erario, questionamentos de orgaos de controle, nao efetivacao da contratacao]
+- Probabilidade (B/M/A):
+- Impacto (B/M/A):
+- Nivel de Risco (B/M/A):
+- Estrategia de Tratamento (Mitigar/Aceitar/Transferir/Evitar):
+- Medidas de Controle/Mitigacao Propostas: [Ex: Pesquisa de precos robusta com multiplos fornecedores e fontes, estabelecimento de preco maximo aceitavel, analise de exequibilidade das propostas, justificativa da competicao, ampla divulgacao do edital]
+- Responsavel pelo Monitoramento: [Ex: Setor de Compras/Comissao de Licitacao]
+
+[ADICIONAR MAIS RISCOS CONFORME A NECESSIDADE, SEGUINDO O FORMATO ACIMA]
+
+---
+
+4. ALOCACAO DE RISCOS NA CONTRATACAO
+
+Conforme o Art. 92, § 3o da Lei no 14.133/2021, a matriz de riscos definira o equilibrio economico-financeiro inicial do contrato em relacao aos riscos e os alocara entre as partes. Abaixo, a alocacao dos riscos identificados, de acordo com o tratamento proposto:
+
+4.1. Riscos Assumidos pela Administracao:
+[Listar os riscos que a Administracao decidiu aceitar ou para os quais nao ha possibilidade de transferencia, indicando as respectivas medidas de controle internas.]
+- [Ex: Riscos de alteracao legislativa]
+- [Ex: Riscos de desastres naturais imprevisiveis, nao cobertos por seguros]
+- [Outros riscos assumidos]
+
+4.2. Riscos Transferidos para o Contratado:
+[Listar os riscos que serao de responsabilidade do contratado, com previsao de clausulas contratuais especificas, seguros, garantias, penalidades, etc.]
+- [Ex: Riscos de execucao do objeto (prazos, qualidade, falhas operacionais)]
+- [Ex: Riscos fiscais, trabalhistas e previdenciarios relacionados a execucao do contrato]
+- [Ex: Riscos de vicios e defeitos do objeto/servico]
+- [Outros riscos transferidos]
+
+---
+
+5. CONCLUSAO
+
+O presente Mapa de Riscos representa a analise proativa dos riscos inerentes a contratacao de [Repetir o Objeto da Contratacao]. As medidas de tratamento e controle propostas visam mitigar os impactos negativos e aumentar a probabilidade de sucesso da contratacao, protegendo o interesse publico e garantindo a eficiencia na gestao dos recursos. Este mapa devera ser monitorado e atualizado ao longo de todo o ciclo de vida da contratacao.
+
+---
+
+ELABORADORES/RESPONSAVEIS PELA ANALISE DE RISCOS:
+
+_________________________________________________
+[NOME COMPLETO DO RESPONSAVEL 1]
+[Cargo/Funcao]
+[Matricula]
+
+_________________________________________________
+[NOME COMPLETO DO RESPONSAVEL 2]
+[Cargo/Funcao]
+[Matricula]
+
+(Adicionar mais linhas conforme a quantidade de membros da equipe de gestao de riscos)
+
+---
+
+APROVACAO (AUTORIDADE COMPETENTE / UNIDADE SUPERIOR):
+
+_________________________________________________
+[NOME COMPLETO DO RESPONSAVEL PELA APROVACAO]
+[Cargo/Funcao]
+[Matricula]

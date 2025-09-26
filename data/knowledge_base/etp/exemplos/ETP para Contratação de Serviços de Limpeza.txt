@@ -1,0 +1,350 @@
+ETP para Contratação de Serviços de Limpeza
+
+SECRETARIA DE ESTADO DA EDUCAÇÃO
+COORDENADORIA ADMINISTRATIVA
+
+ESTUDO TÉCNICO PRELIMINAR (ETP)
+
+Processo nº: 00210045.004567/2024-83
+Referência: DFD nº 078/2024-CA
+Data: 05/06/2024
+
+1. IDENTIFICAÇÃO
+
+Objeto: Contratação de serviços continuados de limpeza e conservação para as unidades escolares da rede estadual
+Equipe responsável pela elaboração:
+- Nome: Roberto Almeida
+- Cargo: Analista Administrativo
+- Matrícula: 345678
+- E-mail: roberto.almeida@seec.rn.gov.br
+
+2. DESCRIÇÃO DA NECESSIDADE
+
+2.1. Contextualização do problema
+A Secretaria de Estado da Educação (SEEC) é responsável pela gestão de 50 unidades escolares na região metropolitana de Natal/RN, com área total aproximada de 200.000 m². Atualmente, os serviços de limpeza e conservação dessas unidades são realizados por meio do Contrato nº 123/2019, que se encerrará em 30/09/2024, tendo atingido o limite máximo de prorrogação permitido por lei.
+
+A manutenção de ambientes limpos e higienizados nas unidades escolares é essencial para garantir condições adequadas para o processo de ensino-aprendizagem, bem como para a saúde e o bem-estar de alunos, professores e servidores. A interrupção desses serviços comprometeria significativamente o funcionamento das escolas e poderia resultar em riscos à saúde da comunidade escolar.
+
+2.2. Necessidade a ser atendida
+Contratação de empresa especializada na prestação de serviços continuados de limpeza, asseio e conservação predial, com fornecimento de mão de obra, materiais e equipamentos, para atender às necessidades das unidades escolares da rede estadual de ensino, localizadas na região metropolitana de Natal/RN, garantindo ambientes limpos, higienizados e adequados para as atividades educacionais.
+
+2.3. Alinhamento com o planejamento estratégico
+Esta contratação está prevista no Plano Anual de Contratações (PAC) 2024 da SEEC, item 15.7, e alinhada ao Plano Estadual de Educação 2023-2027, especificamente ao objetivo estratégico "OE03 - Garantir infraestrutura adequada para o processo de ensino-aprendizagem" e à ação "A08 - Melhorar as condições de higiene e limpeza das unidades escolares".
+
+3. REQUISITOS DA CONTRATAÇÃO
+
+3.1. Requisitos técnicos
+a) Serviços a serem executados:
+- Limpeza e conservação de áreas internas (salas de aula, laboratórios, bibliotecas, áreas administrativas)
+- Limpeza e conservação de áreas externas (pátios, quadras, estacionamentos)
+- Limpeza de vidros
+- Limpeza e desinfecção de sanitários
+- Remoção de lixo e detritos
+- Conservação de mobiliários e equipamentos
+
+b) Frequência de execução:
+- Áreas internas: diariamente
+- Áreas externas: diariamente
+- Vidros: quinzenalmente
+- Sanitários: diariamente, com reforço durante os intervalos
+- Remoção de lixo: diariamente, duas vezes ao dia
+- Conservação de mobiliários: diariamente
+
+c) Materiais e equipamentos:
+- Fornecimento de todos os materiais de limpeza necessários (detergentes, desinfetantes, saponáceos, etc.)
+- Fornecimento de equipamentos (aspiradores, enceradeiras, lavadoras de alta pressão, etc.)
+- Fornecimento de materiais de higiene (papel higiênico, papel toalha, sabonete líquido)
+- Fornecimento de sacos de lixo e contentores
+
+3.2. Requisitos de qualidade
+- Utilização de produtos de limpeza com registro na ANVISA
+- Utilização de equipamentos em bom estado de conservação e funcionamento
+- Pessoal devidamente uniformizado e identificado
+- Supervisão constante dos serviços
+- Atendimento às normas de segurança e medicina do trabalho
+
+3.3. Requisitos de sustentabilidade
+- Utilização de produtos biodegradáveis
+- Economia de água e energia elétrica
+- Separação de resíduos recicláveis
+- Destinação adequada dos resíduos
+- Utilização de equipamentos com baixo consumo de energia
+
+3.4. Requisitos de garantia e manutenção
+- Garantia de execução dos serviços conforme especificações e frequências estabelecidas
+- Substituição imediata de funcionários ausentes
+- Reposição de materiais e equipamentos em caso de falha ou insuficiência
+- Correção de serviços mal executados em até 24 horas após notificação
+
+3.5. Duração inicial do contrato
+Contrato de 12 (doze) meses, prorrogável por iguais e sucessivos períodos até o limite de 60 (sessenta) meses, conforme Art. 107 da Lei nº 14.133/2021.
+
+4. ESTIMATIVAS DAS QUANTIDADES
+
+4.1. Quantitativos necessários
+A contratação abrangerá 50 unidades escolares da região metropolitana de Natal/RN, com área total aproximada de 200.000 m², distribuídos em:
+- Áreas internas: 150.000 m²
+- Áreas externas: 45.000 m²
+- Vidros: 5.000 m²
+
+4.2. Memória de cálculo
+a) Dimensionamento da mão de obra:
+- Áreas internas: 1 servente para cada 800 m² = 150.000 m² ÷ 800 m² = 187,5 ≈ 188 serventes
+- Áreas externas: 1 servente para cada 1.800 m² = 45.000 m² ÷ 1.800 m² = 25 serventes
+- Vidros: incluído na produtividade das áreas internas e externas
+- Encarregados: 1 para cada 30 serventes = (188 + 25) ÷ 30 = 7,1 ≈ 7 encarregados
+
+Total estimado: 220 profissionais (213 serventes e 7 encarregados)
+
+b) Materiais de limpeza (estimativa mensal):
+- Detergente neutro: 500 litros
+- Desinfetante: 600 litros
+- Água sanitária: 800 litros
+- Sabão em pó: 200 kg
+- Cera líquida: 300 litros
+- Limpa-vidros: 100 litros
+- Lustra-móveis: 50 litros
+- Saponáceo: 100 kg
+- Esponjas: 500 unidades
+- Panos de limpeza: 500 unidades
+- Sacos de lixo (diversos tamanhos): 20.000 unidades
+
+c) Materiais de higiene (estimativa mensal):
+- Papel higiênico: 5.000 rolos
+- Papel toalha: 3.000 pacotes
+- Sabonete líquido: 300 litros
+
+d) Equipamentos (estimativa total):
+- Aspiradores de pó: 50 unidades
+- Enceradeiras: 25 unidades
+- Lavadoras de alta pressão: 15 unidades
+- Carrinhos de limpeza: 100 unidades
+- Escadas: 50 unidades
+- Contentores de lixo: 200 unidades
+
+4.3. Documentação de suporte
+- Levantamento das áreas das unidades escolares (anexo I)
+- Histórico de consumo de materiais do contrato atual (anexo II)
+- Estudo de produtividade baseado na IN SEGES/ME nº 05/2017 (anexo III)
+
+5. LEVANTAMENTO DE MERCADO
+
+5.1. Soluções disponíveis no mercado
+Foram identificadas as seguintes soluções disponíveis no mercado:
+
+a) Contratação de empresa especializada com dedicação exclusiva de mão de obra:
+- Empresa fornece mão de obra, materiais e equipamentos
+- Vantagens: Gestão unificada, responsabilidade integral do contratado, padronização dos serviços
+- Desvantagens: Custo mais elevado, necessidade de fiscalização rigorosa
+
+b) Contratação de empresa especializada com pagamento por resultado:
+- Remuneração baseada em indicadores de qualidade e resultado
+- Vantagens: Foco no resultado, potencial redução de custos, menor necessidade de fiscalização direta
+- Desvantagens: Complexidade na definição e medição dos indicadores, resistência do mercado
+
+c) Contratação direta de mão de obra (terceirização) e aquisição separada de materiais:
+- Contratação apenas da mão de obra, com fornecimento de materiais pela Administração
+- Vantagens: Potencial redução de custos, maior controle sobre os materiais utilizados
+- Desvantagens: Complexidade na gestão, necessidade de estrutura logística, responsabilidade compartilhada
+
+5.2. Análise comparativa das soluções
+a) Custo estimado anual:
+- Solução A (empresa com mão de obra, materiais e equipamentos): R$ 12.000.000,00
+- Solução B (pagamento por resultado): R$ 11.500.000,00
+- Solução C (mão de obra separada de materiais): R$ 11.800.000,00
+
+b) Complexidade de gestão:
+- Solução A: Média (fiscalização do contrato)
+- Solução B: Alta (definição e medição de indicadores)
+- Solução C: Muito alta (gestão de múltiplos contratos e logística de materiais)
+
+c) Qualidade dos serviços:
+- Solução A: Alta (padronização e responsabilidade integral)
+- Solução B: Alta (foco em resultados)
+- Solução C: Média (responsabilidade compartilhada)
+
+d) Riscos:
+- Solução A: Médios (dependência do fornecedor, fiscalização inadequada)
+- Solução B: Altos (dificuldade na medição, contestações)
+- Solução C: Altos (problemas logísticos, conflitos de responsabilidade)
+
+5.3. Justificativa da escolha da solução
+Após análise das alternativas, optou-se pela Solução A (contratação de empresa especializada com dedicação exclusiva de mão de obra, fornecimento de materiais e equipamentos) pelos seguintes motivos:
+
+a) Gestão unificada dos serviços, com responsabilidade integral do contratado
+b) Padronização dos serviços em todas as unidades escolares
+c) Menor complexidade na gestão e fiscalização em comparação com as outras soluções
+d) Experiência positiva com este modelo no contrato atual
+e) Maior aceitação do mercado, resultando em maior competitividade na licitação
+
+A Solução B foi descartada devido à complexidade na definição e medição dos indicadores de resultado, além da resistência do mercado a este modelo, o que poderia resultar em menor competitividade na licitação.
+
+A Solução C foi descartada devido à alta complexidade na gestão de múltiplos contratos e na logística de materiais, além dos riscos associados à responsabilidade compartilhada.
+
+6. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+
+6.1. Preços unitários e total
+Com base na pesquisa de preços realizada (detalhada no anexo IV), foram obtidos os seguintes valores médios:
+
+a) Custo mensal por servente (incluindo materiais e equipamentos):
+- Áreas internas: R$ 4.500,00
+- Áreas externas: R$ 4.300,00
+
+b) Custo mensal por encarregado: R$ 5.800,00
+
+c) Custo mensal total:
+- Serventes áreas internas (188): R$ 846.000,00
+- Serventes áreas externas (25): R$ 107.500,00
+- Encarregados (7): R$ 40.600,00
+- Total mensal: R$ 994.100,00
+
+d) Custo anual total: R$ 11.929.200,00 (onze milhões, novecentos e vinte e nove mil e duzentos reais)
+
+6.2. Metodologia utilizada para estimativa
+A estimativa de preços foi realizada conforme Art. 23 da Lei nº 14.133/2021 e Art. 27 do Decreto Estadual nº 32.449/2023, utilizando-se a média aritmética dos preços obtidos nas fontes pesquisadas, após a exclusão de valores inexequíveis e excessivamente elevados.
+
+6.3. Fontes de pesquisa
+a) Contrato atual da SEEC (com valores atualizados)
+b) Contratos similares de outros órgãos públicos nos últimos 12 meses
+c) Pesquisa direta com fornecedores (3 cotações)
+d) Convenção Coletiva de Trabalho da categoria
+
+O detalhamento completo da pesquisa de preços consta no anexo IV.
+
+7. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+
+A solução consiste na contratação de empresa especializada na prestação de serviços continuados de limpeza, asseio e conservação predial, com fornecimento de mão de obra, materiais e equipamentos, para atender às necessidades das 50 unidades escolares da rede estadual de ensino, localizadas na região metropolitana de Natal/RN, incluindo:
+
+a) Disponibilização de 213 serventes e 7 encarregados, devidamente uniformizados e identificados
+b) Fornecimento de todos os materiais de limpeza, higiene e equipamentos necessários
+c) Execução dos serviços conforme frequências e especificações detalhadas no item 3.1
+d) Supervisão constante dos serviços por parte dos encarregados
+e) Substituição imediata de funcionários ausentes
+f) Reposição de materiais e equipamentos em caso de falha ou insuficiência
+g) Treinamento periódico dos funcionários
+
+A contratação será realizada por preço global, com pagamento mensal mediante comprovação da execução dos serviços e do cumprimento das obrigações trabalhistas e previdenciárias.
+
+8. JUSTIFICATIVA PARA PARCELAMENTO OU NÃO DA SOLUÇÃO
+
+8.1. Análise do parcelamento
+Foi analisada a possibilidade de parcelamento da solução, considerando as seguintes alternativas:
+
+a) Parcelamento por região geográfica (dividindo as 50 escolas em grupos)
+b) Parcelamento por tipo de serviço (áreas internas, áreas externas, vidros)
+c) Parcelamento entre mão de obra e materiais/equipamentos
+
+8.2. Justificativa técnica e econômica
+Após análise, optou-se pela não divisão da contratação, mantendo-a como objeto único, pelos seguintes motivos:
+
+a) Ganho de escala: A contratação única permite ganhos de escala na aquisição de materiais e equipamentos, resultando em preços mais vantajosos
+b) Padronização: Garante a padronização dos serviços em todas as unidades escolares
+c) Gestão contratual: Simplifica a gestão e fiscalização do contrato
+d) Responsabilidade integral: Evita conflitos de responsabilidade entre diferentes contratados
+e) Logística: Facilita a logística de distribuição de materiais e equipamentos
+f) Substituição de pessoal: Permite maior flexibilidade na substituição de pessoal entre as unidades
+
+O parcelamento por região geográfica poderia ser viável, mas resultaria em perda de escala e maior complexidade na gestão de múltiplos contratos. O parcelamento por tipo de serviço ou entre mão de obra e materiais/equipamentos comprometeria a eficiência dos serviços e criaria conflitos de responsabilidade.
+
+9. RESULTADOS PRETENDIDOS
+
+9.1. Benefícios diretos
+a) Ambientes escolares limpos e higienizados, adequados para as atividades educacionais
+b) Redução de riscos à saúde da comunidade escolar
+c) Conservação adequada do patrimônio público
+d) Padronização dos serviços em todas as unidades escolares
+
+9.2. Benefícios indiretos
+a) Melhoria nas condições de ensino-aprendizagem
+b) Redução do absenteísmo de alunos e professores por doenças relacionadas à falta de higiene
+c) Aumento da satisfação da comunidade escolar
+d) Valorização do ambiente escolar
+
+9.3. Economicidade
+a) Ganhos de escala na contratação única
+b) Redução de custos com manutenção corretiva de instalações e equipamentos
+c) Redução de custos com substituição prematura de mobiliário e equipamentos
+d) Otimização da gestão contratual
+
+10. PROVIDÊNCIAS PRÉVIAS À CELEBRAÇÃO DO CONTRATO
+
+10.1. Adequações necessárias
+a) Atualização do levantamento das áreas das unidades escolares
+b) Definição dos fiscais de contrato em cada unidade escolar
+c) Elaboração de cronograma de implementação dos serviços
+
+10.2. Capacitação de servidores
+a) Treinamento dos fiscais de contrato sobre as especificações dos serviços
+b) Orientação sobre o preenchimento dos relatórios de fiscalização
+c) Capacitação sobre a legislação trabalhista aplicável
+
+10.3. Preparação para fiscalização
+a) Designação de fiscal técnico, administrativo e setorial para o contrato
+b) Elaboração de roteiros e checklists para fiscalização
+c) Definição de procedimentos para registro de ocorrências
+d) Elaboração de Instrumento de Medição de Resultado (IMR)
+
+11. CONTRATAÇÕES CORRELATAS
+
+11.1. Contratações existentes
+a) Contrato nº 123/2019 - Serviços de limpeza e conservação (atual, a ser substituído)
+b) Contrato nº 145/2022 - Manutenção predial das unidades escolares
+c) Contrato nº 167/2023 - Coleta de resíduos sólidos
+
+11.2. Contratações futuras relacionadas
+a) Contratação de serviços de controle de pragas (prevista para 2025)
+b) Contratação de serviços de jardinagem (prevista para 2025)
+
+12. IMPACTOS AMBIENTAIS
+
+12.1. Possíveis impactos
+a) Consumo de água e energia elétrica
+b) Geração de resíduos sólidos
+c) Utilização de produtos químicos
+
+12.2. Medidas mitigadoras
+a) Exigência de utilização de produtos biodegradáveis e de baixo impacto ambiental
+b) Implementação de procedimentos para economia de água e energia
+c) Separação de resíduos recicláveis
+d) Treinamento dos funcionários sobre práticas sustentáveis
+e) Utilização de equipamentos com baixo consumo de energia
+f) Dosagem adequada de produtos químicos
+
+13. ANÁLISE DE RISCOS
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Ação Preventiva | Ação de Contingência | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|-----------------|----------------------|-------------|
+| 1 | Interrupção dos serviços | Problemas financeiros da contratada; Greve dos funcionários | Comprometimento das condições de higiene das escolas | Média | Alto | Alto | Análise da saúde financeira na habilitação; Cláusulas contratuais rigorosas | Contratação emergencial; Acionamento da garantia contratual | Gestor do Contrato |
+| 2 | Má qualidade dos serviços | Supervisão inadequada; Falta de treinamento dos funcionários | Ambientes escolares inadequados; Insatisfação da comunidade | Alta | Médio | Alto | Fiscalização rigorosa; Instrumento de Medição de Resultado | Notificação e aplicação de penalidades; Exigência de correção imediata | Fiscal Técnico |
+| 3 | Falta de materiais e equipamentos | Planejamento inadequado da contratada; Problemas de fornecimento | Impossibilidade de execução adequada dos serviços | Média | Médio | Médio | Exigência de estoque mínimo; Fiscalização dos materiais fornecidos | Notificação e aplicação de penalidades; Exigência de reposição imediata | Fiscal Técnico |
+| 4 | Rotatividade excessiva de funcionários | Condições de trabalho inadequadas; Atrasos de pagamento | Descontinuidade dos serviços; Necessidade de treinamento constante | Alta | Médio | Alto | Fiscalização das condições de trabalho; Verificação dos pagamentos | Exigência de substituição imediata; Notificação e aplicação de penalidades | Fiscal Administrativo |
+| 5 | Descumprimento de obrigações trabalhistas | Problemas financeiros da contratada; Má gestão | Responsabilidade subsidiária da Administração; Ações trabalhistas | Média | Alto | Alto | Fiscalização rigorosa das obrigações trabalhistas; Conta vinculada ou pagamento pelo fato gerador | Retenção de pagamentos; Acionamento da garantia contratual | Fiscal Administrativo |
+
+14. DECLARAÇÃO DE VIABILIDADE
+
+Com base nas informações levantadas neste estudo técnico preliminar, declaramos que a contratação é viável e razoável, sendo a solução apresentada a mais adequada para atender à necessidade de serviços de limpeza e conservação nas unidades escolares da rede estadual.
+
+A viabilidade se justifica pelos seguintes aspectos:
+
+a) Técnico: A solução escolhida atende às necessidades da SEEC, com especificações adequadas e dimensionamento correto
+b) Econômico: O custo estimado está dentro dos parâmetros de mercado e é compatível com o orçamento disponível
+c) Financeiro: Há disponibilidade orçamentária para a contratação, conforme previsto no PAC 2024
+d) Operacional: A SEEC possui capacidade técnica para gerenciar a contratação e fiscalizar a execução dos serviços
+
+15. APROVAÇÃO
+
+Natal, 05 de junho de 2024.
+
+___________________________________________
+Roberto Almeida
+Analista Administrativo
+
+___________________________________________
+Fernanda Lima
+Coordenadora Administrativa
+
+ANEXOS
+- Anexo I: Levantamento das áreas das unidades escolares
+- Anexo II: Histórico de consumo de materiais do contrato atual
+- Anexo III: Estudo de produtividade
+- Anexo IV: Pesquisa de preços detalhada

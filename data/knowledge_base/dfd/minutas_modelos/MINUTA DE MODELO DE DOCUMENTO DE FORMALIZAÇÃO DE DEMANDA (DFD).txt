@@ -1,0 +1,69 @@
+MINUTA DE MODELO DE DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA (DFD)
+[NOME COMPLETO DA INSTITUIÇÃO/ÓRGÃO PÚBLICO]
+[NOME DA UNIDADE REQUISITANTE/SETOR]
+
+DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA (DFD)
+
+Processo Administrativo nº: (A ser preenchido pela área de Licitações/Contratos)
+Data: XX de XXXXX de 202X
+
+1. IDENTIFICAÇÃO DA DEMANDA
+
+Tipo de Contratação:
+( ) Aquisição de Bens
+( ) Contratação de Serviços Comuns
+( ) Contratação de Serviços de Engenharia
+( ) Contratação de Obras
+( ) Outro (especificar): __________________________
+Objeto da Contratação (Descrição sucinta): [Ex: Aquisição de mobiliário para as salas de aula. Contratação de serviços de limpeza e conservação predial. Construção de anexo administrativo.]
+Natureza da Demanda:
+( ) Nova Contratação
+( ) Prorrogação Contratual (Informar Contrato Original nº: _______________)
+( ) Alteração Contratual (Informar Contrato Original nº: _______________)
+( ) Complementação de Contrato (Informar Contrato Original nº: _______________)
+( ) Outro (especificar): ________________________________________________
+2. JUSTIFICATIVA DA NECESSIDADE DA CONTRATAÇÃO
+
+Problema a ser resolvido ou necessidade a ser atendida: [Descrever de forma clara e detalhada o problema atual, a carência ou a situação que a contratação visa solucionar ou suprir. Qual o impacto negativo se esta contratação não for realizada? Vínculo com a missão institucional da unidade.]
+Objetivos a serem alcançados com a contratação: [Quais resultados concretos se esperam obter com a aquisição do bem ou a prestação do serviço/execução da obra? Ex: Aumento da produtividade, melhoria das condições de trabalho, cumprimento de legislação, etc.]
+Vinculação com o Planejamento Estratégico / Plano de Contratações Anual (PCA) / Programa / Projeto (se aplicável): [Informar se a demanda está prevista em algum planejamento maior da instituição ou no PCA. Se sim, indicar o código ou referência.]
+( ) Sim. (Informar referência: ______________________________________)
+( ) Não.
+3. REQUISITOS ESSENCIAIS DA CONTRATAÇÃO
+
+Quantitativo Estimado: [Indicar a quantidade de bens, a estimativa de horas/dias/mês de serviço, a metragem ou unidade de medida da obra, etc.] _________________________________________ (Unidade: _____________________)
+Especificações Mínimas / Descrição Detalhada dos Serviços ou Obras (principais características/requisitos): [Para bens: Características técnicas indispensáveis, dimensões, materiais, funcionalidades, compatibilidade, certificações, voltagem, etc. Para serviços: Principais atividades a serem executadas, resultados esperados, qualificações da equipe, horários. Para obras: Breve descrição do escopo, localização, requisitos técnicos.]
+Local de Entrega dos Bens / Execução dos Serviços/Obras: [Endereço completo ou descrição do local.]
+Prazo Estimado para Entrega/Execução (se houver urgência ou prazo específico, justificar): [Ex: "Em até 60 dias após a assinatura do contrato devido à necessidade de inauguração em data específica." ou "Prestação contínua por 12 meses."]
+Requisitos de Sustentabilidade (conforme Art. 45 da Lei nº 14.133/2021, se aplicável): [Ex: Produtos recicláveis, uso eficiente de recursos naturais, descarte adequado de resíduos, acessibilidade, etc.]
+( ) Sim. Quais: ___________________________________________________
+( ) Não.
+4. ESTIMATIVA DE RECURSOS (Preenchimento Opcional pela Unidade Requisitante)
+
+Estimativa de Valor: R$ __________________ (Se houver conhecimento prévio)
+Fonte de Recurso (se conhecida): ___________________________________________________
+5. CONDIÇÕES PARA CONTRATAÇÃO (se aplicável, para orientar a área de licitações)
+
+Necessidade de Garantia Contratual: ( ) Sim ( ) Não
+Condições de Pagamento Específicas: ___________________________________________________
+Treinamento/Capacitação: ( ) Sim ( ) Não (se sim, especificar: _______________________)
+Manutenção/Suporte Técnico: ( ) Sim ( ) Não (se sim, especificar: _______________________)
+6. RESPONSÁVEIS PELA DEMANDA
+
+Nome Completo do Requisitante: ___________________________________________________
+Matrícula: _______________________
+Cargo/Função: ___________________________________________________
+Setor/Unidade: ___________________________________________________
+Contato (Telefone/E-mail): ___________________________________________________
+7. OBSERVAÇÕES ADICIONAIS (se necessário)
+
+[Espaço para qualquer informação relevante que não se encaixe nos campos anteriores, como histórico de contratações similares, condições especiais de fornecimento, etc.]
+
+ENCAMINHAMENTO:
+
+A presente demanda, detalhada acima, é encaminhada para a área competente para a instauração do processo de contratação, com vistas ao atendimento da necessidade desta Unidade.
+
+[Local – Cidade/RN], [Dia] de [Mês] de [Ano].
+
+[NOME COMPLETO DO REQUISITANTE]
+[Cargo/Função do Requisitante]

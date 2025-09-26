@@ -1,0 +1,178 @@
+[NOME COMPLETO DA INSTITUICAO/ORGAO PUBLICO]
+[NOME DA UNIDADE REQUISITANTE/ELABORADORA]
+
+---
+
+TERMO DE REFERENCIA (TR) / PROJETO BASICO (PB)
+
+Processo Administrativo no: [Numero do processo administrativo]
+DFD no: [Numero do Documento de Formalizacao de Demanda]
+ETP no: [Numero do Estudo Tecnico Preliminar]
+Data: [DD/MM/AAAA]
+
+---
+
+1. INTRODUCAO E OBJETO
+
+1.1. Objeto da Contratacao:
+[Descricao concisa e clara do bem/servico/obra a ser contratado. Ex: "Aquisicao de licenca de software de gestao de projetos, incluindo instalacao e treinamento."]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+1.2. Justificativa da Contratacao (Problema/Necessidade):
+[Retomar a necessidade/problema identificada no ETP e os beneficios esperados com a contratacao.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+1.3. Alinhamento com o Planejamento Institucional:
+[Indicar se a demanda esta alinhada ao Plano de Contratacoes Anual (PCA), Plano Estrategico, planos de trabalho ou projetos especificos. Se sim, mencionar a referencia.]
+- ( ) Sim. Referencia: ___________________________________________________
+- ( ) Nao.
+
+---
+
+2. REQUISITOS DA CONTRATACAO
+
+2.1. Especificacoes Tecnicas e Funcionais:
+[Detalhar as caracteristicas tecnicas, desempenho, funcionalidades, modelos, materiais, dimensoes, compatibilidade, normas tecnicas aplicaveis (ABNT, ISO, etc.) do bem ou do servico/obra. Se for o caso, referenciar anexos como projetos, memoriais descritivos, plantas.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+2.2. Requisitos de Qualidade e Desempenho:
+[Detalhamento dos padroes de qualidade esperados, niveis de servico (SLA), certificacoes, garantias, prazos de garantia.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+2.3. Requisitos de Sustentabilidade:
+[Criterios e praticas de sustentabilidade ambiental, social e de governanca que deverao ser exigidos na contratacao (Ex: uso de materiais reciclaveis, eficiencia energetica, acessibilidade, responsabilidade social, descarte adequado de residuos).]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+2.4. Requisitos de Seguranca:
+[Normas de seguranca aplicaveis ao objeto ou a execucao do servico/obra (Ex: seguranca do trabalho, seguranca da informacao).]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+2.5. Outros Requisitos Especificos:
+[Quaisquer outros requisitos particulares, como necessidade de treinamento, suporte tecnico, manutencao, atualizacoes, instalacao, interoperabilidade, licenciamentos especificos, etc.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+3. QUANTITATIVOS E LOCAL DE EXECUCAO/ENTREGA
+
+3.1. Quantitativos:
+[Especificar a quantidade total do objeto a ser contratado e a unidade de medida.]
+- Quantidade Total: _________________________
+- Unidade de Medida: _________________________
+
+3.2. Local de Execucao/Entrega:
+[Endereco(s) completo(s) onde o bem sera entregue ou o servico/obra sera executado. Se houver varios locais ou detalhes logi'sticos, especificar.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+3.3. Prazo de Execucao/Entrega:
+[Definir o prazo esperado para a execucao do servico, entrega do bem ou conclusao da obra. Indicar se e prazo unico ou dividido em etapas. Ex: "em X dias uteis apos a assinatura do contrato", "a cada 30 dias", "em X etapas conforme cronograma."]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+4. MODELO DE EXECUCAO DO OBJETO
+
+[Descrever a forma como o bem/servico/obra sera entregue ou executado. Para servicos, detalhar se sera continuo ou nao, por escopo, por unidade de medida, por resultado, com ou sem dedicacao exclusiva de mao de obra. Detalhar etapas, fases, fluxos de trabalho, responsabilidades do contratado.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+5. MODELO DE GESTAO E FISCALIZACAO DO CONTRATO
+
+[Detalhar como a Administracao realizara o acompanhamento e a fiscalizacao da execucao contratual. Prever os mecanismos de avaliacao da qualidade, os indicadores de desempenho, as metas, os instrumentos de medicao e os relatorios exigidos do contratado. Indicar se havera gestor e fiscal do contrato.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+6. CRITERIOS DE MEDICACAO E PAGAMENTO
+
+[Definir como as medicoes de execucao/entrega serao realizadas para fins de pagamento (por etapa, por entrega, por produtividade, por resultado, mensalmente, etc.). Descrever as condicoes de pagamento, prazos, documentos necessarios para faturamento (notas fiscais, relatorios de ateste, etc.).]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+7. CRITERIOS DE SELECAO DO FORNECEDOR/LICITANTE
+
+7.1. Critérios de Habilitacao:
+[Listar os documentos e requisitos minimos para habilitacao juridica, fiscal, social, trabalhista, economico-financeira e tecnico-profissional. Ex: CND, Balanco Patrimonial, Atestados de Capacidade Tecnica, etc. Atentar para nao exigir mais do que o necessario e proporcional ao objeto.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+7.2. Criterio de Julgamento da Proposta:
+[Indicar o criterio de julgamento da licitacao, conforme Art. 33 da Lei no 14.133/2021. Ex: Menor Preco, Maior Desconto, Melhor Tecnica ou Conteudo Artistico, Tecnica e Preco, Maior Retorno Economico, Melhor Preco de Combinacao de Itens. Justificar a escolha do criterio se nao for o de menor preco, que e o padrao.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+8. VALOR ESTIMADO DA CONTRATACAO E ADEQUACAO ORCAMENTARIA
+
+8.1. Valor Estimado:
+[Apresentar o valor total estimado para a contratacao, em numero e por extenso, conforme Relatorio de Pesquisa de Precos. Indicar o valor unitario, se aplicavel.]
+- Valor Total Estimado: R$ [Valor numerico] ([Valor por extenso])
+- Valor Unitario Estimado (se aplicavel): R$ [Valor numerico] ([Valor por extenso])
+
+8.2. Anexo: Relatorio de Pesquisa de Precos (Se referenciar o Relatorio de Pesquisa de Precos como anexo ao processo, indicar aqui sua localizacao. Ex: "Vide Processo Administrativo no XXXX, Folhas YYY-ZZZ").
+____________________________________________________________________________________________________________________________________________________________________________________________________
+
+8.3. Adequacao Orcamentaria:
+[Declaracao de que a despesa possui previsao orcamentaria e que os recursos sao suficientes para cobrir os custos da contratacao. Indicar a dotacao orcamentaria, se possivel.]
+____________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+9. MATRIZ DE RISCOS DA CONTRATACAO (se aplicavel)
+
+[Inserir a Matriz de Riscos, ou fazer referencia ao documento anexo. Deve detalhar os riscos identificados no ETP, sua probabilidade, impacto, e a alocacao de responsabilidades (Administracao ou Contratado), com as respectivas medidas de tratamento/mitigacao/contingencia. Esta secao deve ser bem detalhada quando a contratacao apresentar riscos significativos.]
+- ( ) Vide Anexo A - Matriz de Riscos (se for um documento separado e anexo).
+- [Se inserir a matriz aqui, use o formato simplificado para TXT, conforme o modelo de Mapa de Riscos anterior, listando os riscos e suas caracteristicas.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+10. SANCOES ADMINISTRATIVAS
+
+[Referenciar as sancoes administrativas aplicaveis em caso de descumprimento contratual, conforme Art. 156 e seguintes da Lei no 14.133/2021, ou indicar que as sancoes serao as previstas em edital e contrato.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+11. DEMAIS DISPOSICOES
+
+[Clausulas adicionais relevantes para a contratacao que nao se encaixem nos itens anteriores. Ex: Condicoes para rescisao, alteracoes contratuais, definicao de termos especificos.]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+12. CONCLUSAO E ENCAMINHAMENTO
+
+O presente Termo de Referencia (ou Projeto Basico) foi elaborado para subsidiar o processo de licitacao de [Objeto da Contratacao], visando a obtencao da solucao mais vantajosa para a Administracao, com base nos principios da Lei no 14.133/2021.
+
+Encaminha-se o presente documento para a area de licitacoes para as providencias de elaboracao do edital e conducao do procedimento licitatorio.
+
+[Local – Cidade/RN], [Dia] de [Mes] de [Ano].
+
+---
+
+ELABORADORES:
+
+_________________________________________________
+[NOME COMPLETO DO ELABORADOR 1]
+[Cargo/Funcao]
+[Matricula]
+
+_________________________________________________
+[NOME COMPLETO DO ELABORADOR 2 (se houver)]
+[Cargo/Funcao]
+[Matricula]
+
+(Adicionar mais linhas conforme a quantidade de elaboradores da equipe)
+
+---
+
+APROVACAO DA UNIDADE REQUISITANTE:
+
+_________________________________________________
+[NOME COMPLETO DO RESPONSAVEL PELA UNIDADE REQUISITANTE (APROVADOR)]
+[Cargo/Funcao]
+[Unidade]
+
+---

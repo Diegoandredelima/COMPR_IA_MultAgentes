@@ -1,0 +1,149 @@
+Apresento a seguir a minuta de modelo detalhada para o Relatório de Pesquisa de Preços, alinhada com as exigências da Lei nº 14.133/2021 e do Decreto Estadual nº 32.449/2023 do Rio Grande do Norte.
+
+
+[NOME COMPLETO DA INSTITUICAO/ORGAO PUBLICO]
+[NOME DA UNIDADE RESPONSAVEL PELA PESQUISA DE PRECOS]
+
+---
+
+RELATORIO DE PESQUISA DE PRECOS
+
+Processo Administrativo no: [Numero do processo]
+Referencia (DFD no): [Numero do Documento de Formalizacao de Demanda]
+Referencia (ETP no): [Numero do Estudo Tecnico Preliminar (se aplicavel)]
+Data da Elaboracao: XX de XXXXX de 202X
+
+---
+
+1. IDENTIFICACAO DO OBJETO DA CONTRATACAO
+
+1.1. Descricao Detalhada do Objeto:
+[Descrever o bem, servico ou obra conforme especificado no ETP/DFD, incluindo caracteristicas essenciais, quantidades, e quaisquer particularidades relevantes. Ex: "Aquisicao de 50 (cinquenta) cadeiras ergonomicas para escritorio, modelo X, com certificacao ABNT NBR 13962, bracos ajustaveis e revestimento em tecido mesh."]
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+1.2. Unidade de Medida e Quantitativo:
+- Unidade de Medida: _________________________
+- Quantitativo Total: _________________________
+
+---
+
+2. OBJETIVO DA PESQUISA DE PRECOS
+
+Este relatorio tem como objetivo apresentar o resultado da pesquisa de precos realizada para a contratacao do objeto descrito no item 1, em cumprimento ao disposto no Art. 23 da Lei no 14.133/2021 e Art. 27 do Decreto Estadual no 32.449/2023. O valor estimado obtido servira como referencia para o processo licitatorio/contratacao direta e como baliza para a avaliacao da vantajosidade das propostas.
+
+---
+
+3. FONTES CONSULTADAS
+
+A pesquisa de precos foi realizada utilizando as seguintes fontes, priorizando a ordem estabelecida na legislacao:
+
+[INSTRUCOES: Preencher com as fontes consultadas. Para cada fonte, detalhar as informacoes solicitadas. E recomendavel a obtencao de, no minimo, 3 (tres) precos. Se menos de 3, justificar no item 4.2. Anexar as comprovacoes (prints, propostas, links, extratos de contratos, etc.) ao processo.]
+
+3.1. Fontes Preferenciais (Ordem de preferencia: 1 a 5, conforme Lei no 14.133/2021, Art. 23 e Decreto Estadual no 32.449/2023, Art. 27)
+
+--- FONTE TIPO A (Obras e Servicos de Engenharia - Tabelas Oficiais) ---
+- Fonte: [Nome da Tabela/Sistema: SINAPI, SICRO, etc.]
+- Data de Referencia da Tabela: [DD/MM/AAAA]
+- Item/Composicao Pesquisada: [Codigo e descricao do item/composicao]
+- Preco Encontrado: R$ [Valor unitario/global]
+- Observacoes: [Ex: Metodologia de calculo da composicao.]
+- Comprovacao (Anexo/Link): [Referencia do anexo no processo ou link.]
+
+--- FONTE TIPO B (Contratacoes Similares da Administracao Publica) ---
+- Orgao/Entidade Contratante: [Nome do Orgao/Entidade]
+- Numero do Processo/Contrato: [Numero do processo ou contrato]
+- Objeto Contratado (com caracteristicas similares): [Descricao do objeto similar e suas caracteristicas relevantes.]
+- Data da Contratacao/Homologacao: [DD/MM/AAAA (data da homologacao da licitacao ou da assinatura do contrato, preferencialmente nos ultimos 180 dias / 12 meses para licitacoes homologadas)]
+- Valor Contratado: R$ [Valor unitario/global]
+- Observacoes: [Condicoes da contratacao similar (prazos, local, encargos, garantia), se compativeis.]
+- Comprovacao (Anexo/Link): [Referencia do anexo no processo ou link para portal de transparencia.]
+
+--- FONTE TIPO C (Midias Especializadas / Sites / Paineis Governamentais) ---
+- Fonte: [Nome do sitio/midia: Ex: Compras.gov.br (Painel de Precos), SPR/CGE-RN, Revista X, Site Y]
+- Data da Consulta: [DD/MM/AAAA]
+- Descricao do Item/Servico: [Exata ou mais proxima do objeto.]
+- Preco Encontrado: R$ [Valor unitario/global]
+- Observacoes: [Se o preco inclui/exclui frete, impostos, etc. Cautela com a idoneidade da fonte.]
+- Comprovacao (Anexo/Link): [Printscreen da pagina, link, referencia do documento.]
+
+--- FONTE TIPO D (Pesquisa Direta com Fornecedores) ---
+- Fornecedor 1: [Nome da Empresa]
+    - Data da Consulta/Proposta: [DD/MM/AAAA]
+    - Validade da Proposta: [DD/MM/AAAA]
+    - Preco Encontrado: R$ [Valor unitario/global]
+    - Observacoes: [Condicoes de pagamento, frete, impostos inclusos, etc.]
+    - Comprovacao (Anexo): [Numero da pagina do anexo da proposta no processo.]
+- Fornecedor 2: [Nome da Empresa]
+    - Data da Consulta/Proposta: [DD/MM/AAAA]
+    - Validade da Proposta: [DD/MM/AAAA]
+    - Preco Encontrado: R$ [Valor unitario/global]
+    - Observacoes: [Condicoes de pagamento, frete, impostos inclusos, etc.]
+    - Comprovacao (Anexo): [Numero da pagina do anexo da proposta no processo.]
+- Fornecedor 3: [Nome da Empresa]
+    - Data da Consulta/Proposta: [DD/MM/AAAA]
+    - Validade da Proposta: [DD/MM/AAAA]
+    - Preco Encontrado: R$ [Valor unitario/global]
+    - Observacoes: [Condicoes de pagamento, frete, impostos inclusos, etc.]
+    - Comprovacao (Anexo): [Numero da pagina do anexo da proposta no processo.]
+    (Adicionar mais fornecedores conforme necessario)
+
+--- FONTE TIPO E (Pesquisa por Instituicoes/Entidades Especializadas) ---
+- Fonte: [Nome da Instituicao/Entidade]
+- Nome do Estudo/Relatorio: [Titulo do documento]
+- Data de Publicacao: [DD/MM/AAAA]
+- Preco Encontrado: R$ [Valor unitario/global]
+- Observacoes: [Relevancia do estudo para o objeto.]
+- Comprovacao (Anexo/Link): [Referencia do anexo no processo ou link.]
+
+---
+
+4. METODOLOGIA DE CALCULO E JUSTIFICATIVAS
+
+4.1. Metodologia de Calculo do Preco Estimado:
+[Descrever como o preco estimado foi calculado. Ex: "O preco estimado foi obtido pela media aritmetica simples dos precos validos coletados nas fontes A, B e C."]
+____________________________________________________________________________________________________________________________________________________________________________________________________
+
+4.2. Justificativas para Eventuais Excecoes/Particularidades:
+[Caso a pesquisa nao tenha seguido integralmente as regras (ex: menos de 3 fontes, desconsideracao de precos), justificar detalhadamente.]
+- Ausencia de Numero Minimo de Fontes (se aplicavel):
+    [Justificar a impossibilidade de obter o minimo de 3 (tres) precos/fontes, demonstrando o esforco empreendido. Ex: "Nao foram localizados registros de contratacoes similares recentes e apenas dois fornecedores do ramo responderam a consulta, devido a especificidade do objeto."]
+    ____________________________________________________________________________________________________________________________________________________________________________________________________
+- Desconsideracao de Precos (se aplicavel):
+    [Justificar a exclusao de precos que se mostraram manifestamente inexequiveis ou excessivamente onerosos. Ex: "O preco apresentado pelo Fornecedor X foi desconsiderado por ser 40% superior a media dos demais, nao se alinhando com a realidade do mercado para este objeto."]
+    ____________________________________________________________________________________________________________________________________________________________________________________________________
+- Outras Justificativas (se aplicavel):
+    [Ex: Justificativa para utilizacao de outra metodologia de calculo que nao a media/mediana, ou consideracoes sobre variacoes de condicoes de mercado.]
+    ____________________________________________________________________________________________________________________________________________________________________________________________________
+
+---
+
+5. VALOR ESTIMADO DA CONTRATACAO
+
+Com base na pesquisa de precos realizada e na metodologia de calculo apresentada, o valor estimado para a contratacao de [Repetir o Objeto da Contratacao] e de:
+
+Valor Total Estimado: R$ __________________ ([Valor por extenso])
+Valor Unitario Estimado (se aplicavel): R$ __________________ ([Valor por extenso])
+
+---
+
+6. CONCLUSAO E ENCAMINHAMENTO
+
+O presente Relatorio de Pesquisa de Precos consolida as informacoes sobre o valor estimado para a contratacao, demonstrando a compatibilidade dos precos com o mercado e a aderencia as normas legais. Este valor servira como parametro para o prosseguimento do processo licitatorio/contratacao direta, subsidiando a elaboracao do Termo de Referencia/Projeto Basico e a analise das propostas.
+
+[Local – Cidade/RN], [Dia] de [Mes] de [Ano].
+
+---
+
+RESPONSAVEIS PELA PESQUISA DE PRECOS:
+
+_________________________________________________
+[NOME COMPLETO DO RESPONSAVEL 1]
+[Cargo/Funcao]
+[Matricula]
+
+_________________________________________________
+[NOME COMPLETO DO RESPONSAVEL 2]
+[Cargo/Funcao]
+[Matricula]
+
+(Adicionar mais linhas conforme a quantidade de membros da equipe responsavel pela pesquisa)

@@ -1,0 +1,54 @@
+Art. 23. O valor previamente estimado da contratação deverá ser compatível com os valores praticados pelo mercado, considerados os preços constantes de bancos de dados públicos e as quantidades a serem contratadas, observadas a potencial economia de escala e as peculiaridades do local de execução do objeto.
+
+§1º Para bens e serviços em geral:
+A pesquisa de preços deverá considerar os seguintes parâmetros (de forma combinada ou isolada):
+
+I – Composição de custos unitários menores ou iguais à mediana do item correspondente no Painel de Preços ou no Banco de Preços em Saúde disponíveis no Portal Nacional de Contratações Públicas (PNCP);
+
+II – Contratações similares feitas pela Administração Pública nos 12 meses anteriores, inclusive pelo Sistema de Registro de Preços, com atualização monetária se necessário;
+
+III – Dados de pesquisa em:
+
+mídia especializada,
+
+tabela de referência aprovada pelo Poder Executivo Federal,
+
+sítios eletrônicos especializados, com data e hora de acesso registrados;
+
+IV – Pesquisa direta com no mínimo 3 fornecedores, com:
+
+solicitação formal de cotação;
+
+justificativa da escolha dos fornecedores;
+
+orçamentos com no máximo 6 meses;
+
+V – Base nacional de notas fiscais eletrônicas, conforme regulamento
+.
+
+§2º Para obras e serviços de engenharia:
+Deve-se considerar:
+
+I – Composição de custos conforme SICRO (infraestrutura) ou SINAPI (demais obras), com BDI e encargos sociais;
+
+II – Dados de mídia especializada, tabelas de referência aprovadas, ou sítios especializados;
+
+III – Contratações similares públicas nos 12 meses anteriores;
+
+IV – Pesquisa na base de notas fiscais eletrônicas
+.
+
+§4º Em caso de dispensa ou inexigibilidade, quando não possível estimar o valor pelos critérios anteriores:
+O contratado deverá comprovar que os preços estão em conformidade com o mercado, por:
+
+notas fiscais emitidas para terceiros no último ano; ou
+
+outro meio idôneo de comprovação de compatibilidade
+.
+
+§5º e §6º – Para regimes integrados/semi-integrados:
+A estimativa pode usar orçamento sintético, metodologia paramétrica ou contratações similares, desde que:
+
+justificado pelo anteprojeto;
+
+com detalhamento compatível no orçamento dos licitantes

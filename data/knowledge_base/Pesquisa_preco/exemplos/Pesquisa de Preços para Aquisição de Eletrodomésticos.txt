@@ -1,0 +1,187 @@
+Pesquisa de Preços para Aquisição de Eletrodomésticos
+
+SECRETARIA DE ESTADO DA ADMINISTRAÇÃO
+COORDENADORIA DE COMPRAS GOVERNAMENTAIS
+
+RELATÓRIO DE PESQUISA DE PREÇOS
+
+Processo nº: 00110033.005678/2024-45
+Objeto: Aquisição de eletrodomésticos para as unidades administrativas do Estado
+Data: 20/06/2024
+
+1. OBJETO
+
+A pesquisa de preços compilada neste documento refere-se ao Termo de Referência ID 28500632 cujo objeto é a(s) eventual(is) contratação(ões) de aquisições de eletrodomésticos, por meio do Sistema de Registro de Preços (SRP), de modo a suprir às necessidades funcionais dos órgãos e entidades da Administração Pública Direta, Autárquica e Fundacional do Estado do Rio Grande do Norte que demonstraram interesse na presente licitação.
+
+2. COMPOSIÇÃO DA CESTA DE PREÇOS
+
+A presente pesquisa teve início em 01 de junho de 2024 por meio de consultas às seguintes fontes, conforme previsto no Art. 23 da Lei nº 14.133/2021 e no Art. 27 do Decreto Estadual nº 32.449/2023:
+
+### 2.1. Fontes Consultadas
+
+- [X] Painel de Preços e outras bases de dados de compras públicas
+- [X] Contratações similares realizadas pela Administração Pública
+- [X] Dados de pesquisa publicada em mídia especializada
+- [X] Sítios eletrônicos especializados ou de domínio amplo
+- [X] Pesquisa direta com fornecedores
+- [ ] Outras fontes (especificar)
+
+Inicialmente, realizou-se análise subjetiva das amostras encontradas concentrando-se na avaliação de similaridade das especificações, priorizando contratações realizadas no âmbito do estado do Rio Grande do Norte, e posteriormente em estados circunvizinhos, demais localidades do Nordeste e demais localidades do país, nesta ordem.
+
+3. METODOLOGIA PARA DESCONSIDERAÇÃO DE PREÇOS EXCESSIVAMENTE ELEVADOS E INEXEQUÍVEIS
+
+Para obtenção do resultado desta pesquisa, não foram considerados os preços excessivamente elevados e os inexequíveis. Logo, estes não fazem parte da cesta de preços válida utilizada para mensuração do valor estimado da contratação e apresentada no Mapa comparativo de preços (ID 28679860). Para tanto:
+
+- Classificou-se como excessivamente elevados os preços que, em ordem crescente, estejam acima de 25% da média dos demais valores obtidos.
+- Classificou-se como inexequíveis os preços que, em ordem crescente e já excluídos os excessivos, estejam abaixo de 75% da média dos demais valores obtidos.
+
+4. METODOLOGIA PARA DETERMINAÇÃO DO MÉTODO ESTATÍSTICO APLICADO
+
+Para definição do método estatístico que será aplicado à Cesta de preços para obtenção do preço de referência, utilizou-se o coeficiente de variação como medida de dispersão que fornece a oscilação dos dados obtidos em relação à média.
+
+- No coeficiente de variação igual ou inferior a 25%, considerado baixo, aplicou-se a média como método estatístico.
+- No coeficiente de variação superior a 25%, aplicou-se a mediana como método estatístico.
+
+Diante do resultado de coeficiente de variação inferior a 25% em todos as cestas dos respectivos itens pesquisados, percebe-se a composição de preços homogêneos nesta pesquisa, logo optou-se utilizar para definição do preço de referência o método estatístico da média aritmética simples (soma de todas as medições divididas pelo número de observações no conjunto de dados).
+
+A média aritmética simples é a medida de centralidade mais usual para o cálculo do valor de referência utilizada quando os valores das pesquisas incluídas na cesta de preços não apresentarem elevadas distorções, estando distribuídos uniformemente próximo ao valor central. Assim, para a cesta de preços em questão, a média aritmética perfaz uma forma válida de cálculo de medida de tendência central que reflete com boa fidelidade o valor de mercado.
+
+5. PARÂMETROS ADOTADOS PARA SELEÇÃO DOS PREÇOS
+
+A pesquisa utilizada para definição desta cesta de preços foi elaborada atendendo aos seguintes parâmetros:
+
+a) Composição de custos unitários menores ou iguais à mediana do item correspondente no painel para consulta de preços ou no banco de preços em saúde disponíveis no Portal Nacional de Contratações Públicas (PNCP);
+
+b) Contratações similares feitas pela Administração Pública, em execução ou concluídas no período de 1 (um) ano anterior à data da pesquisa de preços, inclusive mediante sistema de registro de preços, observado o índice de atualização de preços correspondente;
+
+c) Utilização de dados de pesquisa publicada em mídia especializada, de tabela de referência formalmente aprovada pelo Poder Executivo federal e de sítios eletrônicos especializados ou de domínio amplo, desde que contenham a data e hora de acesso;
+
+d) Pesquisa direta com no mínimo 3 (três) fornecedores, mediante solicitação formal de cotação, desde que seja apresentada justificativa da escolha desses fornecedores e que não tenham sido obtidos os orçamentos com mais de 6 (seis) meses de antecedência da data de divulgação do edital;
+
+e) Pesquisa na base nacional de notas fiscais eletrônicas, na forma de regulamento.
+
+6. RESULTADO DA PESQUISA DE PREÇOS
+
+### 6.1. Item 1: Refrigerador Frost Free Duplex, capacidade mínima de 400 litros
+
+| Fonte | Identificação da Fonte | Data da Pesquisa | Valor Unitário (R$) | Situação |
+|-------|------------------------|------------------|---------------------|----------|
+| Painel de Preços | Pregão 45/2023 - UFRN | 01/06/2024 | 3.450,00 | Válido |
+| Painel de Preços | Pregão 78/2023 - IFRN | 01/06/2024 | 3.380,00 | Válido |
+| Painel de Preços | Pregão 23/2024 - TRE-RN | 01/06/2024 | 3.520,00 | Válido |
+| Contratação Similar | Pregão 56/2023 - Gov. Paraíba | 02/06/2024 | 3.490,00 | Válido |
+| Contratação Similar | Pregão 89/2023 - Gov. Ceará | 02/06/2024 | 3.580,00 | Válido |
+| Site Especializado | Magazine Luiza | 03/06/2024 | 3.899,00 | Excluído (Elevado) |
+| Site Especializado | Casas Bahia | 03/06/2024 | 3.799,00 | Válido |
+| Site Especializado | Americanas | 03/06/2024 | 3.849,00 | Válido |
+| Fornecedor | Eletro Norte LTDA | 05/06/2024 | 3.600,00 | Válido |
+| Fornecedor | Comercial Eletro RN | 05/06/2024 | 3.550,00 | Válido |
+| Fornecedor | Distribuidora Natal | 05/06/2024 | 3.480,00 | Válido |
+
+**Análise Estatística:**
+- Média dos valores válidos: R$ 3.564,80
+- Mediana dos valores válidos: R$ 3.550,00
+- Desvio padrão: R$ 132,87
+- Coeficiente de variação: 3,73%
+- Método estatístico aplicado: Média
+- **Valor de Referência**: R$ 3.564,80
+
+### 6.2. Item 2: Micro-ondas, capacidade mínima de 30 litros, potência mínima de 900W
+
+| Fonte | Identificação da Fonte | Data da Pesquisa | Valor Unitário (R$) | Situação |
+|-------|------------------------|------------------|---------------------|----------|
+| Painel de Preços | Pregão 45/2023 - UFRN | 01/06/2024 | 750,00 | Válido |
+| Painel de Preços | Pregão 78/2023 - IFRN | 01/06/2024 | 720,00 | Válido |
+| Painel de Preços | Pregão 23/2024 - TRE-RN | 01/06/2024 | 780,00 | Válido |
+| Contratação Similar | Pregão 56/2023 - Gov. Paraíba | 02/06/2024 | 760,00 | Válido |
+| Contratação Similar | Pregão 89/2023 - Gov. Ceará | 02/06/2024 | 790,00 | Válido |
+| Site Especializado | Magazine Luiza | 03/06/2024 | 899,00 | Excluído (Elevado) |
+| Site Especializado | Casas Bahia | 03/06/2024 | 849,00 | Excluído (Elevado) |
+| Site Especializado | Americanas | 03/06/2024 | 829,00 | Válido |
+| Fornecedor | Eletro Norte LTDA | 05/06/2024 | 800,00 | Válido |
+| Fornecedor | Comercial Eletro RN | 05/06/2024 | 780,00 | Válido |
+| Fornecedor | Distribuidora Natal | 05/06/2024 | 760,00 | Válido |
+
+**Análise Estatística:**
+- Média dos valores válidos: R$ 774,33
+- Mediana dos valores válidos: R$ 770,00
+- Desvio padrão: R$ 31,62
+- Coeficiente de variação: 4,08%
+- Método estatístico aplicado: Média
+- **Valor de Referência**: R$ 774,33
+
+### 6.3. Item 3: Ar Condicionado Split, 12.000 BTUs, Inverter
+
+| Fonte | Identificação da Fonte | Data da Pesquisa | Valor Unitário (R$) | Situação |
+|-------|------------------------|------------------|---------------------|----------|
+| Painel de Preços | Pregão 45/2023 - UFRN | 01/06/2024 | 2.150,00 | Válido |
+| Painel de Preços | Pregão 78/2023 - IFRN | 01/06/2024 | 2.080,00 | Válido |
+| Painel de Preços | Pregão 23/2024 - TRE-RN | 01/06/2024 | 2.200,00 | Válido |
+| Contratação Similar | Pregão 56/2023 - Gov. Paraíba | 02/06/2024 | 2.180,00 | Válido |
+| Contratação Similar | Pregão 89/2023 - Gov. Ceará | 02/06/2024 | 2.250,00 | Válido |
+| Site Especializado | Magazine Luiza | 03/06/2024 | 2.499,00 | Excluído (Elevado) |
+| Site Especializado | Casas Bahia | 03/06/2024 | 2.399,00 | Válido |
+| Site Especializado | Americanas | 03/06/2024 | 2.449,00 | Válido |
+| Fornecedor | Eletro Norte LTDA | 05/06/2024 | 2.300,00 | Válido |
+| Fornecedor | Comercial Eletro RN | 05/06/2024 | 2.250,00 | Válido |
+| Fornecedor | Distribuidora Natal | 05/06/2024 | 2.180,00 | Válido |
+
+**Análise Estatística:**
+- Média dos valores válidos: R$ 2.243,80
+- Mediana dos valores válidos: R$ 2.225,00
+- Desvio padrão: R$ 105,12
+- Coeficiente de variação: 4,68%
+- Método estatístico aplicado: Média
+- **Valor de Referência**: R$ 2.243,80
+
+7. VALOR GLOBAL ESTIMADO
+
+O valor global estimado para a contratação, considerando as quantidades previstas no Termo de Referência, é de R$ 2.876.430,00 (dois milhões, oitocentos e setenta e seis mil, quatrocentos e trinta reais), conforme detalhamento abaixo:
+
+| Item | Descrição | Quantidade | Valor Unitário (R$) | Valor Total (R$) |
+|------|-----------|------------|---------------------|------------------|
+| 1 | Refrigerador Frost Free Duplex | 150 | 3.564,80 | 534.720,00 |
+| 2 | Micro-ondas | 200 | 774,33 | 154.866,00 |
+| 3 | Ar Condicionado Split | 350 | 2.243,80 | 785.330,00 |
+| 4 | Bebedouro de Coluna | 300 | 950,00 | 285.000,00 |
+| 5 | Purificador de Água | 250 | 850,00 | 212.500,00 |
+| 6 | Ventilador de Coluna | 400 | 280,00 | 112.000,00 |
+| 7 | Cafeteira Elétrica | 200 | 320,00 | 64.000,00 |
+| 8 | Frigobar | 180 | 1.290,00 | 232.200,00 |
+| 9 | Forno Elétrico | 150 | 650,00 | 97.500,00 |
+| 10 | TV Smart 43" | 120 | 2.150,00 | 258.000,00 |
+| 11 | Liquidificador | 100 | 180,00 | 18.000,00 |
+| 12 | Sanduicheira | 150 | 149,00 | 22.350,00 |
+| 13 | Fogão 4 bocas | 80 | 650,00 | 52.000,00 |
+| 14 | Máquina de Lavar 12kg | 50 | 1.899,00 | 94.950,00 |
+| 15 | Aspirador de Pó | 70 | 350,00 | 24.500,00 |
+| 16 | Umidificador de Ar | 100 | 280,00 | 28.000,00 |
+| **TOTAL** | | | | **2.876.430,00** |
+
+8. JUSTIFICATIVAS
+
+### 8.1. Justificativa para utilização de menos de 3 (três) fontes
+Não aplicável. Foram utilizadas mais de 3 (três) fontes para todos os itens.
+
+### 8.2. Justificativa para desconsideração de preços
+Foram desconsiderados os preços obtidos em sites especializados (varejo) que apresentaram valores excessivamente elevados, acima de 25% da média dos demais valores obtidos. Essa diferença se justifica pelo fato de que as compras governamentais, realizadas em grande escala e mediante processo licitatório, tendem a obter preços mais vantajosos que o varejo.
+
+### 8.3. Justificativa para escolha da metodologia
+Foi utilizada a média aritmética simples como metodologia de cálculo do preço de referência, uma vez que o coeficiente de variação se mostrou inferior a 25% em todos os itens, indicando homogeneidade nos preços obtidos.
+
+9. RESPONSÁVEIS PELA PESQUISA DE PREÇOS
+
+Natal, 20 de junho de 2024.
+
+___________________________________________
+Ana Carolina Silva
+Analista de Compras
+
+___________________________________________
+Marcos Oliveira
+Coordenador de Compras Governamentais
+
+ANEXOS
+- Anexo I: Documentos comprobatórios das fontes consultadas
+- Anexo II: Memória de cálculo detalhada
+- Anexo III: Mapa comparativo de preços

@@ -1,0 +1,47 @@
+Termo de Referência (TR): Guia Rápido de Preenchimento (Passo a Passo)
+Este guia rápido apresenta os passos essenciais para a elaboração do Termo de Referência (TR) ou Projeto Básico (PB), fundamental para todas as contratações públicas.
+
+Passo 1: Entenda o Objeto (O que será contratado?)
+
+Finalidade: Qual a necessidade a ser atendida? (Conforme DFD e ETP).
+Descrição: Descreva o bem, serviço ou obra de forma clara e concisa.
+Fundamentação: Reafirme a justificativa e os benefícios esperados.
+Passo 2: Defina os Requisitos (Como deve ser?)
+
+Técnicos/Funcionais: O que o objeto precisa TER ou FAZER para atender à necessidade? (Especificações, desempenho, funcionalidades).
+Qualidade: Quais normas, certificações ou níveis de qualidade esperados?
+Sustentabilidade: Há requisitos ambientais, sociais ou de governança?
+Outros: Segurança, compatibilidade, treinamento, suporte?
+Passo 3: Determine Quantidades e Local
+
+Quantitativos: Qual a quantidade exata do bem, serviço ou obra? (Com unidade de medida).
+Local: Onde o bem será entregue ou o serviço/obra será executado? (Endereços, detalhes).
+Prazos: Qual o prazo de entrega/execução? (Duração do contrato ou etapas).
+Passo 4: Detalhe o Modelo de Execução (Como será feito?)
+
+Descreva a metodologia de trabalho, etapas, fases, fluxos, ou como o bem será entregue/instalado.
+Para serviços, defina se contínuo, por escopo, por unidade, etc.
+Passo 5: Planeje a Gestão e Fiscalização (Como será acompanhado?)
+
+Como a Administração vai monitorar e fiscalizar? (Relatórios, indicadores, reuniões, visitas).
+Quais os mecanismos para avaliar a qualidade e o desempenho do contratado?
+Passo 6: Estabeleça Medição e Pagamento
+
+Como o objeto será medido para pagamento? (Por entrega, por etapa, mensalmente, por resultado?).
+Quais as condições e prazos para os pagamentos?
+Passo 7: Defina Critérios de Seleção (Quem pode fazer e como será escolhido?)
+
+Habilitação: Quais documentos o licitante precisa apresentar para mostrar que tem capacidade (jurídica, fiscal, técnica, financeira)?
+Julgamento: Qual critério será usado para escolher a melhor proposta (Menor Preço, Melhor Técnica, etc.)? Justifique a escolha.
+Passo 8: Informe o Valor e a Dotação Orçamentária
+
+Valor Estimado: Indique o valor total da contratação (conforme sua Pesquisa de Preços) e faça referência ao Relatório de Pesquisa de Preços anexo.
+Orçamento: Confirme que há previsão orçamentária.
+Passo 9: Inclua a Matriz de Riscos (Crucial!)
+
+Insira a matriz de riscos (identificação, avaliação e alocação: quem assume qual risco) ou faça referência ao documento anexo.
+Passo 10: Finalize e Encaminhe
+
+Cite as sanções aplicáveis.
+Assine (elaboradores e aprovador da unidade requisitante).
+Encaminhe para a área de licitações para a elaboração do edital.

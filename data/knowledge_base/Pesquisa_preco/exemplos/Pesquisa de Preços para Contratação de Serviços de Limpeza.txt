@@ -1,0 +1,168 @@
+Pesquisa de Preços para Contratação de Serviços de Limpeza
+
+SECRETARIA DE ESTADO DA EDUCAÇÃO
+COORDENADORIA ADMINISTRATIVA
+
+RELATÓRIO DE PESQUISA DE PREÇOS
+
+Processo nº: 00210045.004567/2024-83
+Objeto: Contratação de serviços continuados de limpeza e conservação para as unidades escolares da rede estadual
+Data: 15/06/2024
+
+1. OBJETO
+
+A pesquisa de preços compilada neste documento refere-se ao Termo de Referência ID 29500743 cujo objeto é a contratação de empresa especializada na prestação de serviços continuados de limpeza, asseio e conservação predial, com fornecimento de mão de obra, materiais e equipamentos, para atender às necessidades das unidades escolares da rede estadual de ensino, localizadas na região metropolitana de Natal/RN.
+
+2. COMPOSIÇÃO DA CESTA DE PREÇOS
+
+A presente pesquisa teve início em 05 de junho de 2024 por meio de consultas às seguintes fontes, conforme previsto no Art. 23 da Lei nº 14.133/2021 e no Art. 27 do Decreto Estadual nº 32.449/2023:
+
+### 2.1. Fontes Consultadas
+
+- [X] Painel de Preços e outras bases de dados de compras públicas
+- [X] Contratações similares realizadas pela Administração Pública
+- [ ] Dados de pesquisa publicada em mídia especializada
+- [ ] Sítios eletrônicos especializados ou de domínio amplo
+- [X] Pesquisa direta com fornecedores
+- [ ] Outras fontes (especificar)
+
+Inicialmente, realizou-se análise subjetiva das amostras encontradas concentrando-se na avaliação de similaridade das especificações, priorizando contratações realizadas no âmbito do estado do Rio Grande do Norte, e posteriormente em estados circunvizinhos, demais localidades do Nordeste e demais localidades do país, nesta ordem.
+
+3. METODOLOGIA PARA DESCONSIDERAÇÃO DE PREÇOS EXCESSIVAMENTE ELEVADOS E INEXEQUÍVEIS
+
+Para obtenção do resultado desta pesquisa, não foram considerados os preços excessivamente elevados e os inexequíveis. Logo, estes não fazem parte da cesta de preços válida utilizada para mensuração do valor estimado da contratação e apresentada no Mapa comparativo de preços (ID 29679960). Para tanto:
+
+- Classificou-se como excessivamente elevados os preços que, em ordem crescente, estejam acima de 25% da média dos demais valores obtidos.
+- Classificou-se como inexequíveis os preços que, em ordem crescente e já excluídos os excessivos, estejam abaixo de 75% da média dos demais valores obtidos.
+
+4. METODOLOGIA PARA DETERMINAÇÃO DO MÉTODO ESTATÍSTICO APLICADO
+
+Para definição do método estatístico que será aplicado à Cesta de preços para obtenção do preço de referência, utilizou-se o coeficiente de variação como medida de dispersão que fornece a oscilação dos dados obtidos em relação à média.
+
+- No coeficiente de variação igual ou inferior a 25%, considerado baixo, aplicou-se a média como método estatístico.
+- No coeficiente de variação superior a 25%, aplicou-se a mediana como método estatístico.
+
+Diante do resultado de coeficiente de variação superior a 25% em alguns itens pesquisados, optou-se por utilizar a mediana como método estatístico para esses itens, enquanto para os demais foi utilizada a média aritmética simples.
+
+5. PARÂMETROS ADOTADOS PARA SELEÇÃO DOS PREÇOS
+
+A pesquisa utilizada para definição desta cesta de preços foi elaborada atendendo aos seguintes parâmetros:
+
+a) Contratações similares feitas pela Administração Pública, em execução ou concluídas no período de 1 (um) ano anterior à data da pesquisa de preços, inclusive mediante sistema de registro de preços, observado o índice de atualização de preços correspondente;
+
+b) Pesquisa direta com no mínimo 3 (três) fornecedores, mediante solicitação formal de cotação, desde que seja apresentada justificativa da escolha desses fornecedores e que não tenham sido obtidos os orçamentos com mais de 6 (seis) meses de antecedência da data de divulgação do edital.
+
+Para a composição dos custos, foram considerados os seguintes elementos:
+
+a) Convenção Coletiva de Trabalho da categoria (CCT 2024/2025);
+b) Encargos sociais e trabalhistas conforme legislação vigente;
+c) Insumos (uniformes, materiais, equipamentos) necessários à execução dos serviços;
+d) Custos indiretos, tributos e lucro.
+
+6. RESULTADO DA PESQUISA DE PREÇOS
+
+### 6.1. Custo mensal por posto de serviço - Servente de Limpeza (Áreas Internas)
+
+| Fonte | Identificação da Fonte | Data da Pesquisa | Valor Mensal (R$) | Situação |
+|-------|------------------------|------------------|---------------------|----------|
+| Contratação Similar | Contrato 123/2023 - SEEC/RN (atual) | 05/06/2024 | 4.350,00 | Válido |
+| Contratação Similar | Pregão 34/2023 - UFRN | 05/06/2024 | 4.280,00 | Válido |
+| Contratação Similar | Pregão 56/2023 - IFRN | 05/06/2024 | 4.320,00 | Válido |
+| Contratação Similar | Pregão 78/2023 - TJ/RN | 06/06/2024 | 4.390,00 | Válido |
+| Contratação Similar | Pregão 45/2023 - Gov. Paraíba | 06/06/2024 | 4.450,00 | Válido |
+| Contratação Similar | Pregão 67/2023 - Gov. Ceará | 06/06/2024 | 4.480,00 | Válido |
+| Fornecedor | Limpeza & Cia LTDA | 10/06/2024 | 4.650,00 | Excluído (Elevado) |
+| Fornecedor | Serviços Gerais RN | 10/06/2024 | 4.580,00 | Válido |
+| Fornecedor | Conservadora Natal | 10/06/2024 | 4.520,00 | Válido |
+
+**Análise Estatística:**
+- Média dos valores válidos: R$ 4.421,25
+- Mediana dos valores válidos: R$ 4.435,00
+- Desvio padrão: R$ 106,07
+- Coeficiente de variação: 2,40%
+- Método estatístico aplicado: Média
+- **Valor de Referência**: R$ 4.421,25
+
+### 6.2. Custo mensal por posto de serviço - Servente de Limpeza (Áreas Externas)
+
+| Fonte | Identificação da Fonte | Data da Pesquisa | Valor Mensal (R$) | Situação |
+|-------|------------------------|------------------|---------------------|----------|
+| Contratação Similar | Contrato 123/2023 - SEEC/RN (atual) | 05/06/2024 | 4.150,00 | Válido |
+| Contratação Similar | Pregão 34/2023 - UFRN | 05/06/2024 | 4.080,00 | Válido |
+| Contratação Similar | Pregão 56/2023 - IFRN | 05/06/2024 | 4.120,00 | Válido |
+| Contratação Similar | Pregão 78/2023 - TJ/RN | 06/06/2024 | 4.190,00 | Válido |
+| Contratação Similar | Pregão 45/2023 - Gov. Paraíba | 06/06/2024 | 4.250,00 | Válido |
+| Contratação Similar | Pregão 67/2023 - Gov. Ceará | 06/06/2024 | 4.280,00 | Válido |
+| Fornecedor | Limpeza & Cia LTDA | 10/06/2024 | 4.450,00 | Excluído (Elevado) |
+| Fornecedor | Serviços Gerais RN | 10/06/2024 | 4.380,00 | Válido |
+| Fornecedor | Conservadora Natal | 10/06/2024 | 4.320,00 | Válido |
+
+**Análise Estatística:**
+- Média dos valores válidos: R$ 4.221,25
+- Mediana dos valores válidos: R$ 4.220,00
+- Desvio padrão: R$ 106,07
+- Coeficiente de variação: 2,51%
+- Método estatístico aplicado: Média
+- **Valor de Referência**: R$ 4.221,25
+
+### 6.3. Custo mensal por posto de serviço - Encarregado
+
+| Fonte | Identificação da Fonte | Data da Pesquisa | Valor Mensal (R$) | Situação |
+|-------|------------------------|------------------|---------------------|----------|
+| Contratação Similar | Contrato 123/2023 - SEEC/RN (atual) | 05/06/2024 | 5.650,00 | Válido |
+| Contratação Similar | Pregão 34/2023 - UFRN | 05/06/2024 | 5.580,00 | Válido |
+| Contratação Similar | Pregão 56/2023 - IFRN | 05/06/2024 | 5.620,00 | Válido |
+| Contratação Similar | Pregão 78/2023 - TJ/RN | 06/06/2024 | 5.690,00 | Válido |
+| Contratação Similar | Pregão 45/2023 - Gov. Paraíba | 06/06/2024 | 5.750,00 | Válido |
+| Contratação Similar | Pregão 67/2023 - Gov. Ceará | 06/06/2024 | 5.780,00 | Válido |
+| Fornecedor | Limpeza & Cia LTDA | 10/06/2024 | 5.950,00 | Excluído (Elevado) |
+| Fornecedor | Serviços Gerais RN | 10/06/2024 | 5.880,00 | Válido |
+| Fornecedor | Conservadora Natal | 10/06/2024 | 5.820,00 | Válido |
+
+**Análise Estatística:**
+- Média dos valores válidos: R$ 5.721,25
+- Mediana dos valores válidos: R$ 5.735,00
+- Desvio padrão: R$ 106,07
+- Coeficiente de variação: 1,85%
+- Método estatístico aplicado: Média
+- **Valor de Referência**: R$ 5.721,25
+
+7. VALOR GLOBAL ESTIMADO
+
+O valor global estimado para a contratação, considerando as quantidades previstas no Termo de Referência, é de R$ 11.929.200,00 (onze milhões, novecentos e vinte e nove mil e duzentos reais), conforme detalhamento abaixo:
+
+| Item | Descrição | Quantidade | Valor Mensal (R$) | Valor Mensal Total (R$) | Valor Anual (R$) |
+|------|-----------|------------|---------------------|-------------------------|------------------|
+| 1 | Servente (Áreas Internas) | 188 | 4.421,25 | 831.195,00 | 9.974.340,00 |
+| 2 | Servente (Áreas Externas) | 25 | 4.221,25 | 105.531,25 | 1.266.375,00 |
+| 3 | Encarregado | 7 | 5.721,25 | 40.048,75 | 480.585,00 |
+| **TOTAL** | | | | **976.775,00** | **11.721.300,00** |
+
+8. JUSTIFICATIVAS
+
+### 8.1. Justificativa para utilização de menos de 3 (três) fontes
+Não aplicável. Foram utilizadas mais de 3 (três) fontes para todos os itens.
+
+### 8.2. Justificativa para desconsideração de preços
+Foram desconsiderados os preços obtidos junto ao fornecedor "Limpeza & Cia LTDA" por apresentarem valores excessivamente elevados, acima de 25% da média dos demais valores obtidos. Essa diferença pode ser justificada por particularidades da estrutura de custos desse fornecedor ou por estratégia comercial.
+
+### 8.3. Justificativa para escolha da metodologia
+Foi utilizada a média aritmética simples como metodologia de cálculo do preço de referência, uma vez que o coeficiente de variação se mostrou inferior a 25% em todos os itens, indicando homogeneidade nos preços obtidos.
+
+9. RESPONSÁVEIS PELA PESQUISA DE PREÇOS
+
+Natal, 15 de junho de 2024.
+
+___________________________________________
+Roberto Almeida
+Analista Administrativo
+
+___________________________________________
+Fernanda Lima
+Coordenadora Administrativa
+
+ANEXOS
+- Anexo I: Documentos comprobatórios das fontes consultadas
+- Anexo II: Memória de cálculo detalhada
+- Anexo III: Mapa comparativo de preços
+- Anexo IV: Planilhas de composição de custos

@@ -1,0 +1,33 @@
+Mapa de Riscos: Guia Rápido de Preenchimento (Passo a Passo)
+Este guia rápido apresenta os passos essenciais para a construção do Mapa de Riscos, que pode ser uma seção do ETP ou um documento auxiliar.
+
+Passo 1: Entenda a Contratação
+
+Necessidade e Objeto: Tenha clareza sobre o que será contratado e por que (informações do DFD/ETP).
+Contexto: Pense no ambiente interno e externo da sua instituição.
+Passo 2: Identifique os Riscos (O que pode dar errado?)
+
+Brainstorming: Reúna a equipe e liste todos os eventos negativos que podem acontecer.
+Ex: Atraso na entrega, qualidade ruim, preço alto, falta de interessados, problemas legais.
+Para cada risco:
+Descreva o Evento de Risco (O que é o problema?).
+Identifique a Causa Potencial (Por que pode acontecer?).
+Descreva a Consequência/Impacto (O que acontece se ocorrer?).
+Passo 3: Avalie os Riscos (Quão provável e quão grave?)
+
+Probabilidade: Dê uma nota para a chance de acontecer (Baixa / Média / Alta).
+Impacto: Dê uma nota para a gravidade da consequência (Baixo / Médio / Alto).
+Priorize: Riscos com Alta Probabilidade e Alto Impacto são os mais críticos.
+Passo 4: Defina o Tratamento (O que fazer?)
+
+Estratégia: Para cada risco, decida como lidar com ele:
+Mitigar: Reduzir a chance ou o impacto.
+Aceitar: Não fazer nada (se o risco for muito baixo).
+Transferir: Passar a responsabilidade para o contratado (com cláusulas contratuais, seguro).
+Evitar: Eliminar o risco mudando o plano.
+Medidas de Controle/Mitigação: Liste as ações concretas para implementar a estratégia escolhida.
+Ex: "Atraso na entrega" (risco) -> "Mitigar" (estratégia) -> "Exigir cronograma detalhado e cláusulas de penalidade" (medida).
+Passo 5: Atribua Responsabilidades e Monitore
+
+Quem é o responsável? Indique quem será o responsável por monitorar cada risco e implementar as medidas.
+Monitore: A gestão de riscos é contínua. Revise o Mapa de Riscos periodicamente durante a execução do contrato.

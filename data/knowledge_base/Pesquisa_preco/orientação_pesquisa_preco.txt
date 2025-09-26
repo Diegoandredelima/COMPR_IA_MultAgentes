@@ -1,0 +1,5 @@
+# Documentos específicos para o agente PESQUISA DE PREÇO
+	/minutas_modelos     # Modelos de PESQUISA DE PREÇO
+	/exemplos            # Exemplos de PESQUISA DE PREÇO bem-sucedidos
+	/manuais             # Manuais e guias sobre PESQUISA DE PREÇO
+	/lei_trechos         # Trechos da Lei 14.133 específicos para PESQUISA DE PREÇO

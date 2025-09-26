@@ -1,0 +1,131 @@
+Minuta de modelo detalhada para o Estudo Técnico Preliminar (ETP), baseada nos requisitos da Lei nº 14.133/2021 e do Decreto Estadual nº 32.449/2023 do Rio Grande do Norte.
+
+MINUTA DE MODELO DE ESTUDO TÉCNICO PRELIMINAR (ETP)
+[NOME COMPLETO DA INSTITUIÇÃO/ÓRGÃO PÚBLICO]
+[NOME DA UNIDADE RESPONSÁVEL PELA ELABORAÇÃO DO ETP - Ex: Coordenadoria de Logística, Departamento de Engenharia, Setor de TI, etc.]
+
+ESTUDO TÉCNICO PRELIMINAR (ETP)
+
+Processo Administrativo nº: [Preencher com o número do processo (se já houver) ou deixar em branco para ser preenchido pela área de licitações/contratos]
+Referência (DFD nº): [Número do Documento de Formalização de Demanda que originou este ETP]
+Objeto da Demanda (Resumido): [Breve descrição do objeto conforme o DFD]
+Data: XX de XXXXX de 202X
+
+1. INTRODUÇÃO
+
+Este Estudo Técnico Preliminar (ETP) tem como objetivo analisar a viabilidade técnica e econômica da contratação de [Repetir o Objeto da Demanda] para atender à necessidade do(a) [Nome da Unidade Requisitante], conforme demanda formalizada no DFD nº [Número do DFD]. O presente estudo busca identificar a melhor solução para a Administração, considerando as alternativas existentes no mercado, os requisitos técnicos, os riscos envolvidos e os aspectos de sustentabilidade, em conformidade com a Lei nº 14.133/2021 e o Decreto Estadual nº 32.449/2023.
+
+2. NECESSIDADE DA CONTRATAÇÃO
+
+2.1. Problema a ser resolvido ou necessidade a ser atendida:
+[Detalhar o problema existente, a lacuna ou a oportunidade que a contratação visa suprir, expandindo o que foi descrito no DFD. Incluir dados, diagnósticos ou justificativas que demonstrem a real necessidade e o impacto da não realização da contratação. Relacionar com as competências e objetivos da unidade/instituição.]
+
+2.2. Resultados pretendidos com a contratação:
+[Quais os resultados esperados, objetivos específicos e benefícios que a contratação trará para a unidade, para a instituição e para os usuários/sociedade. Ex: Aumento da eficiência, melhoria na qualidade dos serviços, redução de custos, cumprimento de metas.]
+
+2.3. Vinculação com o Planejamento Institucional (se aplicável):
+[Indicar se a demanda está alinhada com o Plano de Contratações Anual (PCA), planejamento estratégico, planos de trabalho ou projetos específicos. Se sim, mencionar a referência.]
+
+( ) Sim. Referência: ___________________________________________________
+( ) Não.
+3. ESTUDO DE ALTERNATIVAS E ANÁLISE DE MERCADO
+
+3.1. Levantamento de Soluções/Alternativas Possíveis:
+[Descrever as diferentes alternativas que poderiam atender à necessidade, incluindo não apenas a contratação de terceiros, mas também a possibilidade de utilizar recursos próprios (se aplicável), reorganizar processos, desenvolver internamente, etc.]
+* Alternativa A: [Descrição da Alternativa A]
+* Alternativa B: [Descrição da Alternativa B]
+* Alternativa C: [Descrição da Alternativa C]
+* (Adicionar mais alternativas conforme necessário)
+
+3.2. Análise Comparativa das Alternativas:
+[Avaliar cada alternativa em termos de viabilidade, vantagens, desvantagens, riscos, custos (ainda que preliminares) e impactos. Pode ser apresentada em texto ou em formato de tabela comparativa.]
+
+Critério de Análise	Alternativa A	Alternativa B	Alternativa C
+Viabilidade Técnica	[Avaliação da viabilidade]	[Avaliação da viabilidade]	[Avaliação da viabilidade]
+Viabilidade Econômico-Financeira	[Avaliação do custo preliminar e viabilidade orçamentária]	[Avaliação do custo preliminar e viabilidade orçamentária]	[Avaliação do custo preliminar e viabilidade orçamentária]
+Vantagens	[Listar os benefícios]	[Listar os benefícios]	[Listar os benefícios]
+Desvantagens	[Listar os ônus/dificuldades]	[Listar os ônus/dificuldades]	[Listar os ônus/dificuldades]
+Riscos Associados	[Identificar os riscos]	[Identificar os riscos]	[Identificar os riscos]
+Conformidade Legal/Regulatória	[Avaliar conformidade]	[Avaliar conformidade]	[Avaliar conformidade]
+Aspectos de Sustentabilidade	[Impacto ambiental, social, econômico]	[Impacto ambiental, social, econômico]	[Impacto ambiental, social, econômico]
+Prazos Estimados	[Estimativa de tempo para implementação/entrega]	[Estimativa de tempo para implementação/entrega]	[Estimativa de tempo para implementação/entrega]
+
+
+3.3. Análise de Mercado (se aplicável):
+[Pesquisa e análise das soluções disponíveis no mercado, tecnologias emergentes, fornecedores potenciais, condições de comercialização, inovação, etc. Esta etapa serve para subsidiar a identificação das alternativas e a posterior pesquisa de preços.]
+
+4. JUSTIFICATIVA DA ESCOLHA DA SOLUÇÃO SELECIONADA
+
+[Com base na análise comparativa do item 3, apresentar a alternativa que se mostrou mais vantajosa e adequada para a Administração. Justificar detalhadamente os motivos da escolha, abordando: custo-benefício, riscos mitigados, alinhamento com os objetivos, sustentabilidade, capacidade de atendimento da necessidade, etc. Se a solução for única, justificar sua exclusividade.]
+
+5. QUANTITATIVOS E ESTIMATIVA DE VALOR DA CONTRATAÇÃO
+
+5.1. Estimativa de Quantidades para a Contratação:
+[Informar as quantidades detalhadas da solução escolhida (bens, volume de serviços, área de obra, etc.) e a metodologia utilizada para o cálculo dessa estimativa (ex: dados históricos, média de consumo, pesquisa de campo, cálculo técnico).]
+_________________________________________ (Unidade: _____________________)
+Metodologia de Estimativa: _________________________________________________
+
+5.2. Estimativa Preliminar de Valor da Contratação (se for o caso):
+[Apresentar uma estimativa preliminar do custo da contratação, com base em pesquisa simplificada de preços de mercado, valores de contratações similares anteriores, tabelas de referência, etc. Indicar as fontes consultadas. Lembre-se que esta é uma estimativa preliminar e o valor final será apurado em pesquisa de preços formal.]
+Valor Estimado: R$ __________________ ([Valor por extenso])
+Fontes da Estimativa: ___________________________________________________
+
+6. REQUISITOS DA CONTRATAÇÃO
+
+6.1. Requisitos Essenciais para o Atendimento da Necessidade:
+[Descrever os requisitos técnicos, funcionais, de desempenho, de segurança, de qualidade, de interoperabilidade (se aplicável), de compatibilidade e quaisquer outros que o bem, serviço ou obra deve possuir para atender à necessidade identificada.]
+
+6.2. Requisitos de Sustentabilidade (Ambientais, Sociais, de Governança - conforme Art. 45 da Lei nº 14.133/2021, se aplicável):
+[Detalhar os requisitos de sustentabilidade que deverão ser exigidos na contratação, tais como: uso de materiais recicláveis, eficiência energética, baixo consumo de água, descarte adequado de resíduos, acessibilidade, boas práticas de trabalho, responsabilidade social corporativa, etc.]
+
+6.3. Critérios de Avaliação e Seleção do Fornecedor/Proposta (Sugestão):
+[Sugestão de critérios para seleção da proposta mais vantajosa (ex: menor preço, melhor técnica, maior desconto, maior retorno econômico). Esta seção subsidiará a equipe de licitação na definição dos critérios de julgamento do certame.]
+
+7. RISCOS E CONTROLES
+
+[Identificar os principais riscos que podem afetar a contratação ou a execução do objeto contratual. Para cada risco, propor medidas de controle e/ou mitigação. Considerar riscos de mercado, operacionais, tecnológicos, financeiros, ambientais, legais, etc.]
+
+Risco Identificado	Causa Potencial	Consequência	Medidas de Controle/Mitigação Propostas
+[Ex: Fornecedor único]	[Ex: Tecnologia proprietária]	[Ex: Dependência, preços elevados]	[Ex: Prospecção ativa de mercado, análise de similares]
+[Ex: Atraso na entrega]	[Ex: Problemas de produção do contratado]	[Ex: Prejuízo aos serviços]	[Ex: Cláusulas de penalidade, prazos realistas, acompanhamento]
+[Adicionar outros]	[Adicionar outros]	[Adicionar outros]	[Adicionar outros]
+
+
+8. DECLARAÇÃO DE VIABILIDADE/INVIABILIDADE
+
+Com base na análise realizada neste Estudo Técnico Preliminar, DECLARA-SE:
+
+( ) VIÁVEL a contratação de [Repetir o Objeto da Demanda], uma vez que a solução escolhida se mostrou a mais adequada e vantajosa para a Administração, sob os pontos de vista técnico, econômico e de sustentabilidade, e os riscos identificados são gerenciáveis.
+( ) INVIÁVEL a contratação de [Repetir o Objeto da Demanda] pelos seguintes motivos: [Justificar detalhadamente os motivos da inviabilidade e propor as ações alternativas, como reavaliação da demanda, busca por novas soluções, desistência do processo, etc.]
+9. CONCLUSÃO E ENCAMINHAMENTO
+
+Este ETP serve como base para a elaboração do Termo de Referência ou Projeto Básico, visando a formalização da contratação de [Repetir o Objeto da Demanda].
+
+Encaminha-se o presente Estudo Técnico Preliminar para as providências cabíveis na sequência do processo de contratação.
+
+[Local – Cidade/RN], [Dia] de [Mês] de [Ano].
+
+ELABORADORES:
+
+[NOME COMPLETO DO ELABORADOR 1]
+[Cargo/Função]
+[Matrícula]
+
+[NOME COMPLETO DO ELABORADOR 2 (se houver)]
+[Cargo/Função]
+[Matrícula]
+
+(Adicionar mais linhas conforme a quantidade de elaboradores da equipe)
+
+APROVAÇÃO DA UNIDADE REQUISITANTE:
+
+[NOME COMPLETO DO RESPONSÁVEL PELA UNIDADE REQUISITANTE (Ex: Chefe de Departamento, Diretor)]
+[Cargo/Função]
+[Matrícula]
+
+Observações Importantes:
+
+Esta minuta é um modelo e deve ser adaptada à complexidade e especificidade de cada contratação.
+As seções podem ser expandidas ou detalhadas conforme a necessidade.
+Em contratações de maior complexidade, a equipe multidisciplinar é altamente recomendável.
+Consultar a área jurídica sempre que houver dúvidas sobre a aplicação da Lei.

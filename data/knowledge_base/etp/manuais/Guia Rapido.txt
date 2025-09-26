@@ -1,0 +1,40 @@
+TP: Guia Rápido de Preenchimento (Passo a Passo)
+Este guia rápido apresenta os passos essenciais para a elaboração do Estudo Técnico Preliminar (ETP), complementando o manual completo.
+
+Passo 1: Entenda a Necessidade (Revisite o DFD)
+
+Necessidade: Qual o problema central ou a demanda que a contratação visa atender? Aprofunde a descrição do DFD.
+Ex: "Setor A precisa de sistema para otimizar o fluxo de documentos, reduzindo tempo e erros."
+Passo 2: Explore as Alternativas (Brainstorming de Soluções)
+
+Quais são as opções? Liste TODAS as soluções possíveis para atender a essa necessidade.
+Ex: 1) Desenvolver internamente um sistema. 2) Contratar empresa para desenvolver. 3) Adquirir sistema pronto (licença). 4) Reorganizar o processo manualmente (não contratar).
+Pesquise o Mercado: Verifique se há soluções já existentes, tecnologias, fornecedores, etc.
+Passo 3: Compare as Alternativas (Prós e Contras)
+
+Analise cada opção:
+Viabilidade: É possível fazer? (Técnico/Orçamentário)
+Vantagens: O que ela oferece de bom?
+Desvantagens/Riscos: Quais os problemas, custos ou dificuldades?
+Custo x Benefício: Qual entrega o melhor resultado pelo valor?
+Sustentabilidade: Qual opção é mais sustentável?
+Passo 4: Escolha e Justifique a Melhor Solução
+
+Defina: Qual alternativa é a mais adequada para a Administração?
+Justifique: Explique POR QUE essa é a melhor opção, comparando-a com as outras e destacando os benefícios (melhor custo-benefício, menor risco, maior eficiência, etc.).
+Passo 5: Detalhe os Requisitos e Quantidades
+
+Quantidades: Quantos itens, volume de serviço, dimensão da obra? (Justifique o cálculo).
+Requisitos: O que o bem/serviço/obra DEVE ter para ser eficaz? (Funcionalidades, características técnicas, padrões de qualidade, requisitos de sustentabilidade).
+Ex: "Sistema deve ser integrado com o SEI", "Serviço de limpeza deve usar produtos biodegradáveis".
+Passo 6: Identifique e Mitigue os Riscos
+
+Quais os riscos? Pense em tudo que pode dar errado na contratação ou na execução.
+Ex: "Falta de recursos humanos na equipe interna", "Demora na entrega pelo fornecedor", "Problemas de compatibilidade tecnológica".
+Como controlar? Proponha ações para diminuir a chance de cada risco ocorrer ou para lidar com ele se ocorrer.
+Passo 7: Conclua e Encaminhe
+
+Viabilidade: Declare se a contratação é VIÁVEL ou INVIÁVEL. Se inviável, proponha as próximas ações.
+Resultados Esperados: Recapitule os benefícios que a contratação trará.
+Assine: O(s) elaborador(es) e o responsável da unidade requisitante assinam.
+Encaminhe: Envie o ETP para a próxima fase do processo de contratação (normalmente para a área de licitações/compras).

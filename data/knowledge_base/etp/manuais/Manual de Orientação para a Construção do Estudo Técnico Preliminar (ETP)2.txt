@@ -1,0 +1,153 @@
+Manual de Orientação para a Construção do Estudo Técnico Preliminar (ETP)
+1. Introdução
+O Estudo Técnico Preliminar (ETP) é um documento fundamental na fase de planejamento das contratações públicas, conforme exigido pela Lei nº 14.133, de 1º de abril de 2021 (Nova Lei de Licitações e Contratos Administrativos), e regulamentado, no âmbito do Estado do Rio Grande do Norte, pelo Decreto Estadual nº 32.449, de 07 de março de 2023.
+
+O ETP tem como objetivo principal analisar a viabilidade técnica e econômica da contratação, identificar a melhor solução para a necessidade da Administração e embasar a decisão de prosseguir ou não com o processo licitatório. Ele representa um aprofundamento da demanda formalizada no DFD, buscando diversas alternativas e justificando a escolha da solução mais adequada.
+
+Este manual visa orientar os servidores e as equipes responsáveis pela elaboração do ETP, garantindo que todas as etapas essenciais sejam cumpridas, desde a análise da necessidade até a proposição da solução, em conformidade com a legislação vigente e os princípios da governança nas contratações públicas.
+
+2. O que é o ETP e sua importância?
+O ETP é o instrumento que formaliza o levantamento das necessidades da Administração, as alternativas de soluções disponíveis, a análise de riscos e a justificativa para a escolha da solução mais adequada, com base em critérios técnicos, econômicos e de sustentabilidade.
+
+Sua importância reside em:
+
+Fundamentação da Solução: Detalhar a solução escolhida e justificar sua superioridade em relação a outras alternativas.
+Viabilidade da Contratação: Avaliar se a contratação é técnica e economicamente viável para atender à necessidade identificada.
+Identificação de Riscos: Mapear potenciais riscos que possam impactar a contratação ou a execução do objeto e propor medidas para mitigá-los.
+Alinhamento com a Legislação: Assegurar que a solução proposta está em conformidade com as normas e princípios da Lei nº 14.133/2021 e do Decreto Estadual nº 32.449/2023.
+Subsídio para o Termo de Referência/Projeto Básico: Fornecer as informações necessárias para a elaboração do Termo de Referência (TR) ou Projeto Básico (PB), que especificarão o objeto da contratação de forma detalhada.
+Governança e Transparência: Promover uma tomada de decisão mais embasada e transparente, reduzindo o retrabalho e otimizando o uso dos recursos públicos.
+3. Responsabilidade pela elaboração do ETP
+A elaboração do ETP é responsabilidade da unidade requisitante ou de uma equipe técnica multidisciplinar designada pela autoridade competente, que possua o conhecimento técnico e a expertise necessários para analisar a demanda e propor as soluções. É fundamental que os elaboradores do ETP compreendam profundamente a necessidade e o contexto da contratação.
+
+4. Conteúdo Mínimo do ETP (Conforme Art. 18, § 1º da Lei nº 14.133/2021 e Art. 21 do Decreto Estadual nº 32.449/2023)
+O ETP deve conter, no mínimo, os seguintes elementos:
+
+1. Descrição da Necessidade da Contratação:
+* Retoma e detalha a necessidade já apresentada no DFD, justificando o problema a ser resolvido ou a oportunidade a ser aproveitada.
+* Pode incluir dados estatísticos, diagnósticos, resultados de pesquisas ou qualquer outra informação que demonstre a real necessidade.
+
+2. Análise da Demanda e das Soluções (Estudo de Alternativas):
+* Levantamento de Alternativas: Listar e descrever as possíveis soluções para atender à necessidade, incluindo a contratação de bens, serviços ou obras, o uso de recursos próprios, a reestruturação de processos, entre outras.
+* Análise Comparativa: Avaliar cada alternativa em termos de:
+* Viabilidade Técnica: É possível implementar essa solução? Há recursos técnicos disponíveis?
+* Viabilidade Econômico-Financeira: Qual o custo estimado? Há recursos orçamentários?
+* Vantagens e Desvantagens: Quais os benefícios e os ônus de cada alternativa?
+* Alinhamento com Objetivos Institucionais: Como cada alternativa contribui para o alcance dos objetivos da instituição?
+* Aspectos de Sustentabilidade: Como cada alternativa se alinha aos critérios de sustentabilidade (ambiental, social, econômica)?
+* Análise de Mercado (se for o caso): Pesquisa sobre as soluções disponíveis no mercado, fornecedores potenciais, tecnologias, preços praticados (ainda que preliminar).
+
+3. Justificativa para a Escolha da Solução Selecionada:
+* Com base na análise comparativa, apresentar a alternativa que se mostrou mais vantajosa para a Administração, justificando os motivos da escolha.
+* Demonstrar que a solução selecionada é a que melhor atende à necessidade, considerando critérios como custo-benefício, riscos, sustentabilidade, inovação, prazos e resultados esperados.
+
+4. Estimativa das Quantidades para a Contratação:
+* Indicar as quantidades estimadas de bens, o volume de serviços ou a dimensão da obra necessários, com base em dados históricos, projeções ou estimativas técnicas.
+* Justificar a metodologia utilizada para chegar a essa estimativa.
+
+5. Estimativa do Valor da Contratação (se for o caso):
+* Apresentar uma estimativa preliminar do valor da contratação, com base em pesquisa de preços de mercado, contratações anteriores ou outras fontes confiáveis.
+* É importante ressaltar que esta é uma estimativa e o valor final será determinado na fase de pesquisa de preços formal.
+
+6. Requisitos da Contratação:
+* Descrever os requisitos necessários para a contratação, tanto técnicos quanto de qualidade, sustentabilidade e segurança.
+* Especificar os requisitos que deverão constar no Termo de Referência ou Projeto Básico, de forma clara e objetiva.
+
+7. Riscos e Controles:
+* Identificar os riscos que podem comprometer a contratação ou a futura execução do contrato (riscos de mercado, operacionais, financeiros, legais, ambientais, etc.).
+* Propor medidas de controle e mitigação para cada risco identificado.
+
+8. Declaração de Viabilidade ou Inviabilidade:
+* Concluir o ETP com a declaração expressa de que a contratação é viável ou inviável, com a devida justificativa.
+* Se for inviável, propor as ações alternativas (ex: não prosseguir, reavaliar a demanda, etc.).
+
+9. Cronograma Físico-Financeiro (se for o caso):
+* Para obras e serviços de engenharia, e outras contratações complexas, pode ser necessário um cronograma preliminar de execução e desembolso.
+
+10. Resultados Esperados:
+* Detalhar os benefícios esperados para a Administração e para a sociedade com a efetivação da contratação.
+
+11. Impacto Ambiental (se for o caso):
+* Avaliar os impactos ambientais da contratação e propor medidas de mitigação ou compensação.
+
+5. Estrutura Sugerida para o ETP
+[NOME DA INSTITUIÇÃO]
+[NOME DA UNIDADE RESPONSÁVEL PELA ELABORAÇÃO]
+
+ESTUDO TÉCNICO PRELIMINAR (ETP)
+
+Processo Administrativo nº: [Número do processo, se já houver]
+Referência (DFD nº): [Número do DFD que originou este ETP]
+Data: [DD/MM/AAAA]
+
+1. INTRODUÇÃO
+* Breve contextualização da demanda e do objetivo do ETP.
+
+2. NECESSIDADE DA CONTRATAÇÃO
+* Reafirmação e detalhamento da necessidade/problema identificada no DFD.
+* Contextualização da demanda e sua relevância para a unidade e para a instituição.
+* Dados e informações que justifiquem a necessidade (se houver).
+
+3. ESTUDO DE ALTERNATIVAS
+* 3.1. Levantamento de Soluções/Alternativas Possíveis:
+* Descrever as diferentes formas de atender à necessidade (ex: contratar, usar mão de obra própria, adquirir sistema, desenvolver internamente, etc.).
+* 3.2. Análise Comparativa das Alternativas:
+* Tabela ou texto comparando cada alternativa em termos de:
+* Viabilidade Técnica
+* Viabilidade Econômico-Financeira
+* Vantagens e Desvantagens
+* Impactos (operacionais, ambientais, sociais)
+* Riscos associados
+* 3.3. Análise de Mercado (se aplicável):
+* Informações sobre o mercado fornecedor, tecnologias disponíveis, etc.
+
+4. JUSTIFICATIVA DA ESCOLHA DA SOLUÇÃO SELECIONADA
+* Apresentar a solução considerada mais vantajosa.
+* Explicar detalhadamente os motivos da escolha, com base na análise comparativa e nos critérios de custo-benefício, riscos, sustentabilidade, etc.
+* Demonstrar que a solução escolhida é a que melhor atende ao interesse público.
+
+5. QUANTITATIVOS E VALOR ESTIMADO DA CONTRATAÇÃO
+* 5.1. Estimativa de Quantidades: Detalhamento das quantidades necessárias e a metodologia de cálculo.
+* 5.2. Estimativa Preliminar de Valor: Valor estimado da contratação (se já houver indicativo) e fonte da pesquisa/estimativa.
+
+6. REQUISITOS DA CONTRATAÇÃO
+* 6.1. Requisitos Essenciais: O que o bem/serviço/obra deve ter para atender à necessidade (funcionais, técnicos, de desempenho, de segurança, de qualidade).
+* 6.2. Requisitos de Sustentabilidade: Descrição dos requisitos ambientais, sociais e de governança que deverão ser exigidos.
+* 6.3. Critérios de Avaliação e Seleção: Sugestão de critérios para avaliar a proposta do futuro contratado (se aplicável).
+
+7. RISCOS E CONTROLES
+* Identificação dos riscos que podem afetar a contratação ou a execução do objeto.
+* Proposição de ações de controle e mitigação para cada risco.
+
+8. RESULTADOS ESPERADOS
+* Quais os benefícios para a instituição e para a sociedade com a efetivação da contratação.
+
+9. DECLARAÇÃO DE VIABILIDADE/INVIABILIDADE
+* Conclusão sobre a viabilidade ou inviabilidade da contratação, com a devida justificativa.
+* Em caso de inviabilidade, as próximas ações recomendadas.
+
+10. CONCLUSÃO E ENCAMINHAMENTO
+
+[Local – Cidade/RN], [Dia] de [Mês] de [Ano].
+
+[NOME COMPLETO DO(S) ELABORADOR(ES)]
+[Cargo(s)/Função(ões)]
+[Unidade(s)]
+
+[NOME COMPLETO DO RESPONSÁVEL PELA UNIDADE REQUISITANTE (APROVADOR)]
+[Cargo/Função]
+[Unidade]
+
+6. Orientações Gerais para Elaboração do ETP
+Multidisciplinaridade: Sempre que possível, o ETP deve ser elaborado por uma equipe multidisciplinar, envolvendo técnicos da área requisitante, especialistas em contratações e, se necessário, outras áreas (jurídica, TI, etc.).
+Fundamentação Sólida: Cada item do ETP deve ser bem fundamentado, com dados e argumentos consistentes. Evite achismos ou opiniões sem embasamento.
+Análise Crítica: Não se limite à primeira solução que vier à mente. Faça uma análise crítica de diversas alternativas, inclusive a não contratação ou a contratação de recursos próprios.
+Transparência: O ETP deve ser um documento claro e transparente, que permita a qualquer leitor compreender o racional por trás da decisão de contratação.
+Atualização: O ETP pode ser revisado e atualizado ao longo do processo de planejamento, caso surjam novas informações ou alterações na demanda.
+Consulta à Área Jurídica: Em casos de maior complexidade ou dúvidas legais, consulte a assessoria jurídica.
+Alinhamento com DFD: O ETP é uma evolução do DFD. Certifique-se de que a necessidade descrita no ETP esteja alinhada com a demanda formalizada anteriormente.
+7. Fundamentação Legal (Referências)
+Lei nº 14.133, de 1º de abril de 2021:
+Art. 18, § 1º: "O estudo técnico preliminar a que se refere o inciso I do caput deste artigo deverá evidenciar o problema a ser resolvido e a melhor solução sob os pontos de vista técnico e econômico para: [...]" (e seus incisos, detalhando o conteúdo).
+Decreto Estadual nº 32.449, de 07 de março de 2023:
+Art. 21: "O estudo técnico preliminar a que se refere o inciso II do art. 19 deste Decreto deverá evidenciar o problema a ser resolvido e a melhor solução sob os pontos de vista técnico e econômico, devendo conter os seguintes elementos: [...]" (e seus incisos, que replicam e/ou detalham os da Lei Federal).

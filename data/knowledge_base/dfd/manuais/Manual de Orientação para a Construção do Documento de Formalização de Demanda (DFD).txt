@@ -1,0 +1,97 @@
+Manual de Orientação para a Construção do Documento de Formalização de Demanda (DFD)
+
+1. Introdução
+O Documento de Formalização de Demanda (DFD) é a ferramenta inicial e indispensável para a instauração de qualquer processo de contratação na Administração Pública, conforme preconizado pela Lei nº 14.133, de 1º de abril de 2021 (Nova Lei de Licitações e Contratos Administrativos), e regulamentado, no âmbito do Estado do Rio Grande do Norte, pelo Decreto Estadual nº 32.449, de 07 de março de 2023.
+
+Este manual tem como objetivo orientar os usuários, servidores e áreas requisitantes na elaboração de um DFD completo e preciso, garantindo que as demandas estejam alinhadas com as necessidades reais da instituição, com a legislação vigente e com os princípios da governança nas contratações públicas.
+
+A correta formalização da demanda é o primeiro passo para uma contratação eficiente, transparente e que atenda ao interesse público, evitando retrabalhos, atrasos e possíveis impugnações.
+
+2. O que é o DFD e sua importância?
+O DFD é o documento que formaliza a necessidade de uma contratação de bens, serviços ou obras por parte de uma unidade requisitante. Ele serve como ponto de partida para todo o planejamento da contratação, sendo fundamental para:
+
+Fundamentar a necessidade: Demonstrar de forma clara e objetiva o porquê da contratação, justificando a sua relevância para o cumprimento das competências institucionais.
+Planejamento da contratação: Subsidiar a elaboração do Estudo Técnico Preliminar (ETP), do Termo de Referência (TR) ou Projeto Básico (PB), da pesquisa de preços e demais etapas da fase interna da contratação.
+Transparência e Controle: Assegurar que a contratação está amparada por uma demanda real e legítima, facilitando o controle interno e externo.
+Governança: Contribuir para a boa governança nas contratações públicas, promovendo a eficiência, a eficácia e a economicidade.
+Alinhamento Legal: Garantir que a demanda esteja em conformidade com as diretrizes da Lei nº 14.133/2021 e do Decreto Estadual nº 32.449/2023.
+3. Responsabilidade pela elaboração do DFD
+A responsabilidade pela elaboração do DFD recai sobre a unidade requisitante da contratação. É a área que detém o conhecimento técnico e a necessidade de bens, serviços ou obras, sendo, portanto, a mais apta a descrever e justificar a demanda.
+
+4. Estrutura do DFD
+O DFD deve ser um documento conciso, porém completo, contendo as informações essenciais para o início do processo de contratação. A estrutura sugerida abaixo serve como modelo, podendo ser adaptada conforme a complexidade da demanda.
+
+[NOME DA INSTITUIÇÃO]
+[NOME DA UNIDADE REQUISITANTE]
+
+DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA (DFD)
+
+Processo Administrativo nº: [Preencher com o número do processo (se já houver) ou deixar em branco para ser preenchido pela área de licitações]
+Data: [DD/MM/AAAA]
+
+1. Identificação da Demanda
+
+Tipo de Contratação: ( ) Bens ( ) Serviços ( ) Obras
+Objeto da Contratação: [Descrição sucinta e clara do que se pretende contratar. Ex: Aquisição de mobiliário de escritório, Contratação de serviço de limpeza e conservação, Construção de nova ala para o hospital, etc.]
+Natureza da Demanda:
+( ) Nova contratação
+( ) Prorrogação contratual (se aplicável, justificar e indicar o contrato original)
+( ) Alteração contratual (se aplicável, justificar e indicar o contrato original)
+( ) Outro (especificar)
+2. Justificativa da Necessidade da Contratação
+
+Problema a ser resolvido ou necessidade a ser atendida: [Descrever de forma detalhada qual o problema existente que a contratação busca solucionar ou qual a necessidade que ela irá suprir. Qual o impacto se a contratação não for realizada? Ex: "A deficiência de mobiliário adequado tem gerado desconforto para os servidores, impactando a produtividade e a saúde ocupacional." ou "A ausência de serviço de limpeza compromete a higiene e a salubridade dos ambientes de trabalho."]
+Objetivos da contratação: [Quais resultados se esperam alcançar com a contratação? Ex: "Proporcionar um ambiente de trabalho ergonômico e adequado, aumentar a produtividade, garantir a salubridade das instalações, etc."]
+Vínculo com o planejamento estratégico ou plano de trabalho da unidade: [Se possível, indicar como a contratação se alinha aos objetivos estratégicos da instituição, planos anuais de contratação (PAC) ou programas e projetos da unidade requisitante. Se a demanda estiver contemplada no Plano de Contratações Anual (PCA), informar o código e a descrição do item.]
+3. Requisitos Essenciais da Contratação
+
+Quantitativo estimado: [Indicar a quantidade de bens, a estimativa de horas de serviço, a metragem de obra, etc. (se aplicável). Ex: 50 cadeiras ergonômicas, 2.000 horas/mês de serviço de limpeza, 300 m² de construção.]
+Especificações mínimas (se bens): [Listar as características essenciais do bem a ser adquirido. Ex: Cor, material, dimensões, funcionalidades, certificações, voltagem, etc.]
+Serviços a serem executados (se serviços): [Descrever as principais atividades a serem realizadas, com foco nos resultados esperados. Ex: Limpeza diária de pisos, banheiros, coleta de lixo, etc.]
+Local de entrega/execução: [Onde o bem será entregue ou o serviço será executado. Ex: Edifício sede da Secretaria X, Bloco Y.]
+Prazo estimado para entrega/execução: [Se houver uma urgência ou prazo limite para o atendimento da demanda, informar e justificar. Ex: Necessidade de entrega em 60 dias devido a...]
+Requisitos de sustentabilidade (se aplicável): [Indicar se há requisitos de sustentabilidade que devem ser observados na contratação, conforme art. 45 da Lei nº 14.133/2021. Ex: Bens com certificação ambiental, serviços com descarte correto de resíduos, etc.]
+4. Estimativa de Recursos (Não obrigatório nesta fase, mas desejável se a área tiver conhecimento)
+
+Estimativa de valor: [Se a unidade requisitante tiver uma estimativa inicial de custo, poderá informar. Caso contrário, deixar para a fase de pesquisa de preços.]
+Fonte de Recurso: [Indicar a dotação orçamentária ou programa/projeto (se conhecida).]
+5. Condições para Contratação
+
+Necessidade de garantia (se aplicável): [Indicar se a contratação exigirá garantia contratual (ex: seguro-garantia, fiança bancária, etc.).]
+Condições de pagamento: [Sugestão de periodicidade de pagamento, se houver particularidade.]
+Treinamento/Capacitação (se aplicável): [Se o fornecimento do bem ou serviço demandar treinamento para a equipe.]
+Manutenção/Suporte Técnico (se aplicável): [Se houver necessidade de serviços de manutenção ou suporte pós-contratação.]
+6. Responsáveis pela Demanda
+
+Nome do Requisitante: [Nome completo do servidor responsável pela demanda na unidade.]
+Matrícula: [Matrícula do servidor.]
+Cargo/Função: [Cargo/Função do servidor.]
+Setor/Unidade: [Setor ou unidade do servidor.]
+Contato (Telefone/E-mail): [Informações de contato do servidor.]
+7. Observações Adicionais (se necessário)
+
+[Qualquer informação adicional relevante para a compreensão da demanda que não se encaixe nos campos anteriores. Ex: Informações sobre contratos anteriores semelhantes, peculiaridades técnicas, etc.]
+8. Encaminhamento
+
+[Assinatura do Requisitante]
+[Nome Completo do Requisitante]
+[Cargo/Função]
+
+5. Orientações Gerais para Preenchimento
+Clareza e Objetividade: Utilize linguagem clara, concisa e objetiva. Evite termos técnicos desnecessários ou jargões que possam dificultar a compreensão.
+Detalhamento: Seja o mais detalhado possível na descrição da necessidade e dos requisitos. Informações vagas podem gerar dúvidas e atrasos no processo.
+Justificativa Robusta: A justificativa da necessidade é o coração do DFD. Ela deve ser convincente e demonstrar o real impacto da contratação para a unidade e para a instituição.
+Pesquisa Preliminar (Opcional, mas Recomendável): Se a área requisitante tiver acesso a informações de mercado ou experiências anteriores, pode auxiliar a equipe de contratações, mas não é um requisito obrigatório para a formalização da demanda.
+Conformidade Legal: Tenha em mente os princípios e as diretrizes da Lei nº 14.133/2021 e do Decreto Estadual nº 32.449/2023. Embora o DFD não exija detalhamento legal exaustivo, a demanda deve ser passível de contratação pública.
+Evitar Indicação de Marcas: Salvo em casos excepcionais previstos na legislação, evite indicar marcas ou modelos específicos no DFD. O foco deve ser nas características e funcionalidades que o bem/serviço deve possuir.
+Revisão: Antes de encaminhar, revise cuidadosamente o DFD para garantir que todas as informações estejam corretas e completas.
+6. Fluxo do DFD
+Elaboração: A unidade requisitante elabora o DFD, preenchendo todos os campos necessários.
+Aprovação Interna (se houver): O DFD pode passar por uma aprovação interna no âmbito da própria unidade requisitante (chefe imediato, diretor, etc.), conforme as regras internas de cada órgão/entidade.
+Encaminhamento: O DFD é encaminhado para a área responsável pelas contratações/licitações (setor de compras, assessoria de licitações, etc.) para dar início ao processo de planejamento da contratação.
+7. Fundamentação Legal (Referências)
+Lei nº 14.133, de 1º de abril de 2021: (Nova Lei de Licitações e Contratos Administrativos)
+Art. 18, I: "a fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual de que trata o inciso VII do caput do art. 12 desta Lei, sempre que elaborado, e com as leis orçamentárias, bem como abordar, entre outros, os seguintes elementos: I – descrição da necessidade da contratação e, quando pertinente, sua vinculação com o planejamento estratégico ou com o plano de desenvolvimento setorial do órgão ou da entidade, ou com o plano de contratações anual;"
+Decreto Estadual nº 32.449, de 07 de março de 2023: (Regulamenta a Lei Federal nº 14.133/2021 no âmbito da Administração Pública do RN)
+Art. 19: "A fase preparatória é a etapa do processo de contratação que precede a publicação do edital de licitação ou do ato de autorização da contratação direta e caracteriza-se pelo planejamento, que deve compatibilizar-se com o Plano de Contratações Anual, quando elaborado, e com as leis orçamentárias, devendo, ainda, abordar os seguintes elementos: I – descrição da necessidade da contratação e, quando pertinente, sua vinculação com o planejamento estratégico ou com o plano de desenvolvimento setorial do órgão ou da entidade, ou com o Plano de Contratações Anual;"
+Este manual visa facilitar a compreensão e a elaboração do DFD, promovendo a eficiência e a conformidade nas contratações públicas do Estado do Rio Grande do Norte. Em caso de dúvidas, a unidade requisitante deve buscar auxílio junto à área responsável pelas licitações e contratos de sua instituição.

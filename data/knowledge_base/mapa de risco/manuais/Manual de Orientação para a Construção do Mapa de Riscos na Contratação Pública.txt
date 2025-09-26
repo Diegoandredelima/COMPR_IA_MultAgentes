@@ -1,0 +1,113 @@
+Manual de Orientação para a Construção do Mapa de Riscos na Contratação Pública
+1. Introdução
+A gestão de riscos nas contratações públicas é um dos pilares da Lei nº 14.133, de 1º de abril de 2021 (Nova Lei de Licitações e Contratos Administrativos), e é reforçada pelo Decreto Estadual nº 32.449, de 07 de março de 2023, que regulamenta a lei no Estado do Rio Grande do Norte. A Lei exige que a Administração Pública identifique e avalie os riscos que possam comprometer o sucesso da contratação, desde o planejamento até a execução contratual.
+
+O "Mapa de Riscos" é uma ferramenta visual e descritiva que auxilia nesse processo, permitindo a identificação, análise, avaliação e proposição de tratamento para os riscos. Embora a Lei não use explicitamente o termo "Mapa de Riscos", ela impõe a necessidade de um gerenciamento robusto de riscos, que se materializa principalmente no Estudo Técnico Preliminar (ETP) e, posteriormente, no Termo de Referência (TR) ou Projeto Básico (PB), bem como na fase de gestão e fiscalização do contrato.
+
+Este manual tem como objetivo orientar os usuários na construção de um Mapa de Riscos eficaz, contribuindo para a tomada de decisões mais seguras e para a mitigação de eventos adversos que possam impactar o alcance dos objetivos da contratação.
+
+2. O que é o Mapa de Riscos e sua importância?
+O Mapa de Riscos, no contexto das contratações públicas, é uma representação estruturada dos riscos potenciais associados a um processo de contratação, desde sua fase de planejamento até a execução e encerramento do contrato. Ele permite visualizar a probabilidade de ocorrência de um evento adverso e o impacto que ele causaria, bem como as medidas de tratamento propostas.
+
+Sua importância é vital para:
+
+Prevenção: Identificar proativamente os problemas antes que ocorram, permitindo a adoção de medidas preventivas.
+Mitigação: Desenvolver estratégias para reduzir a probabilidade de ocorrência de um risco ou diminuir seu impacto, caso se concretize.
+Tomada de Decisão Qualificada: Fornecer informações cruciais para a escolha da solução mais adequada, a definição de condições contratuais e a alocação de responsabilidades.
+Governança e Transparência: Demonstrar o cuidado da Administração com a gestão dos recursos públicos e o cumprimento das etapas da contratação.
+Alocação de Riscos: Auxiliar na decisão sobre quais riscos a Administração irá assumir, transferir, mitigar ou evitar, e como isso será refletido no contrato.
+Instrumento de Fiscalização: Servir como base para o acompanhamento e a fiscalização do contrato, pois os riscos e controles identificados devem ser monitorados.
+3. Responsabilidade pela elaboração do Mapa de Riscos
+A identificação e gestão de riscos devem ser um esforço colaborativo. Embora a equipe de elaboração do ETP e do TR/PB (geralmente da unidade requisitante, com apoio técnico) seja a principal responsável pela identificação inicial, a análise e o tratamento dos riscos devem envolver:
+
+Equipe de Planejamento: Responsável pela elaboração do ETP e TR/PB.
+Setor Jurídico: Para avaliação de riscos legais e auxílio na alocação contratual dos riscos.
+Setor de Contratações/Licitações: Para avaliação de riscos relacionados ao processo licitatório.
+Gestor e Fiscal do Contrato: Essenciais na fase de execução para monitoramento e resposta aos riscos.
+4. Conceitos Fundamentais
+Risco: Um evento ou condição incerta que, se ocorrer, terá um efeito positivo ou negativo nos objetivos da contratação.
+Causa: O que pode levar ao risco.
+Consequência: O resultado do risco, caso ele se materialize (impacto).
+Probabilidade: A chance de o risco ocorrer (baixa, média, alta).
+Impacto: A magnitude do efeito do risco nos objetivos (baixo, médio, alto).
+Tratamento/Resposta ao Risco: Ações planejadas para lidar com o risco. As estratégias comuns incluem:
+Mitigar: Reduzir a probabilidade e/ou o impacto do risco.
+Aceitar: Decidir não tomar nenhuma ação para lidar com o risco, pois o custo da mitigação é maior que o benefício, ou a probabilidade/impacto são muito baixos.
+Transferir: Alocar o risco para outra parte, geralmente o contratado, por meio de cláusulas contratuais, seguros, etc.
+Evitar: Eliminar a causa do risco, alterando o escopo ou a forma da contratação.
+Controle: Medidas (ações, procedimentos, regras) que reduzem a probabilidade ou o impacto de um risco.
+5. Etapas para a Construção do Mapa de Riscos
+O processo de construção do Mapa de Riscos, que se integra ao ETP e ao TR/PB, geralmente segue as seguintes etapas:
+
+5.1. Contextualização da Contratação:
+
+Revisitar a necessidade, objetivos e escopo da contratação (informações do DFD e ETP).
+Compreender o ambiente interno (capacidade da equipe, recursos) e externo (mercado, regulamentação, cenário político-econômico).
+5.2. Identificação de Riscos:
+
+Brainstorming: Reunião com a equipe multidisciplinar para listar todos os riscos possíveis.
+Análise de documentos: Consultar ETPs anteriores, contratos similares, históricos de problemas, legislação.
+Categorização: Agrupar os riscos por tipo (operacionais, financeiros, tecnológicos, legais, ambientais, de mercado, reputacionais, etc.).
+Para cada risco identificado, descrever:
+Evento de Risco: O que pode dar errado (ex: "Atraso na entrega dos bens").
+Causa Potencial: Por que pode dar errado (ex: "Problemas na cadeia de suprimentos do fornecedor").
+Consequência/Impacto: O que acontece se der errado (ex: "Interrupção das atividades da unidade").
+5.3. Análise dos Riscos (Qualitativa e/ou Quantitativa):
+
+Qualitativa: Atribuir níveis de probabilidade e impacto para cada risco.
+Probabilidade: Alta, Média, Baixa (ou 1 a 5, 1 a 3, etc.).
+Impacto: Alto, Médio, Baixo (em termos de financeiro, operacional, legal, imagem, etc.).
+Priorização: Multiplicar Probabilidade x Impacto para obter um "nível de risco" e priorizar os mais críticos.
+Quantitativa (se aplicável): Estimar numericamente o impacto (custo financeiro, tempo de atraso) e a probabilidade (porcentagem). Mais comum em projetos grandes e complexos.
+5.4. Avaliação dos Riscos (Priorização):
+
+Definir quais riscos são aceitáveis, quais exigem tratamento imediato e quais precisam ser monitorados. Os riscos com maior probabilidade e impacto combinados são prioritários.
+5.5. Proposição de Tratamento e Controle dos Riscos:
+
+Para cada risco prioritário, definir uma estratégia de tratamento (mitigar, aceitar, transferir, evitar).
+Descrever as medidas de controle e mitigação que serão implementadas.
+Ex:
+Risco: Atraso na entrega dos bens.
+Controle: Exigência de cronograma detalhado, previsão de penalidades, fiscalização rigorosa, cláusula de seguro-garantia, contratação por lotes.
+Alocação: Responsabilidade pelo prazo integral do contratado.
+Identificar o(s) responsável(is) pelo monitoramento e execução das medidas de controle.
+5.6. Monitoramento e Revisão:
+
+A gestão de riscos é um processo contínuo. O Mapa de Riscos deve ser monitorado e revisado periodicamente durante a execução do contrato.
+Novos riscos podem surgir, e a efetividade das medidas de controle deve ser avaliada.
+6. Estrutura do Mapa de Riscos (Sugestão de Tabela)
+O Mapa de Riscos é geralmente apresentado em formato de tabela, facilitando a visualização e o gerenciamento. Ele pode ser uma seção do ETP (como o item "Riscos e Controles" que já incluímos no modelo de ETP) ou um anexo mais detalhado.
+
+[NOME DA INSTITUIÇÃO]
+[NOME DA UNIDADE RESPONSÁVEL PELA ELABORAÇÃO]
+
+MAPA DE RISCOS DA CONTRATAÇÃO DE [OBJETO DA CONTRATAÇÃO]
+
+Processo Administrativo nº: [Número do processo]
+Data: [DD/MM/AAAA]
+Fase da Contratação: [Ex: Planejamento (ETP), Elaboração TR/PB, Execução Contratual]
+
+| Nº | Evento de Risco (O que pode dar errado?) | Causa Potencial (Por que pode dar errado?) | Consequência/Impacto (O que acontece se der errado?) | Probabilidade (Baixa/Média/Alta) | Impacto (Baixo/Médio/Alto) | Nível de Risco (Prob. x Imp.) | Estratégia de Tratamento (Mitigar/Aceitar/Transferir/Evitar) | Medidas de Controle/Mitigação Propostas | Responsável pelo Monitoramento |
+| -- | ---------------------------------------- | ------------------------------------------- | --------------------------------------------------- | -------------------------------- | ------------------------- | ------------------------------ | ----------------------------------------------------- | ---------------------------------------- | ------------------------------ |
+| 1  | [Ex: Atraso na entrega de bens]            | [Ex: Problemas de produção do fornecedor, logística] | [Ex: Interrupção das atividades da unidade, prejuízo] | Média                            | Alto                      | Alto                           | Mitigar / Transferir                      | [Ex: Cláusulas de penalidade, seguro-garantia, prazos realistas, fiscalização rigorosa, exigência de estoque mínimo do contratado] | Gestor/Fiscal do Contrato        |
+| 2  | [Ex: Qualidade inferior do serviço]        | [Ex: Falta de qualificação da equipe do contratado, fiscalização deficiente] | [Ex: Insatisfação dos usuários, necessidade de retrabalho] | Média                            | Médio                     | Médio                          | Mitigar                               | [Ex: Critérios de qualificação técnica rigorosos no edital, mecanismos de medição de qualidade, treinamento do fiscal] | Gestor/Fiscal do Contrato        |
+| 3  | [Ex: Superfaturamento]                     | [Ex: Pesquisa de preços deficiente, conluio] | [Ex: Dano ao erário, responsabilização]           | Baixa                            | Alto                      | Médio                          | Mitigar                               | [Ex: Pesquisa de preços robusta e transparente, critérios de desclassificação de propostas inexequíveis] | Setor de Compras/Comissão de Licitação |
+| 4  | [Ex: Não comparecimento de licitantes]     | [Ex: Especificações restritivas, preço de referência baixo] | [Ex: Fracasso da licitação, atraso na contratação] | Baixa                            | Médio                     | Baixo                          | Mitigar                               | [Ex: Ampla divulgação do edital, revisão das especificações e do preço de referência] | Setor de Compras/Comissão de Licitação |
+| 5  | [Adicionar outros riscos específicos da contratação] | | | | | | | | |
+
+7. Orientações Adicionais
+Matriz de Risco: Para a Probabilidade x Impacto, pode-se usar uma matriz simples (ex: 3x3) para categorizar o nível de risco (Baixo, Médio, Alto) antes de definir as medidas.
+Exemplo Simplificado de Matriz: | Probabilidade | Impacto Baixo | Impacto Médio | Impacto Alto | | :---------------- | :---------------- | :---------------- | :--------------- | | Baixa | Baixo | Baixo | Médio | | Média | Baixo | Médio | Alto | | Alta | Médio | Alto | Alto |
+Alocação de Riscos no Contrato: A Lei nº 14.133/2021 exige que a matriz de riscos seja expressamente prevista no contrato (Art. 92, § 3º). O Mapa de Riscos serve de base para essa matriz, indicando quais riscos serão assumidos pela Administração e quais serão transferidos para o contratado.
+Iteratividade: A gestão de riscos não é um evento único. O mapa deve ser atualizado conforme o processo avança e novos riscos são identificados ou os existentes mudam de status.
+Documentação: Manter o Mapa de Riscos devidamente documentado no processo é essencial para fins de controle e auditoria.
+8. Fundamentação Legal (Referências)
+Lei nº 14.133, de 1º de abril de 2021:
+Art. 11, parágrafo único: Exige que a alta administração do órgão ou entidade implemente gestão de riscos e controle interno.
+Art. 18, § 1º, VII: O ETP deve conter "análise dos riscos que possam comprometer o sucesso da licitação e a boa execução contratual".
+Art. 25, § 1º, V: O Termo de Referência deve conter "a matriz de riscos, quando for o caso".
+Art. 92, § 3º: "A matriz de riscos definirá o equilíbrio econômico-financeiro inicial do contrato em relação aos riscos e o alocará entre as partes, sendo vedada a alteração das condições contratuais, exceto nos casos previstos nesta Lei."
+Decreto Estadual nº 32.449, de 07 de março de 2023:
+Art. 21, VII: Replica a exigência do ETP quanto à análise de riscos.
+Art. 28, V: Replica a exigência do Termo de Referência quanto à matriz de riscos.
+Art. 93, § 3º: Replica a exigência da Lei quanto à matriz de riscos no contrato.

@@ -1,0 +1,88 @@
+✅ 1. Identificação do Documento
+Título: Termo de Referência – [objeto da contratação]
+
+Elaborador: nome, setor, matrícula
+
+Data
+
+✅ 2. Definição do Objeto
+Nome do objeto de forma clara (ex: "Contratação de empresa especializada em manutenção de climatizadores").
+
+Descrever natureza e finalidade.
+
+Detalhar escopo e fronteiras da entrega.
+
+Quantitativos, locais, unidades e periodicidade.
+
+Prazo e possibilidade de prorrogação.
+
+✅ 3. Fundamentação da Contratação
+Referência ao ETP.
+
+Justificativa baseada no problema e na análise de alternativas.
+
+Relação com políticas públicas, metas e objetivos do órgão.
+
+✅ 4. Descrição da Solução
+Como o objeto será executado.
+
+Quais tecnologias, metodologias ou modelos serão usados.
+
+Abrangência ao longo do ciclo de vida (implantação, uso, suporte, descarte).
+
+✅ 5. Requisitos da Contratação
+Técnicos: desempenho mínimo, materiais, tecnologia.
+
+Administrativos: entrega, transporte, prazos, garantias.
+
+Documentais: atestados, laudos, certificações.
+
+✅ 6. Modelo de Execução
+Definir como a contratada deve agir:
+
+Sob demanda?
+
+Plantão técnico?
+
+Com ou sem dedicação exclusiva?
+
+✅ 7. Modelo de Gestão Contratual
+Responsável pelo acompanhamento.
+
+Ferramentas e instrumentos de controle.
+
+Periodicidade de verificação.
+
+Documentação exigida da contratada.
+
+✅ 8. Critérios de Medição e Pagamento
+Como medir a entrega: por visita técnica? relatório?
+
+Qual a forma de pagamento: mensal, por serviço executado, por medição técnica?
+
+✅ 9. Forma e Critérios de Seleção
+Modalidade (geralmente pregão eletrônico).
+
+Critério de julgamento (menor preço, técnica e preço, etc.).
+
+Habilitação exigida (técnica, fiscal, econômico-financeira).
+
+✅ 10. Estimativa de Valor
+Valor global e por item (se aplicável).
+
+Memória de cálculo com referência a:
+
+PNCP
+
+Painel de Preços
+
+Notas fiscais anteriores
+
+Pesquisas de mercado
+
+Anexar como planilha separada e, se for o caso, classificada.
+
+✅ 11. Adequação Orçamentária
+Dotação orçamentária prevista.
+
+Informações sobre unidade gestora, elemento de despesa e fonte de recurso.

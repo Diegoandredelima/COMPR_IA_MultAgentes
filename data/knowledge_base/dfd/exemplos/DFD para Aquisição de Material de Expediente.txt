@@ -1,0 +1,115 @@
+DFD para Aquisição de Material de Expediente
+
+SECRETARIA DE ESTADO DA SAÚDE
+COORDENADORIA DE SUPRIMENTOS
+
+DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA (DFD)
+
+Processo nº: 00310056.005678/2024-74
+Data: 25/05/2024
+
+1. IDENTIFICAÇÃO DA DEMANDA
+
+Título da contratação: Aquisição de material de expediente para as unidades de saúde
+Tipo de contratação: Compra
+Classificação orçamentária: 10.122.0100.2456 - Manutenção e funcionamento das unidades de saúde
+
+2. DESCRIÇÃO DO OBJETO
+
+Aquisição de material de expediente para atender às necessidades das unidades de saúde da rede estadual, incluindo hospitais, unidades de pronto atendimento e centros de especialidades, pelo período de 12 meses, mediante sistema de registro de preços.
+
+Os materiais incluem:
+- Papel A4
+- Canetas esferográficas (azul, preta e vermelha)
+- Lápis
+- Borrachas
+- Grampeadores
+- Grampos
+- Clipes
+- Pastas suspensas
+- Pastas AZ
+- Envelopes
+- Fitas adesivas
+- Marcadores de texto
+- Caixas arquivo
+- Outros materiais de escritório de uso comum
+
+3. JUSTIFICATIVA DA NECESSIDADE
+
+3.1. Problema a ser resolvido
+As unidades de saúde da rede estadual necessitam de material de expediente para suas atividades administrativas e de atendimento aos pacientes. A falta desses materiais compromete o registro adequado de informações, a organização de documentos e o funcionamento administrativo das unidades.
+
+3.2. Benefícios esperados
+- Garantia de suprimento contínuo de materiais essenciais
+- Padronização dos materiais utilizados
+- Economia de escala com a compra centralizada
+- Redução do tempo de reposição de estoques
+- Melhoria nos processos administrativos das unidades
+
+3.3. Alinhamento com o planejamento estratégico
+Esta contratação está alinhada ao Plano Estadual de Saúde 2023-2027, especificamente ao objetivo estratégico "OE07 - Aprimorar a gestão administrativa e logística das unidades de saúde" e à ação "A15 - Garantir o suprimento adequado de materiais e insumos".
+
+3.4. Consequências da não contratação
+A não realização desta contratação resultará na falta de materiais essenciais para as atividades administrativas das unidades de saúde, comprometendo o registro de informações dos pacientes, a organização de documentos e o funcionamento administrativo, com potencial impacto na qualidade do atendimento.
+
+4. QUANTIDADE A SER CONTRATADA
+
+As quantidades foram estimadas com base no consumo histórico das unidades nos últimos 12 meses, acrescido de margem de segurança de 10%, conforme detalhamento a seguir:
+
+- Papel A4 (resma): 5.000 unidades
+- Caneta esferográfica azul (caixa com 50): 200 caixas
+- Caneta esferográfica preta (caixa com 50): 150 caixas
+- Caneta esferográfica vermelha (caixa com 50): 100 caixas
+- Lápis (caixa com 50): 100 caixas
+- Borracha (unidade): 2.000 unidades
+- Grampeador médio (unidade): 500 unidades
+- Grampos 26/6 (caixa com 5.000): 300 caixas
+- Clipes nº 2/0 (caixa com 100): 1.000 caixas
+- Pastas suspensas (unidade): 10.000 unidades
+- Pastas AZ (unidade): 2.000 unidades
+- Envelopes A4 (caixa com 250): 100 caixas
+- Fitas adesivas transparentes (unidade): 1.000 unidades
+- Marcadores de texto (conjunto com 4 cores): 500 conjuntos
+- Caixas arquivo (unidade): 5.000 unidades
+
+O detalhamento completo das quantidades e especificações será apresentado no Estudo Técnico Preliminar.
+
+5. PREVISÃO DE DATA
+
+Data prevista para início do fornecimento: 01/08/2024
+
+Justificativa para a data indicada: A data foi definida considerando o tempo necessário para os trâmites licitatórios e a necessidade de reposição dos estoques atuais, que estarão próximos do esgotamento nesse período.
+
+6. INDICAÇÃO DO SETOR REQUISITANTE
+
+Setor requisitante: Coordenadoria de Suprimentos
+Responsável pela demanda: Carlos Mendes
+Contato: carlos.mendes@sesap.rn.gov.br / (84) 3232-3000
+
+7. INDICAÇÃO DOS RESPONSÁVEIS
+
+Servidor ou equipe responsável pela elaboração do ETP:
+- Nome: Luciana Pereira
+- Cargo: Analista de Suprimentos
+- Matrícula: 567890
+- E-mail: luciana.pereira@sesap.rn.gov.br
+- Telefone: (84) 3232-3001
+
+Servidor ou equipe responsável pela elaboração do TR/PB:
+- Nome: Ricardo Gomes
+- Cargo: Coordenador de Suprimentos
+- Matrícula: 678901
+- E-mail: ricardo.gomes@sesap.rn.gov.br
+- Telefone: (84) 3232-3002
+
+8. APROVAÇÃO
+
+Natal, 25 de maio de 2024.
+
+___________________________________________
+Luciana Pereira
+Analista de Suprimentos
+
+___________________________________________
+Paulo Rodrigues
+Secretário de Estado da Saúde

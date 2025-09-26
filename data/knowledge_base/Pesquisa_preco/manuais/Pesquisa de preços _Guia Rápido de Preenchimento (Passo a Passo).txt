@@ -1,0 +1,138 @@
+Perfeito! A Pesquisa de Preços é uma das etapas mais críticas do planejamento da contratação, pois é dela que se obtém o valor estimado da contratação, que servirá de referência para o processo licitatório ou contratação direta. A Lei nº 14.133/2021 e o Decreto Estadual nº 32.449/2023 detalham as fontes e a metodologia para essa pesquisa.
+
+Vamos criar o manual, o guia rápido e a minuta de modelo para a Pesquisa de Preços.
+
+Manual de Orientação para a Realização da Pesquisa de Preços
+1. Introdução
+A Pesquisa de Preços é uma etapa obrigatória e de suma importância na fase de planejamento de todas as contratações públicas, sejam elas por licitação ou contratação direta, conforme estabelecido pela Lei nº 14.133, de 1º de abril de 2021 (Nova Lei de Licitações e Contratos Administrativos), e regulamentada, no âmbito do Estado do Rio Grande do Norte, pelo Decreto Estadual nº 32.449, de 07 de março de 2023.
+
+Seu objetivo principal é obter o valor de referência para a contratação, garantindo que a Administração Pública adquira bens ou contrate serviços e obras por preços justos, compatíveis com o mercado, e que atendam ao princípio da economicidade e do interesse público. Uma pesquisa de preços bem executada é fundamental para evitar sobrepreço ou subpreço, contribuindo para a transparência e a eficiência do processo.
+
+Este manual visa orientar os servidores e as equipes responsáveis pela realização da pesquisa de preços, detalhando as fontes aceitáveis, a metodologia de cálculo e os requisitos de documentação.
+
+2. O que é a Pesquisa de Preços e sua importância?
+A Pesquisa de Preços é o procedimento pelo qual a Administração Pública busca informações sobre os valores praticados no mercado para o bem, serviço ou obra que pretende contratar. O resultado dessa pesquisa é o valor estimado da contratação, que será utilizado como parâmetro para a fase externa da licitação (avaliação das propostas) ou como justificativa de preço na contratação direta.
+
+Sua importância reside em:
+
+Definição do Valor de Referência: Estabelecer um preço máximo aceitável, servindo como baliza para o julgamento das propostas.
+Economicidade: Assegurar que a contratação seja realizada pelo preço mais vantajoso para a Administração.
+Transparência e Combate à Corrupção: Fundamentar o preço com base em dados de mercado, prevenindo sobrepreço e eventuais irregularidades.
+Exequibilidade: Garantir que o preço estimado seja realista e atraia licitantes capazes de executar o objeto, evitando propostas inexequíveis.
+Base para Negociação: Fornecer subsídios para eventuais negociações com fornecedores.
+Conformidade Legal: Atender às exigências da Lei nº 14.133/2021 e seus regulamentos.
+3. Responsabilidade pela Pesquisa de Preços
+A responsabilidade pela Pesquisa de Preços recai sobre a equipe de planejamento da contratação, geralmente composta por membros da unidade requisitante, da área técnica e da área de contratações/licitações. É crucial que a equipe possua conhecimento sobre o objeto a ser contratado e sobre as fontes de pesquisa de preços.
+
+4. Fontes de Pesquisa de Preços (Conforme Art. 23 da Lei nº 14.133/2021 e Art. 27 do Decreto Estadual nº 32.449/2023)
+A pesquisa de preços deve ser realizada a partir de um conjunto de fontes confiáveis, priorizando-se, se possível, as fontes indicadas nos incisos abaixo, em ordem de preferência:
+
+Composição de custos unitários ou preço global de obras e serviços de engenharia:
+Tabelas de referência oficiais (Sicro, Sinapi, etc.).
+Sistemas de referência de custos estaduais, como o Sistema de Custos Rodoviários (Sicro) e o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil (Sinapi).
+Outros sistemas referenciais oficiais.
+Contratações similares realizadas pela Administração Pública:
+Dados de contratações recentes e bem-sucedidas do próprio órgão ou de outros órgãos/entidades públicos, preferencialmente do mesmo nível de governo e com características similares.
+Atenção: A contratação de referência deve ter sido realizada nos 180 (cento e oitenta) dias anteriores à data da pesquisa de preços ou ter sido homologada em licitação nos 12 (doze) meses anteriores.
+Utilização de dados de pesquisa publicada em mídias especializadas, sítios eletrônicos especializados ou de domínio amplo:
+Pesquisas de mercado específicas para o setor.
+Sítios eletrônicos de empresas idôneas com preços divulgados.
+Portais de compras governamentais (ex: Compras.gov.br, Painel de Preços, etc.).
+Deve-se ter cautela com a confiabilidade e atualização das informações.
+Pesquisa direta com fornecedores:
+Solicitação de propostas a, no mínimo, 3 (três) fornecedores do ramo, por meio de e-mail ou outro meio que garanta a comprovação da consulta e da resposta.
+As propostas devem ser detalhadas e assinadas pelos fornecedores.
+Deve-se ter o cuidado de não induzir os fornecedores a preços específicos.
+Dados de pesquisa realizada por instituições ou entidades especializadas:
+Relatórios e estudos de preços de entidades renomadas no setor.
+Importante:
+
+Pluralidade de Fontes: A pesquisa deve ser feita, sempre que possível, com a utilização de múltiplas fontes das listadas acima, preferencialmente 3 (três) fontes.
+Justificativa: Caso não seja possível obter o mínimo de 3 (três) fontes, a equipe deverá justificar a impossibilidade e apresentar as fontes utilizadas.
+Preços Inexequíveis/Exorbitantes: Desconsiderar os preços que se apresentem manifestamente inexequíveis ou excessivamente elevados, justificando a exclusão.
+Validade da Pesquisa: A pesquisa de preços deve ser realizada em período compatível com a data da contratação, não devendo ultrapassar o prazo de 1 (um) ano.
+5. Metodologia de Cálculo do Preço Estimado
+Após a coleta de dados das diversas fontes, o preço estimado da contratação será obtido através de:
+
+Média dos Preços: Calcular a média aritmética simples dos preços válidos obtidos.
+Mediana dos Preços: Utilizar a mediana (o valor do meio em um conjunto de dados ordenado) para mitigar o efeito de preços extremos.
+Preço Mínimo/Máximo: Em situações específicas e justificadas, pode-se usar o preço mínimo ou máximo, mas a média ou mediana são preferenciais.
+Preço Unitário para Itens Homogêneos: Para itens que podem ser fracionados (como materiais de expediente), a pesquisa deve buscar o preço unitário.
+Custo Global para Serviços e Obras: Para serviços e obras, o preço deve ser apurado com base em custos unitários, composição de custos e orçamento global, conforme o caso.
+Considerações no Cálculo:
+
+Homogeneidade: Assegurar que os bens ou serviços pesquisados sejam homogêneos em relação à qualidade, características e condições de fornecimento.
+Encargos: Considerar todos os encargos incidentes (tributos, frete, instalação, garantia, etc.).
+Condições de Pagamento e Entrega: Levar em conta as condições de pagamento, prazos de entrega e outras particularidades que possam influenciar o preço.
+6. Relatório da Pesquisa de Preços
+Ao final da pesquisa, um relatório detalhado deve ser elaborado e juntado ao processo. Este relatório deve conter, no mínimo:
+
+Identificação do Objeto: Descrição clara do bem, serviço ou obra pesquisado.
+Fontes Consultadas: Listagem de todas as fontes utilizadas (com links, números de processos, nomes de empresas, etc.), com a data da consulta e o preço obtido em cada uma.
+Metodologia de Cálculo: Explicação da metodologia utilizada para se chegar ao preço estimado (média, mediana, etc.).
+Justificativas:
+Para a utilização de menos de 3 (três) fontes (se for o caso).
+Para a desconsideração de preços manifestamente inexequíveis ou excessivamente elevados.
+Para a opção por uma metodologia de cálculo diferente da média ou mediana (se for o caso).
+Preço Estimado Final: O valor total e/ou unitário estimado para a contratação, em número e por extenso.
+Data da Pesquisa: A data em que a pesquisa foi concluída.
+Assinaturas: Nome, cargo e assinatura dos responsáveis pela pesquisa.
+7. Fluxo da Pesquisa de Preços no Processo
+Demanda: Recebimento do DFD e ETP, que contêm a descrição do objeto e os requisitos.
+Planejamento da Pesquisa: Definição das fontes a serem consultadas e da equipe responsável.
+Coleta de Dados: Levantamento dos preços nas fontes selecionadas.
+Análise e Cálculo: Consolidação dos dados, desconsideração de preços inválidos e cálculo do preço estimado.
+Elaboração do Relatório: Documentação de todo o processo e apresentação do preço estimado.
+Juntada ao Processo: Inclusão do relatório no processo administrativo, subsidiando a elaboração do Termo de Referência/Projeto Básico.
+8. Fundamentação Legal (Referências)
+Lei nº 14.133, de 1º de abril de 2021:
+Art. 23: "O valor previamente estimado da contratação será definido com base no melhor preço aferido por meio da utilização dos seguintes parâmetros, em ordem de preferência: [...]" (e seus incisos, que detalham as fontes).
+Art. 23, § 1º: "O valor estimado da contratação será público e deverá ser divulgado no Portal Nacional de Contratações Públicas (PNCP), exceto no caso de informações classificadas como sigilosas, nos termos da Lei nº 12.527, de 18 de novembro de 2011."
+Art. 23, § 2º: "Na hipótese de a pesquisa de preços de que trata o caput deste artigo indicar valores que não guardem compatibilidade com os preços de mercado ou que sejam manifestamente inexequíveis ou excessivamente onerosos, o órgão ou entidade deverá justificar e desconsiderar esses valores."
+Decreto Estadual nº 32.449, de 07 de março de 2023:
+Art. 27: "O valor estimado da contratação será definido com base no melhor preço aferido por meio da utilização dos seguintes parâmetros, em ordem de preferência: [...]" (e seus incisos, replicando a Lei Federal e acrescentando detalhes para o RN).
+Art. 27, § 1º: "Será prioritária a utilização do Painel de Preços e dos dados de compras públicas constantes de outras bases de dados disponíveis em outros órgãos e entidades, tais como o Sistema Integrado de Administração Financeira do Governo Federal – Siafi, e o Sistema de Preços Referenciais – SPR, da Controladoria Geral do Estado do Rio Grande do Norte – CGE/RN."
+Art. 27, § 2º: Detalha que a pesquisa deve conter no mínimo 3 (três) preços e que a ausência deve ser justificada.
+Art. 27, § 3º: "Na análise dos dados de contratações similares, serão consideradas as condições da contratação, tais como prazos, local de entrega, encargos, características do produto e garantia."
+Art. 27, § 4º: "Na pesquisa direta com fornecedores, será exigida a identificação do solicitante e a descrição detalhada do objeto da contratação."
+Art. 27, § 5º: Reforça a desconsideração de preços inexequíveis ou excessivamente onerosos.
+Pesquisa de Preços: Guia Rápido de Preenchimento (Passo a Passo)
+Este guia rápido apresenta os passos essenciais para a realização da Pesquisa de Preços, fundamental para todas as contratações públicas.
+
+Passo 1: Entenda o Objeto da Contratação
+
+O que será contratado? Revise o ETP e o DFD para ter clareza sobre o bem, serviço ou obra e seus requisitos essenciais.
+Quantidade: Qual a quantidade exata a ser pesquisada?
+Passo 2: Escolha as Fontes de Pesquisa (Prioridade da Lei!)
+
+Priorize:
+Tabelas oficiais de custos (Sicro, Sinapi) - Para obras e serviços de engenharia.
+Contratos Similares de Órgãos Públicos (preferência: próprio órgão, até 180 dias ou licitação homologada em 12 meses).
+Mídias especializadas, sites de e-commerce idôneos, painéis de preços governamentais (Ex: Compras.gov.br, Painel de Preços, SPR/CGE-RN).
+Pesquisa direta com, no mínimo, 3 fornecedores (solicitar propostas detalhadas).
+Pesquisas de instituições especializadas.
+Múltiplas Fontes: Busque preferencialmente 3 fontes ou mais. Se não conseguir, JUSTIFIQUE.
+Passo 3: Colete os Dados dos Preços
+
+Para cada fonte, registre:
+Nome da fonte (Ex: Compras.gov.br, Empresa X, Contrato Y).
+Data da consulta/referência.
+O preço encontrado.
+O link ou anexo da comprovação (print da tela, proposta do fornecedor, etc.).
+Atenção: Desconsidere preços claramente muito baixos (inexequíveis) ou muito altos (exorbitantes), mas JUSTIFIQUE essa desconsideração.
+Passo 4: Calcule o Preço Estimado
+
+Método Preferencial: Calcule a média aritmética simples dos preços válidos que você coletou.
+Alternativa: Se houver preços muito discrepantes, a mediana pode ser mais adequada.
+Considerações: Verifique se os preços incluem todos os encargos (frete, impostos, garantia, etc.) e se as condições são comparáveis.
+Passo 5: Elabore o Relatório da Pesquisa
+
+Identificação: Objeto, data da pesquisa.
+Fontes: Liste todas as fontes pesquisadas, com os preços encontrados e a data da consulta. Anexe as comprovações.
+Metodologia: Explique como você chegou ao preço (média, mediana, etc.).
+Justificativas: Se usou menos de 3 fontes ou desconsiderou algum preço, justifique detalhadamente.
+Preço Final: Apresente o valor estimado (unitário e/ou global) em número e por extenso.
+Assinaturas: Inclua nome, cargo e assinatura dos responsáveis pela pesquisa.
+Passo 6: Junte ao Processo
+
+Anexe o Relatório da Pesquisa de Preços, juntamente com todas as comprovações (propostas, prints, links), ao processo administrativo.

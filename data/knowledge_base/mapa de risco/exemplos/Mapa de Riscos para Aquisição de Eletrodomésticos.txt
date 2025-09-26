@@ -1,0 +1,125 @@
+Mapa de Riscos para Aquisição de Eletrodomésticos
+
+SECRETARIA DE ESTADO DA ADMINISTRAÇÃO
+COORDENADORIA DE COMPRAS GOVERNAMENTAIS
+
+MAPA DE RISCOS
+
+Processo nº: 00110033.005678/2024-45
+Objeto: Aquisição de eletrodomésticos para as unidades administrativas do Estado
+Data: 10/06/2024
+Fase da Contratação: Planejamento (ETP)
+
+1. INTRODUÇÃO
+
+Este documento apresenta a análise dos riscos que podem comprometer o sucesso da contratação de eletrodomésticos para as unidades administrativas do Estado, desde a fase de planejamento até a execução contratual, conforme exigido pela Lei nº 14.133/2021 e pelo Decreto Estadual nº 32.449/2023.
+
+2. METODOLOGIA
+
+A análise de riscos permite a identificação, avaliação e gerenciamento dos riscos relacionados à contratação. Foram identificados os riscos para as seguintes etapas do processo:
+
+- Fase de Planejamento
+- Fase de Seleção do Fornecedor
+- Fase da Execução Contratual
+
+A Análise de Riscos consiste em obter o Nível de Risco em relação a eventos através de duas dimensões: probabilidade x impacto.
+
+2.1. Escala de Probabilidade
+
+| Nível | Probabilidade | Descrição |
+|-------|---------------|-----------|
+| 1 | Muito baixa | IMPROVÁVEL - O evento pode ocorrer em situações excepcionais. |
+| 2 | Baixa | RARA - O evento tem baixa frequência de ocorrência no prazo associado ao objetivo. |
+| 3 | Média | POSSÍVEL - O evento repete-se com frequência razoável no prazo associado ao objetivo. |
+| 4 | Alta | PROVÁVEL - O evento repete-se com elevada frequência no prazo associado ao objetivo. |
+| 5 | Muito alta | PRATICAMENTE CERTA - O evento tem ocorrência quase garantida no prazo associado ao objetivo. |
+
+2.2. Escala de Impacto
+
+| Nível | Impacto | Descrição |
+|-------|---------|-----------|
+| 1 | Muito baixo | MÍNIMO - Compromete minimamente o atingimento do objetivo. |
+| 2 | Baixo | PEQUENO - Compromete em alguma medida o alcance do objetivo. |
+| 3 | Médio | MODERADO - Compromete o atingimento de parte significativa do objetivo. |
+| 4 | Alto | SIGNIFICATIVO - Compromete o atingimento da maior parte do objetivo. |
+| 5 | Muito alto | CATASTRÓFICO - Compromete totalmente ou quase totalmente o atingimento do objetivo. |
+
+2.3. Matriz de Risco (Probabilidade x Impacto)
+
+| Probabilidade | Impacto Muito Baixo (1) | Impacto Baixo (2) | Impacto Médio (3) | Impacto Alto (4) | Impacto Muito Alto (5) |
+|---------------|-------------------------|-------------------|-------------------|-----------------|------------------------|
+| Muito Alta (5) | Médio (5) | Alto (10) | Alto (15) | Extremo (20) | Extremo (25) |
+| Alta (4) | Baixo (4) | Médio (8) | Alto (12) | Alto (16) | Extremo (20) |
+| Média (3) | Baixo (3) | Médio (6) | Médio (9) | Alto (12) | Alto (15) |
+| Baixa (2) | Muito Baixo (2) | Baixo (4) | Médio (6) | Médio (8) | Alto (10) |
+| Muito Baixa (1) | Muito Baixo (1) | Muito Baixo (2) | Baixo (3) | Baixo (4) | Médio (5) |
+
+3. IDENTIFICAÇÃO E ANÁLISE DOS RISCOS
+
+3.1. Fase de Planejamento
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Estratégia | Medidas de Controle/Mitigação | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|------------|-------------------------------|------------|
+| 1 | Especificação inadequada dos eletrodomésticos | Falta de conhecimento técnico; Ausência de padronização | Aquisição de produtos inadequados; Retrabalho; Aditivos contratuais | 3 | 4 | 12 (Alto) | Mitigar | Consulta a especialistas; Pesquisa de mercado adequada; Padronização das especificações | Equipe de Planejamento |
+| 2 | Estimativa incorreta de quantidades | Ausência de série histórica; Metodologia inadequada | Desperdício de recursos; Desabastecimento | 3 | 3 | 9 (Médio) | Mitigar | Utilização de dados históricos; Memória de cálculo detalhada; Consulta às unidades usuárias | Equipe de Planejamento |
+| 3 | Pesquisa de preços deficiente | Fontes limitadas; Metodologia inadequada | Sobrepreço; Licitação deserta | 3 | 4 | 12 (Alto) | Mitigar | Diversificação de fontes; Metodologia adequada; Análise crítica dos preços | Equipe de Planejamento |
+| 4 | Definição inadequada de garantia e assistência técnica | Desconhecimento das necessidades; Falta de padronização | Dificuldade na manutenção; Custos não previstos | 2 | 4 | 8 (Médio) | Mitigar | Definição clara das condições de garantia; Exigência de rede de assistência técnica | Equipe de Planejamento |
+
+3.2. Fase de Seleção do Fornecedor
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Estratégia | Medidas de Controle/Mitigação | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|------------|-------------------------------|------------|
+| 5 | Restrição à competitividade | Especificações excessivas; Exigências desproporcionais | Redução de participantes; Preços elevados; Impugnações | 3 | 4 | 12 (Alto) | Mitigar | Revisão das especificações; Justificativa das exigências; Consulta ao mercado | Setor de Licitações |
+| 6 | Licitação deserta ou fracassada | Preço de referência baixo; Exigências restritivas | Atraso na contratação; Necessidade de novo processo | 2 | 4 | 8 (Médio) | Mitigar | Revisão do preço de referência; Adequação das exigências; Ampla divulgação | Setor de Licitações |
+| 7 | Recursos administrativos | Falhas no edital; Julgamento inadequado | Atraso na contratação; Anulação de atos | 3 | 3 | 9 (Médio) | Mitigar | Revisão criteriosa do edital; Capacitação da comissão de licitação; Fundamentação das decisões | Setor de Licitações |
+| 8 | Contratação de empresa sem capacidade técnica | Falhas na habilitação; Documentação fraudulenta | Fornecimento inadequado; Descumprimento contratual | 2 | 5 | 10 (Alto) | Mitigar | Verificação rigorosa da documentação; Diligências; Consulta a cadastros de penalidades | Setor de Licitações |
+
+3.3. Fase de Execução Contratual
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Estratégia | Medidas de Controle/Mitigação | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|------------|-------------------------------|------------|
+| 9 | Atraso na entrega dos eletrodomésticos | Problemas de produção ou logística do fornecedor | Atraso na utilização; Prejuízo às atividades | 3 | 4 | 12 (Alto) | Transferir/Mitigar | Cláusulas de penalidade; Cronograma detalhado; Fiscalização efetiva | Gestor/Fiscal do Contrato |
+| 10 | Entrega de produtos diferentes dos contratados | Má-fé do fornecedor; Falha no controle de qualidade | Produtos inadequados; Necessidade de substituição | 2 | 4 | 8 (Médio) | Transferir/Mitigar | Verificação rigorosa no recebimento; Exigência de catálogos técnicos; Aplicação de penalidades | Fiscal do Contrato |
+| 11 | Defeitos prematuros nos equipamentos | Baixa qualidade dos produtos; Problemas de fabricação | Interrupção do uso; Custos com manutenção | 3 | 3 | 9 (Médio) | Transferir | Exigência de garantia adequada; Assistência técnica local; Aplicação de penalidades | Fiscal do Contrato |
+| 12 | Dificuldade na assistência técnica | Rede de assistência insuficiente; Descontinuidade do modelo | Equipamentos parados; Custos não previstos | 3 | 4 | 12 (Alto) | Mitigar | Exigência de rede de assistência técnica; Verificação prévia da rede; Garantia on-site | Fiscal do Contrato |
+
+4. ALOCAÇÃO DE RISCOS
+
+A alocação de riscos entre contratante e contratado considerou a natureza do risco, o beneficiário das prestações a que se vincula e a capacidade de cada parte para melhor gerenciá-lo.
+
+4.1. Riscos alocados ao Contratado
+
+- Atrasos na entrega dos eletrodomésticos
+- Entrega de produtos diferentes dos contratados
+- Defeitos prematuros nos equipamentos
+- Problemas na assistência técnica durante a garantia
+- Custos adicionais decorrentes de problemas logísticos
+
+4.2. Riscos alocados à Administração
+
+- Especificação inadequada dos eletrodomésticos
+- Estimativa incorreta de quantidades
+- Pesquisa de preços deficiente
+- Atrasos na emissão de empenho ou ordem de fornecimento
+- Atrasos nos pagamentos
+
+5. MONITORAMENTO E REVISÃO
+
+O Mapa de Riscos será monitorado e revisado periodicamente durante a execução do contrato, com as seguintes ações:
+
+- Verificação do cumprimento das medidas de controle
+- Reavaliação dos riscos a cada fase da contratação
+- Atualização do Mapa de Riscos quando surgirem novos riscos
+- Registro das ocorrências e das ações tomadas
+
+6. APROVAÇÃO
+
+Natal, 10 de junho de 2024.
+
+___________________________________________
+Ana Carolina Silva
+Analista de Compras
+
+___________________________________________
+Marcos Oliveira
+Coordenador de Compras Governamentais

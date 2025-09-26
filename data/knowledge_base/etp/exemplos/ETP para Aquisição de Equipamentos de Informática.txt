@@ -1,0 +1,354 @@
+Aquisição de Equipamentos de Informática
+
+SECRETARIA DE ESTADO DA ADMINISTRAÇÃO
+COORDENADORIA DE TECNOLOGIA DA INFORMAÇÃO
+
+ESTUDO TÉCNICO PRELIMINAR (ETP)
+
+Processo nº: 00110033.003456/2024-92
+Referência: DFD nº 045/2024-CTI
+Data: 30/05/2024
+
+1. IDENTIFICAÇÃO
+
+Objeto: Aquisição de equipamentos de informática para modernização do parque tecnológico
+Equipe responsável pela elaboração:
+- Nome: Maria Oliveira
+- Cargo: Analista de TI
+- Matrícula: 123456
+- E-mail: maria.oliveira@sead.rn.gov.br
+
+2. DESCRIÇÃO DA NECESSIDADE
+
+2.1. Contextualização do problema
+A Secretaria de Estado da Administração (SEAD) possui atualmente um parque tecnológico composto por aproximadamente 350 computadores, dos quais cerca de 170 (48,5%) possuem mais de 5 anos de uso, ultrapassando a vida útil recomendada para equipamentos de informática no setor público. Esses equipamentos apresentam problemas frequentes de desempenho, travamentos e falhas de hardware, resultando em chamados recorrentes ao suporte técnico e comprometendo a produtividade dos servidores.
+
+Nos últimos 12 meses, foram registrados 780 chamados relacionados a problemas de hardware nos equipamentos antigos, representando 42% do total de chamados de suporte técnico. O tempo médio de resolução desses chamados é de 4 horas, resultando em aproximadamente 3.120 horas de trabalho impactadas.
+
+2.2. Necessidade a ser atendida
+Modernização do parque tecnológico da SEAD, com a substituição dos equipamentos obsoletos por novos computadores, notebooks e periféricos, visando garantir a continuidade e a eficiência dos serviços prestados pela Secretaria.
+
+2.3. Alinhamento com o planejamento estratégico
+Esta contratação está prevista no Plano Anual de Contratações (PAC) 2024 da SEAD, item 12.3, e alinhada ao Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) 2023-2025, especificamente ao objetivo estratégico "OE05 - Modernizar a infraestrutura tecnológica" e à ação "A12 - Renovar o parque de microcomputadores em 30% ao ano".
+
+3. REQUISITOS DA CONTRATAÇÃO
+
+3.1. Requisitos técnicos
+Os equipamentos deverão atender aos seguintes requisitos técnicos mínimos:
+
+a) Computadores desktop:
+- Processador: Intel Core i5 de 12ª geração ou AMD Ryzen 5 5000 ou superior
+- Memória RAM: 16GB DDR4
+- Armazenamento: SSD 512GB
+- Placa de vídeo: Integrada
+- Interfaces: 6 portas USB (sendo pelo menos 2 USB 3.0), HDMI, DisplayPort
+- Rede: Ethernet Gigabit
+- Sistema operacional: Windows 11 Pro 64 bits
+- Garantia: 36 meses on-site
+
+b) Notebooks:
+- Processador: Intel Core i5 de 12ª geração ou AMD Ryzen 5 5000 ou superior
+- Memória RAM: 16GB DDR4
+- Armazenamento: SSD 512GB
+- Tela: 14 polegadas Full HD (1920x1080)
+- Interfaces: 4 portas USB (sendo pelo menos 2 USB 3.0), HDMI
+- Rede: Ethernet Gigabit e Wi-Fi 6
+- Bateria: Mínimo de 6 células
+- Sistema operacional: Windows 11 Pro 64 bits
+- Garantia: 36 meses on-site
+
+c) Monitores:
+- Tipo: LED
+- Tamanho: 24 polegadas
+- Resolução: Full HD (1920x1080)
+- Conexões: HDMI e DisplayPort
+- Ajuste de altura: Sim
+- Garantia: 36 meses on-site
+
+d) Periféricos (teclados, mouses e webcams):
+- Teclados: ABNT2, USB, com fio
+- Mouses: óptico, USB, com fio, resolução mínima de 1000 DPI
+- Webcams: resolução Full HD (1080p), microfone integrado, conexão USB
+- Garantia: 12 meses
+
+3.2. Requisitos de qualidade
+- Os equipamentos devem ser novos, de primeiro uso e estar em linha de produção do fabricante
+- Devem possuir certificação EPEAT Silver ou Gold
+- Devem atender às normas de segurança IEC 60950/61000
+- Devem possuir certificação de compatibilidade com o sistema operacional Windows 11 Pro
+
+3.3. Requisitos de sustentabilidade
+- Os equipamentos devem atender à diretiva RoHS (Restriction of Hazardous Substances)
+- Devem possuir certificação Energy Star ou similar
+- O fabricante deve possuir programa de logística reversa para recolhimento e destinação adequada dos equipamentos ao final de sua vida útil
+
+3.4. Requisitos de garantia e manutenção
+- Garantia on-site de 36 meses para computadores, notebooks e monitores
+- Garantia de 12 meses para periféricos
+- Tempo de atendimento máximo de 24 horas úteis após a abertura do chamado
+- Tempo de solução máximo de 72 horas úteis após o atendimento
+
+3.5. Duração inicial do contrato
+Por se tratar de aquisição de bens, não haverá contrato de prestação continuada, apenas o termo de garantia conforme especificado nos requisitos.
+
+4. ESTIMATIVAS DAS QUANTIDADES
+
+4.1. Quantitativos necessários
+- Computadores desktop: 120 unidades
+- Notebooks: 50 unidades
+- Monitores: 150 unidades
+- Teclados: 120 unidades
+- Mouses: 120 unidades
+- Webcams: 80 unidades
+
+4.2. Memória de cálculo
+a) Computadores desktop (120 unidades):
+- Substituição de equipamentos obsoletos (mais de 5 anos): 100 unidades
+- Novas demandas das unidades administrativas: 20 unidades
+
+b) Notebooks (50 unidades):
+- Substituição de equipamentos obsoletos (mais de 5 anos): 30 unidades
+- Novas demandas para trabalho remoto e reuniões externas: 20 unidades
+
+c) Monitores (150 unidades):
+- Acompanhamento dos 120 computadores desktop: 120 unidades
+- Monitores adicionais para estações de trabalho que necessitam de dois monitores: 30 unidades
+
+d) Teclados e mouses (120 unidades cada):
+- Acompanhamento dos 120 computadores desktop: 120 unidades
+
+e) Webcams (80 unidades):
+- Para estações de trabalho que realizam videoconferências frequentes: 80 unidades
+
+4.3. Documentação de suporte
+- Relatório de inventário de equipamentos da CTI (anexo I)
+- Relatório de chamados técnicos dos últimos 12 meses (anexo II)
+- Solicitações das unidades administrativas (anexo III)
+
+5. LEVANTAMENTO DE MERCADO
+
+5.1. Soluções disponíveis no mercado
+Foram identificadas as seguintes soluções disponíveis no mercado:
+
+a) Aquisição de equipamentos novos:
+- Compra direta de equipamentos de fabricantes como Dell, HP, Lenovo, entre outros
+- Vantagens: Equipamentos novos, com garantia do fabricante, suporte técnico especializado
+- Desvantagens: Custo inicial mais elevado
+
+b) Locação de equipamentos:
+- Contratação de serviço de locação de equipamentos com suporte técnico
+- Vantagens: Sem investimento inicial, atualização tecnológica periódica, suporte técnico incluído
+- Desvantagens: Custo total mais elevado no longo prazo, dependência do fornecedor
+
+c) Upgrade dos equipamentos existentes:
+- Atualização de componentes dos equipamentos atuais (memória, armazenamento, etc.)
+- Vantagens: Custo inicial menor, aproveitamento parcial dos equipamentos existentes
+- Desvantagens: Vida útil limitada, desempenho inferior a equipamentos novos, incompatibilidade com novas tecnologias
+
+5.2. Análise comparativa das soluções
+a) Custo total de propriedade (5 anos):
+- Aquisição: R$ 850.000,00 (aquisição inicial + manutenção pós-garantia)
+- Locação: R$ 1.200.000,00 (mensalidades por 60 meses)
+- Upgrade: R$ 400.000,00 (componentes + mão de obra + manutenção)
+
+b) Desempenho:
+- Aquisição: Alto (equipamentos novos de última geração)
+- Locação: Alto (equipamentos novos com atualização periódica)
+- Upgrade: Médio (limitado pela arquitetura dos equipamentos existentes)
+
+c) Vida útil:
+- Aquisição: 5 anos
+- Locação: Contrato de 5 anos com equipamentos sempre atualizados
+- Upgrade: 2-3 anos
+
+d) Suporte técnico:
+- Aquisição: Garantia on-site de 36 meses
+- Locação: Suporte técnico durante todo o contrato
+- Upgrade: Garantia limitada dos componentes
+
+5.3. Justificativa da escolha da solução
+Após análise das alternativas, optou-se pela aquisição de equipamentos novos pelos seguintes motivos:
+
+a) Melhor custo-benefício no longo prazo, considerando o ciclo de vida de 5 anos dos equipamentos
+b) Independência em relação a fornecedores após o período de garantia
+c) Alinhamento com a política de investimentos em ativos de TI da SEAD
+d) Possibilidade de padronização do parque tecnológico
+e) Garantia de desempenho adequado para as aplicações utilizadas
+
+A solução de upgrade foi descartada devido à idade avançada dos equipamentos atuais, que apresentam limitações de arquitetura que comprometeriam o desempenho mesmo com a atualização de componentes.
+
+A solução de locação, embora apresente vantagens operacionais, foi descartada devido ao custo total significativamente mais elevado no período de 5 anos.
+
+6. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+
+6.1. Preços unitários e total
+Com base na pesquisa de preços realizada (detalhada no anexo IV), foram obtidos os seguintes valores médios:
+
+a) Computadores desktop: R$ 4.200,00 por unidade
+   Total: R$ 504.000,00 (120 unidades)
+
+b) Notebooks: R$ 5.300,00 por unidade
+   Total: R$ 265.000,00 (50 unidades)
+
+c) Monitores: R$ 950,00 por unidade
+   Total: R$ 142.500,00 (150 unidades)
+
+d) Teclados: R$ 80,00 por unidade
+   Total: R$ 9.600,00 (120 unidades)
+
+e) Mouses: R$ 50,00 por unidade
+   Total: R$ 6.000,00 (120 unidades)
+
+f) Webcams: R$ 180,00 por unidade
+   Total: R$ 14.400,00 (80 unidades)
+
+Valor total estimado: R$ 941.500,00 (novecentos e quarenta e um mil e quinhentos reais)
+
+6.2. Metodologia utilizada para estimativa
+A estimativa de preços foi realizada conforme Art. 23 da Lei nº 14.133/2021 e Art. 27 do Decreto Estadual nº 32.449/2023, utilizando-se a média aritmética dos preços obtidos nas fontes pesquisadas, após a exclusão de valores inexequíveis e excessivamente elevados.
+
+6.3. Fontes de pesquisa
+a) Painel de Preços do Governo Federal
+b) Contratações similares realizadas por outros órgãos públicos nos últimos 12 meses
+c) Pesquisa direta com fornecedores (3 cotações)
+
+O detalhamento completo da pesquisa de preços consta no anexo IV.
+
+7. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+
+A solução consiste na aquisição de equipamentos de informática (computadores desktop, notebooks, monitores e periféricos) para modernização do parque tecnológico da SEAD, incluindo:
+
+a) Fornecimento dos equipamentos conforme especificações técnicas detalhadas no item 3.1
+b) Entrega dos equipamentos na sede da SEAD, em Natal/RN
+c) Garantia on-site de 36 meses para computadores, notebooks e monitores, e 12 meses para periféricos
+d) Suporte técnico durante o período de garantia, com atendimento em até 24 horas úteis e solução em até 72 horas úteis
+e) Substituição de equipamentos com defeito, quando necessário
+f) Fornecimento de documentação técnica dos equipamentos
+
+A solução não inclui serviços de instalação e configuração dos equipamentos, que serão realizados pela equipe técnica da SEAD.
+
+8. JUSTIFICATIVA PARA PARCELAMENTO OU NÃO DA SOLUÇÃO
+
+8.1. Análise do parcelamento
+A contratação será dividida em lotes, agrupando itens de natureza semelhante, conforme a seguir:
+
+Lote 1: Computadores desktop e periféricos (teclados e mouses)
+- Item 1: Computadores desktop (120 unidades)
+- Item 2: Teclados (120 unidades)
+- Item 3: Mouses (120 unidades)
+
+Lote 2: Notebooks
+- Item 4: Notebooks (50 unidades)
+
+Lote 3: Monitores
+- Item 5: Monitores (150 unidades)
+
+Lote 4: Webcams
+- Item 6: Webcams (80 unidades)
+
+8.2. Justificativa técnica e econômica
+O parcelamento em lotes foi definido considerando os seguintes aspectos:
+
+a) Natureza dos equipamentos: Os itens foram agrupados por similaridade técnica e funcional
+b) Ganho de escala: O agrupamento de itens relacionados (como computadores, teclados e mouses) permite ganhos de escala na aquisição
+c) Compatibilidade: Garante a compatibilidade entre os componentes de um mesmo lote
+d) Garantia e suporte: Facilita a gestão da garantia e do suporte técnico
+e) Ampliação da competitividade: A divisão em lotes permite a participação de fornecedores especializados em cada tipo de equipamento
+
+O parcelamento em lotes, em vez de itens individuais, justifica-se pela necessidade de garantir a compatibilidade entre os componentes e facilitar a gestão da garantia e do suporte técnico.
+
+9. RESULTADOS PRETENDIDOS
+
+9.1. Benefícios diretos
+a) Redução de 80% nos chamados técnicos relacionados a problemas de hardware
+b) Aumento de 30% na produtividade dos servidores, com a eliminação de tempos de espera devido a travamentos e lentidão
+c) Redução de 25% no consumo de energia elétrica, com a substituição de equipamentos antigos por modelos mais eficientes
+d) Melhoria na segurança da informação, com sistemas operacionais atualizados e suportados pelo fabricante
+
+9.2. Benefícios indiretos
+a) Melhoria na satisfação dos servidores com as condições de trabalho
+b) Redução da carga de trabalho da equipe de suporte técnico
+c) Melhoria na qualidade dos serviços prestados aos cidadãos
+d) Possibilidade de implementação de novas soluções tecnológicas que exigem hardware mais robusto
+
+9.3. Economicidade
+a) Redução de custos com manutenção corretiva: economia estimada de R$ 120.000,00 por ano
+b) Redução de custos com energia elétrica: economia estimada de R$ 30.000,00 por ano
+c) Redução de horas improdutivas: economia estimada de R$ 250.000,00 por ano (considerando o custo médio da hora de trabalho dos servidores)
+
+10. PROVIDÊNCIAS PRÉVIAS À CELEBRAÇÃO DO CONTRATO
+
+10.1. Adequações necessárias
+a) Preparação do espaço físico para recebimento e armazenamento dos equipamentos
+b) Elaboração de plano de distribuição dos equipamentos entre as unidades administrativas
+c) Preparação de imagem padronizada para instalação nos novos equipamentos
+
+10.2. Capacitação de servidores
+a) Treinamento da equipe de TI para suporte aos novos equipamentos
+b) Orientação aos usuários sobre os novos equipamentos e sistemas
+
+10.3. Preparação para fiscalização
+a) Designação de fiscal técnico e administrativo para o contrato
+b) Elaboração de roteiros e checklists para recebimento e teste dos equipamentos
+
+11. CONTRATAÇÕES CORRELATAS
+
+11.1. Contratações existentes
+a) Contrato nº 045/2023 - Licenciamento de software Microsoft (Windows e Office)
+b) Contrato nº 067/2023 - Serviços de suporte técnico em informática
+c) Contrato nº 089/2023 - Solução de backup e armazenamento de dados
+
+11.2. Contratações futuras relacionadas
+a) Contratação de solução de gerenciamento de ativos de TI (prevista para 2025)
+b) Atualização da infraestrutura de rede (prevista para 2025)
+
+12. IMPACTOS AMBIENTAIS
+
+12.1. Possíveis impactos
+a) Geração de resíduos eletrônicos com o descarte dos equipamentos antigos
+b) Consumo de energia elétrica pelos novos equipamentos
+
+12.2. Medidas mitigadoras
+a) Destinação dos equipamentos antigos para programas de inclusão digital ou para reciclagem por empresas especializadas
+b) Exigência de certificação EPEAT e Energy Star para garantir eficiência energética
+c) Configuração de políticas de economia de energia nos novos equipamentos
+d) Exigência de programa de logística reversa do fabricante para o fim da vida útil dos equipamentos
+
+13. ANÁLISE DE RISCOS
+
+| Nº | Evento de Risco | Causa Potencial | Consequência | Prob. | Imp. | Nível de Risco | Ação Preventiva | Ação de Contingência | Responsável |
+|----|-----------------|-----------------|--------------|-------|------|----------------|-----------------|----------------------|-------------|
+| 1 | Atraso na entrega dos equipamentos | Problemas de produção ou logística do fornecedor | Atraso na modernização do parque tecnológico | Média | Alto | Alto | Estabelecer cronograma com margem de segurança; Prever penalidades por atraso no contrato | Priorizar a substituição dos equipamentos mais críticos; Acionar as penalidades contratuais | Fiscal do Contrato |
+| 2 | Equipamentos entregues com especificações diferentes das contratadas | Falha no controle de qualidade do fornecedor; Tentativa de redução de custos | Desempenho inferior ao esperado; Incompatibilidade com sistemas | Baixa | Alto | Médio | Detalhar especificações no TR; Exigir catálogos técnicos na proposta | Rejeitar os equipamentos; Exigir substituição | Fiscal Técnico |
+| 3 | Falha em múltiplos equipamentos após o período de garantia | Defeito de fabricação em série | Custos não previstos com manutenção; Interrupção de serviços | Baixa | Alto | Médio | Exigir certificações de qualidade; Verificar histórico do fabricante | Acionar garantia estendida; Prever recursos para manutenção corretiva | CTI |
+| 4 | Obsolescência tecnológica antes do fim da vida útil prevista | Evolução tecnológica acelerada; Mudanças nos requisitos de software | Necessidade de substituição antecipada; Incompatibilidade com novos sistemas | Média | Médio | Médio | Especificar equipamentos com margem para evolução; Prever possibilidade de upgrade | Priorizar substituição dos equipamentos críticos; Avaliar possibilidade de upgrade | CTI |
+| 5 | Dificuldade na adaptação dos usuários aos novos equipamentos | Resistência a mudanças; Falta de capacitação | Subutilização dos recursos; Aumento de chamados de suporte | Média | Baixo | Baixo | Comunicar antecipadamente as mudanças; Oferecer orientação básica | Intensificar suporte inicial; Elaborar material de apoio | CTI |
+
+14. DECLARAÇÃO DE VIABILIDADE
+
+Com base nas informações levantadas neste estudo técnico preliminar, declaramos que a contratação é viável e razoável, sendo a solução apresentada a mais adequada para atender à necessidade de modernização do parque tecnológico da SEAD.
+
+A viabilidade se justifica pelos seguintes aspectos:
+
+a) Técnico: As especificações definidas atendem às necessidades da SEAD e estão alinhadas com as tecnologias atuais de mercado
+b) Econômico: O investimento se justifica pela redução de custos operacionais e aumento de produtividade
+c) Financeiro: Há disponibilidade orçamentária para a contratação, conforme previsto no PAC 2024
+d) Operacional: A SEAD possui capacidade técnica para gerenciar a contratação e implementar a solução
+
+15. APROVAÇÃO
+
+Natal, 30 de maio de 2024.
+
+___________________________________________
+Maria Oliveira
+Analista de TI
+
+___________________________________________
+Pedro Santos
+Coordenador de TI
+
+ANEXOS
+- Anexo I: Relatório de inventário de equipamentos da CTI
+- Anexo II: Relatório de chamados técnicos dos últimos 12 meses
+- Anexo III: Solicitações das unidades administrativas
+- Anexo IV: Pesquisa de preços detalhada

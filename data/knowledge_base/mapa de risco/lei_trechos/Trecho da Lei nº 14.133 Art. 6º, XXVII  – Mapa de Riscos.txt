@@ -1,0 +1,6 @@
+Art. 6º, XXVII – Matriz de Riscos:
+Cláusula contratual definidora de riscos e de responsabilidades entre as partes e caracterizadora do equilíbrio econômico-financeiro inicial do contrato, em termos de ônus financeiro decorrente de eventos supervenientes à contratação, contendo, no mínimo:
+
+a) Listagem de possíveis eventos supervenientes à assinatura do contrato que possam causar impacto em seu equilíbrio econômico-financeiro;
+b) No caso de obrigações de resultado, frações do objeto com liberdade para soluções metodológicas ou tecnológicas;
+c) No caso de obrigações de meio, frações do objeto com obrigação de aderência à solução predefinida

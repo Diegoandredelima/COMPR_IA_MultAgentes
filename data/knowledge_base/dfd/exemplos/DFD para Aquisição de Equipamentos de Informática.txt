@@ -1,0 +1,95 @@
+DFD para Aquisição de Equipamentos de Informática
+
+SECRETARIA DE ESTADO DA ADMINISTRAÇÃO
+COORDENADORIA DE TECNOLOGIA DA INFORMAÇÃO
+
+DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA (DFD)
+
+Processo nº: 00110033.003456/2024-92
+Data: 15/05/2024
+
+1. IDENTIFICAÇÃO DA DEMANDA
+
+Título da contratação: Aquisição de computadores e periféricos para modernização do parque tecnológico
+Tipo de contratação: Compra
+Classificação orçamentária: 19.122.0100.2987 - Manutenção e funcionamento da SEAD
+
+2. DESCRIÇÃO DO OBJETO
+
+Aquisição de equipamentos de informática, incluindo computadores desktop, notebooks, monitores, teclados, mouses e webcams, para modernização do parque tecnológico da Secretaria de Estado da Administração, conforme especificações técnicas preliminares abaixo:
+
+- Computadores desktop: processador de última geração (mínimo 6 núcleos), 16GB de memória RAM, SSD de 512GB, sistema operacional Windows 11 Pro
+- Notebooks: processador de última geração (mínimo 4 núcleos), 16GB de memória RAM, SSD de 512GB, tela de 14 polegadas, sistema operacional Windows 11 Pro
+- Monitores: LED, 24 polegadas, resolução Full HD (1920x1080), conexão HDMI e DisplayPort
+- Teclados: ABNT2, USB, com fio
+- Mouses: óptico, USB, com fio
+- Webcams: resolução Full HD (1080p), microfone integrado, conexão USB
+
+3. JUSTIFICATIVA DA NECESSIDADE
+
+3.1. Problema a ser resolvido
+O parque tecnológico da Secretaria encontra-se defasado, com equipamentos que já ultrapassaram sua vida útil (mais de 5 anos de uso), apresentando problemas frequentes de desempenho, travamentos e falhas de hardware, o que compromete a produtividade dos servidores e a qualidade dos serviços prestados.
+
+3.2. Benefícios esperados
+- Aumento da produtividade dos servidores com equipamentos mais rápidos e confiáveis
+- Redução dos chamados de suporte técnico relacionados a problemas de hardware
+- Melhoria na segurança da informação com sistemas operacionais atualizados
+- Economia de energia com equipamentos mais eficientes
+- Melhor experiência em videoconferências com webcams de qualidade superior
+
+3.3. Alinhamento com o planejamento estratégico
+Esta contratação está alinhada ao Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) 2023-2025, especificamente ao objetivo estratégico "OE05 - Modernizar a infraestrutura tecnológica" e à ação "A12 - Renovar o parque de microcomputadores em 30% ao ano".
+
+3.4. Consequências da não contratação
+A não realização desta contratação resultará na continuidade dos problemas de desempenho e falhas nos equipamentos atuais, com potencial aumento de interrupções nos serviços, perda de produtividade, insatisfação dos servidores e possível comprometimento das atividades da Secretaria.
+
+4. QUANTIDADE A SER CONTRATADA
+
+- Computadores desktop: 120 unidades
+- Notebooks: 50 unidades
+- Monitores: 150 unidades
+- Teclados: 120 unidades
+- Mouses: 120 unidades
+- Webcams: 80 unidades
+
+A quantidade foi estimada com base no levantamento realizado pela Coordenadoria de Tecnologia da Informação, considerando a quantidade de equipamentos que já ultrapassaram 5 anos de uso e as novas demandas das unidades administrativas.
+
+5. PREVISÃO DE DATA
+
+Data prevista para início do fornecimento: 01/09/2024
+
+Justificativa para a data indicada: A data foi definida considerando o tempo necessário para os trâmites licitatórios e a necessidade de recebimento dos equipamentos antes do final do exercício financeiro, permitindo a execução orçamentária dentro do ano corrente.
+
+6. INDICAÇÃO DO SETOR REQUISITANTE
+
+Setor requisitante: Coordenadoria de Tecnologia da Informação - CTI
+Responsável pela demanda: João Silva
+Contato: joao.silva@sead.rn.gov.br / (84) 3232-1000
+
+7. INDICAÇÃO DOS RESPONSÁVEIS
+
+Servidor ou equipe responsável pela elaboração do ETP:
+- Nome: Maria Oliveira
+- Cargo: Analista de TI
+- Matrícula: 123456
+- E-mail: maria.oliveira@sead.rn.gov.br
+- Telefone: (84) 3232-1001
+
+Servidor ou equipe responsável pela elaboração do TR/PB:
+- Nome: Pedro Santos
+- Cargo: Coordenador de TI
+- Matrícula: 234567
+- E-mail: pedro.santos@sead.rn.gov.br
+- Telefone: (84) 3232-1002
+
+8. APROVAÇÃO
+
+Natal, 15 de maio de 2024.
+
+___________________________________________
+Maria Oliveira
+Analista de TI
+
+___________________________________________
+Carlos Ferreira
+Secretário de Estado da Administração

@@ -1,0 +1,5 @@
+# Documentos específicos para o agente ETP
+	/minutas_modelos     # Modelos de ETP
+	/exemplos            # Exemplos de ETP bem-sucedidos
+	/manuais             # Manuais e guias sobre ETP
+	/lei_trechos         # Trechos da Lei 14.133 específicos para ETP

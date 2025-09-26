@@ -1,0 +1,26 @@
+Modelo Estruturado do DFD para RAG/IA
+
+documento_formalizacao_demanda:
+  id: DFD-2025-001
+  setor_solicitante: "Setor de Compras - Secretaria X"
+  responsavel: "João da Silva, Coordenador de Logística"
+  data: "2025-05-23"
+  titulo: "Contratação de empresa especializada para manutenção de climatizadores"
+  justificativa:
+    problema: "Equipamentos inoperantes afetando produtividade."
+    interesse_publico: "Evitar interrupção de atividades em setores críticos da secretaria."
+    planejamento_estrategico: "Meta 3 do PPA: Modernização da infraestrutura administrativa"
+  classificacao_demanda: "Serviço contínuo - manutenção corretiva"
+  valor_estimado: "R$ 45.000,00"
+  referencia_orcamentaria: "Unidade orçamentária 004 - Manutenção Predial"
+  plano_contratacoes: "Previsto no item 4.2 do PAC 2025"
+  alternativas:
+    - "Execução direta com equipe interna - inviável por falta de capacitação técnica"
+    - "Contratação por SRP - já tentada, sem fornecedores aderentes"
+  documentos_existentes:
+    - "Projeto Básico"
+    - "ETP em elaboração"
+  assinatura:
+    solicitante: "João da Silva"
+    chefe: "Maria Oliveira"
+    planejamento: "Lucas Ferreira"
